@@ -1,29 +1,282 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { SiteLayout } from "@/components/SiteLayout";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Your App" },
-      { name: "description", content: "Replace this with a one-sentence description of your app." },
-      { property: "og:title", content: "Your App" },
-      { property: "og:description", content: "Replace this with a one-sentence description of your app." },
+      { title: "IT Staffing Agency and Tech Recruiting Firm | Qore Hire" },
+      {
+        name: "description",
+        content:
+          "Qore Hire is a U.S. IT staffing and recruiting agency placing software, data, cloud, and AI talent through contract, contract to hire, and direct hire.",
+      },
+      { property: "og:title", content: "IT Staffing Agency and Tech Recruiting Firm | Qore Hire" },
+      {
+        property: "og:description",
+        content:
+          "U.S. IT staffing and recruiting. Software, data, cloud, and AI talent through contract, contract to hire, and direct hire.",
+      },
+      { property: "og:url", content: "https://qorehire.com/" },
+      { name: "twitter:title", content: "IT Staffing Agency and Tech Recruiting Firm | Qore Hire" },
     ],
+    links: [{ rel: "canonical", href: "https://qorehire.com/" }],
   }),
-  component: Index,
+  component: Home,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
+const whyCards = [
+  {
+    title: "A Real Talent Pipeline",
+    body: "We keep an active bench of technology professionals across dozens of specialties, so most searches start with candidates already in hand instead of a search from scratch.",
+  },
+  {
+    title: "Fast Turnaround",
+    body: "Most clients get a shortlist within a week of their first call with us, because sourcing and screening happen at the same time instead of one after the other.",
+  },
+  {
+    title: "Recruiters Who Know Tech",
+    body: "Our team has technical and staffing backgrounds. They can tell the difference between a systems administrator and a cloud architect, and they screen candidates accordingly.",
+  },
+  {
+    title: "Coverage Across the U.S.",
+    body: "We place candidates in every major technology market in the country, for remote, hybrid, and onsite roles.",
+  },
+  {
+    title: "Direct Communication",
+    body: "You get one point of contact who learns your tech stack and hiring standards, instead of a different recruiter every time you call.",
+  },
+];
+
+const roles = [
+  ["Software Development and Engineering", "full stack, mobile, and platform engineers"],
+  ["Cloud and DevOps", "engineers and architects across AWS, Azure, and GCP"],
+  ["Data Analytics and AI", "data engineers, ML engineers, and AI specialists"],
+  ["Cybersecurity", "SOC analysts, security engineers, and GRC roles"],
+  ["ERP and Enterprise Applications", "SAP, Oracle, Workday, and Salesforce"],
+  ["Quality Assurance and Testing", "manual, automation, and performance testers"],
+  ["Infrastructure and Network Engineering", "systems administrators and network engineers"],
+  ["Project and Program Management", "technical PMs, Scrum Masters, and delivery leads"],
+  ["Business Analysis", "requirements and systems analysts"],
+  ["Emerging Technology", "blockchain, IoT, and AR/VR specialists"],
+];
+
+const engagements = [
+  {
+    title: "Contract Staffing",
+    body: "Add a skilled professional to your team for a set period of time. Good for a project, a busy season, or a gap you need filled without adding headcount.",
+  },
+  {
+    title: "Contract to Hire",
+    body: "Work with someone on a contract basis first, then bring them on full time once you know it is a fit.",
+  },
+  {
+    title: "Direct Hire",
+    body: "We run the full search and recruiting process and hand you a candidate ready for a permanent offer.",
+  },
+  {
+    title: "Managed Staffing",
+    body: "For bigger initiatives, we handle sourcing, onboarding, and ongoing oversight for multiple roles at once.",
+  },
+];
+
+const steps = [
+  "We talk. You tell us about the role, the team, and the timeline. We ask a lot of questions.",
+  "We source. We search our network and active channels for people who match what you actually need, not just the job title.",
+  "We screen. Every candidate is checked for technical ability and background before we send them your way.",
+  "You get a shortlist. A small number of candidates, with notes on why each one made the cut.",
+  "We help you close. If you make an offer, we help coordinate the start date and paperwork.",
+  "We stay in touch. We check in after placement to make sure things are working out.",
+];
+
+function Home() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <SiteLayout>
+      {/* Hero */}
+      <section className="bg-fog border-b border-border">
+        <div className="container-page py-16 md:py-24 grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <div className="text-xs font-semibold uppercase tracking-widest text-cyan-brand mb-3">
+              IT Staffing and Recruiting
+            </div>
+            <h1>IT Staffing That Actually Understands IT</h1>
+            <p className="mt-5 text-lg text-muted-foreground">
+              Qore Hire places software engineers, cloud specialists, data professionals, and cybersecurity talent with companies across the United States. We check every candidate for real technical skill before you ever see a resume, so the people we send are worth your time.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Link to="/contact" className="btn-primary hover:bg-[#0a2340]">Find Talent</Link>
+              <Link to="/job-seekers" className="btn-outline hover:bg-white">Browse Open Roles</Link>
+            </div>
+          </div>
+          <div className="relative">
+            <div className="card-surface aspect-[4/3] flex items-center justify-center relative overflow-hidden">
+              <div className="absolute inset-0 bg-gradient-to-br from-navy to-cyan-brand opacity-95" />
+              <svg viewBox="0 0 400 300" className="relative w-full h-full" aria-label="Qore Hire technology talent network illustration">
+                {Array.from({ length: 12 }).map((_, i) => {
+                  const cx = 60 + (i % 4) * 90;
+                  const cy = 60 + Math.floor(i / 4) * 80;
+                  return (
+                    <g key={i}>
+                      {i < 8 && <line x1={cx} y1={cy} x2={cx + 90} y2={cy + 80} stroke="rgba(255,255,255,0.25)" strokeWidth="1" />}
+                      {i % 4 < 3 && <line x1={cx} y1={cy} x2={cx + 90} y2={cy} stroke="rgba(255,255,255,0.25)" strokeWidth="1" />}
+                      <circle cx={cx} cy={cy} r="8" fill="#2E8FE0" stroke="white" strokeWidth="2" />
+                    </g>
+                  );
+                })}
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        {/* Stats */}
+        <div className="container-page pb-16">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            {[
+              ["500+", "placements made"],
+              ["98%", "client retention"],
+              ["72 hours", "shortlist"],
+              ["50", "states covered"],
+            ].map(([n, l]) => (
+              <div key={l} className="card-surface text-center">
+                <div className="text-2xl md:text-3xl font-extrabold text-navy">{n}</div>
+                <div className="text-sm text-muted-foreground mt-1">{l}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Why */}
+      <section className="py-20 bg-white">
+        <div className="container-page">
+          <h2>Why Clients Work With Us</h2>
+          <div className="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {whyCards.map((c) => (
+              <article key={c.title} className="card-surface">
+                <h3 className="text-lg">{c.title}</h3>
+                <p className="mt-3 text-muted-foreground text-[15px]">{c.body}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Roles */}
+      <section className="py-20 bg-fog">
+        <div className="container-page">
+          <h2>Technology Roles We Staff</h2>
+          <p className="mt-4 text-muted-foreground max-w-3xl">
+            Different roles need different sourcing. Here is where we spend most of our time.
+          </p>
+          <ul className="mt-10 grid md:grid-cols-2 gap-4">
+            {roles.map(([title, sub]) => (
+              <li key={title} className="card-surface flex gap-3">
+                <div className="mt-1 w-2 h-2 rounded-full bg-cyan-brand shrink-0" />
+                <div>
+                  <div className="font-semibold text-navy">{title}</div>
+                  <div className="text-sm text-muted-foreground">{sub}</div>
+                </div>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-8">
+            <Link to="/services" className="font-semibold">
+              See how we staff each of these roles →
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Engagements */}
+      <section className="py-20 bg-white">
+        <div className="container-page">
+          <h2>How We Structure Engagements</h2>
+          <p className="mt-4 text-muted-foreground max-w-3xl">
+            We offer a few ways to bring someone on, depending on what you are trying to solve.
+          </p>
+          <div className="mt-10 grid md:grid-cols-2 gap-6">
+            {engagements.map((e) => (
+              <article key={e.title} className="card-surface">
+                <h3>{e.title}</h3>
+                <p className="mt-3 text-muted-foreground">{e.body}</p>
+              </article>
+            ))}
+          </div>
+          <div className="mt-8">
+            <Link to="/services" className="font-semibold">See all services →</Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Steps */}
+      <section className="py-20 bg-fog">
+        <div className="container-page">
+          <h2>What Happens After You Call Us</h2>
+          <ol className="mt-10 grid md:grid-cols-2 gap-5">
+            {steps.map((s, i) => (
+              <li key={i} className="card-surface flex gap-4">
+                <div className="w-9 h-9 shrink-0 rounded-full bg-navy text-white flex items-center justify-center font-bold">
+                  {i + 1}
+                </div>
+                <p className="text-muted-foreground">{s}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* Why this matters */}
+      <section className="py-20 bg-white">
+        <div className="container-page">
+          <div className="border-l-4 border-cyan-brand bg-fog p-8 md:p-10 rounded-r-lg">
+            <h2>Why This Work Matters</h2>
+            <p className="mt-4 text-lg text-ink/90">
+              A hiring mistake in a technical role is expensive. It costs the salary, the ramp up time, and the momentum of whatever that person was supposed to build. Our job is to lower that risk by finding people who can actually do the work, not just talk about it in an interview.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials */}
+      <section className="py-20 bg-fog">
+        <div className="container-page">
+          <div className="flex items-baseline justify-between gap-4 flex-wrap">
+            <h2>What Clients Say</h2>
+            <span className="text-xs uppercase tracking-widest text-muted-foreground">Sample content</span>
+          </div>
+          <div className="mt-10 grid md:grid-cols-2 gap-6">
+            {[
+              [
+                "We had three qualified candidates within a week, and all three could actually speak to the tech stack in the interview.",
+                "Engineering Director, sample client",
+              ],
+              [
+                "Qore Hire found us a contract to hire DevOps engineer who ended up staying two years.",
+                "VP of IT, sample client",
+              ],
+            ].map(([quote, who]) => (
+              <blockquote key={who} className="card-surface">
+                <p className="text-lg text-ink">“{quote}”</p>
+                <footer className="mt-4 text-sm text-muted-foreground">— {who}</footer>
+              </blockquote>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA band */}
+      <section className="bg-navy text-white py-16">
+        <div className="container-page text-center">
+          <h2 className="text-white">Ready to Hire, or Ready to Get Hired?</h2>
+          <div className="mt-8 flex flex-wrap justify-center gap-3">
+            <Link to="/contact" className="btn-primary bg-cyan-brand border-cyan-brand hover:bg-white hover:text-navy">
+              Talk to Us
+            </Link>
+            <Link to="/job-seekers" className="btn-outline border-white text-white hover:bg-white hover:text-navy">
+              View Open Roles
+            </Link>
+          </div>
+        </div>
+      </section>
+    </SiteLayout>
   );
 }
