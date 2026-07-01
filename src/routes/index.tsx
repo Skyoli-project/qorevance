@@ -142,20 +142,35 @@ function Home() {
         </div>
       </section>
 
-      {/* Why */}
+      {/* Why - split layout */}
       <section className="py-20 bg-white">
-        <div className="container-page">
-          <h2>Why Clients Work With Us</h2>
-          <div className="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {whyCards.map((c) => (
-              <article key={c.title} className="card-surface">
-                <h3 className="text-lg">{c.title}</h3>
-                <p className="mt-3 text-muted-foreground text-[15px]">{c.body}</p>
-              </article>
-            ))}
+        <div className="container-page grid lg:grid-cols-2 gap-12 items-start">
+          <div className="lg:sticky lg:top-24">
+            <div className="text-xs font-semibold uppercase tracking-widest text-cyan-brand mb-3">
+              Why Clients Work With Us
+            </div>
+            <h2>Recruiters who understand the work, not just the job title.</h2>
+            <p className="mt-5 text-lg text-muted-foreground">
+              We built Qore Hire around a simple idea. Send fewer, better candidates, back it up with real screening, and stay in touch after the hire. Here is what that looks like day to day.
+            </p>
+            <div className="mt-6">
+              <Link to="/services" className="font-semibold">See how we work →</Link>
+            </div>
           </div>
+          <ul className="grid gap-4">
+            {whyCards.map((c) => (
+              <li key={c.title} className="card-surface flex gap-4">
+                <div className="mt-1 w-2 h-2 rounded-full bg-cyan-brand shrink-0" />
+                <div>
+                  <h3 className="text-lg">{c.title}</h3>
+                  <p className="mt-2 text-muted-foreground text-[15px]">{c.body}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
+
 
       {/* Roles */}
       <section className="py-20 bg-fog">
