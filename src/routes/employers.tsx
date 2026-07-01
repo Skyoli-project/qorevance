@@ -128,6 +128,29 @@ function Employers() {
         </div>
       </section>
 
+      {/* Meet Your Account Manager */}
+      <section className="py-20 bg-fog">
+        <div className="container-page max-w-4xl">
+          <div className="card-surface flex flex-col md:flex-row gap-8 items-center md:items-start">
+            <div className="w-32 h-32 shrink-0 rounded-full bg-gradient-to-br from-navy to-cyan-brand flex items-center justify-center text-white text-3xl font-bold" style={{ fontFamily: "var(--font-display)" }}>
+              MB
+            </div>
+            <div>
+              <div className="text-xs font-semibold uppercase tracking-widest text-cyan-brand">Meet Your Account Manager</div>
+              <h3 className="mt-2 text-2xl">Morgan Blake</h3>
+              <p className="text-sm text-muted-foreground">Senior Account Manager, Qore Hire</p>
+              <blockquote className="mt-4 text-lg text-ink/90 border-l-4 border-cyan-brand pl-4">
+                “My job is to actually understand your team before I send you anyone. I would rather ask three extra questions upfront than waste your time with the wrong resume.”
+              </blockquote>
+              <p className="mt-4 text-xs uppercase tracking-widest text-muted-foreground">
+                Sample profile, replace with a real team member before launch.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
       <section className="py-20 bg-fog">
         <div className="container-page max-w-3xl">
           <h2>Submit a Job</h2>
