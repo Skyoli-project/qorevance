@@ -69,9 +69,10 @@ export function Footer() {
         <div className="container-page py-4 flex flex-col md:flex-row md:items-center md:justify-between gap-2 text-xs text-white/70">
           <p>Qore Hire, 2026. All rights reserved.</p>
           <div className="flex gap-4">
-            <a href="#" className="hover:text-white">Privacy Policy</a>
-            <a href="#" className="hover:text-white">Terms</a>
+            <Link to="/privacy" className="hover:text-white">Privacy Policy</Link>
+            <Link to="/terms" className="hover:text-white">Terms</Link>
           </div>
+
         </div>
       </div>
     </footer>
