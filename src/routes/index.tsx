@@ -1,5 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
+import heroTeam from "@/assets/hero-team.jpg";
+
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -108,23 +110,18 @@ function Home() {
             </div>
           </div>
           <div className="relative">
-            <div className="card-surface aspect-[4/3] flex items-center justify-center relative overflow-hidden">
-              <div className="absolute inset-0 bg-gradient-to-br from-navy to-cyan-brand opacity-95" />
-              <svg viewBox="0 0 400 300" className="relative w-full h-full" aria-label="Qore Hire technology talent network illustration">
-                {Array.from({ length: 12 }).map((_, i) => {
-                  const cx = 60 + (i % 4) * 90;
-                  const cy = 60 + Math.floor(i / 4) * 80;
-                  return (
-                    <g key={i}>
-                      {i < 8 && <line x1={cx} y1={cy} x2={cx + 90} y2={cy + 80} stroke="rgba(255,255,255,0.25)" strokeWidth="1" />}
-                      {i % 4 < 3 && <line x1={cx} y1={cy} x2={cx + 90} y2={cy} stroke="rgba(255,255,255,0.25)" strokeWidth="1" />}
-                      <circle cx={cx} cy={cy} r="8" fill="#2E8FE0" stroke="white" strokeWidth="2" />
-                    </g>
-                  );
-                })}
-              </svg>
+            <div className="relative aspect-[4/3] rounded-xl overflow-hidden shadow-lg ring-1 ring-navy/10">
+              <img
+                src={heroTeam}
+                alt="Technology team collaborating in a modern office"
+                width={1280}
+                height={960}
+                className="w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-tr from-navy/40 via-transparent to-cyan-brand/20 mix-blend-multiply" />
             </div>
           </div>
+
         </div>
 
         {/* Stats */}
