@@ -35,7 +35,13 @@ export function Header() {
           ))}
         </nav>
 
-        <div className="hidden md:flex items-center gap-2">
+        <div className="hidden md:flex items-center gap-4">
+          <a
+            href="tel:+18005550100"
+            className="text-sm font-medium text-ink hover:text-cyan-brand"
+          >
+            (800) 555-0100
+          </a>
           <Link
             to="/employers"
             className="btn-outline text-sm hover:bg-fog"
@@ -49,6 +55,7 @@ export function Header() {
             Find Talent
           </Link>
         </div>
+
 
         <button
           onClick={() => setOpen((v) => !v)}

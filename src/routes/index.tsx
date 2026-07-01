@@ -1,5 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
+import heroTeam from "@/assets/hero-team.jpg";
+
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -108,23 +110,18 @@ function Home() {
             </div>
           </div>
           <div className="relative">
-            <div className="card-surface aspect-[4/3] flex items-center justify-center relative overflow-hidden">
-              <div className="absolute inset-0 bg-gradient-to-br from-navy to-cyan-brand opacity-95" />
-              <svg viewBox="0 0 400 300" className="relative w-full h-full" aria-label="Qore Hire technology talent network illustration">
-                {Array.from({ length: 12 }).map((_, i) => {
-                  const cx = 60 + (i % 4) * 90;
-                  const cy = 60 + Math.floor(i / 4) * 80;
-                  return (
-                    <g key={i}>
-                      {i < 8 && <line x1={cx} y1={cy} x2={cx + 90} y2={cy + 80} stroke="rgba(255,255,255,0.25)" strokeWidth="1" />}
-                      {i % 4 < 3 && <line x1={cx} y1={cy} x2={cx + 90} y2={cy} stroke="rgba(255,255,255,0.25)" strokeWidth="1" />}
-                      <circle cx={cx} cy={cy} r="8" fill="#2E8FE0" stroke="white" strokeWidth="2" />
-                    </g>
-                  );
-                })}
-              </svg>
+            <div className="relative aspect-[4/3] rounded-xl overflow-hidden shadow-lg ring-1 ring-navy/10">
+              <img
+                src={heroTeam}
+                alt="Technology team collaborating in a modern office"
+                width={1280}
+                height={960}
+                className="w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-tr from-navy/40 via-transparent to-cyan-brand/20 mix-blend-multiply" />
             </div>
           </div>
+
         </div>
 
         {/* Stats */}
@@ -145,20 +142,35 @@ function Home() {
         </div>
       </section>
 
-      {/* Why */}
+      {/* Why - split layout */}
       <section className="py-20 bg-white">
-        <div className="container-page">
-          <h2>Why Clients Work With Us</h2>
-          <div className="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {whyCards.map((c) => (
-              <article key={c.title} className="card-surface">
-                <h3 className="text-lg">{c.title}</h3>
-                <p className="mt-3 text-muted-foreground text-[15px]">{c.body}</p>
-              </article>
-            ))}
+        <div className="container-page grid lg:grid-cols-2 gap-12 items-start">
+          <div className="lg:sticky lg:top-24">
+            <div className="text-xs font-semibold uppercase tracking-widest text-cyan-brand mb-3">
+              Why Clients Work With Us
+            </div>
+            <h2>Recruiters who understand the work, not just the job title.</h2>
+            <p className="mt-5 text-lg text-muted-foreground">
+              We built Qore Hire around a simple idea. Send fewer, better candidates, back it up with real screening, and stay in touch after the hire. Here is what that looks like day to day.
+            </p>
+            <div className="mt-6">
+              <Link to="/services" className="font-semibold">See how we work →</Link>
+            </div>
           </div>
+          <ul className="grid gap-4">
+            {whyCards.map((c) => (
+              <li key={c.title} className="card-surface flex gap-4">
+                <div className="mt-1 w-2 h-2 rounded-full bg-cyan-brand shrink-0" />
+                <div>
+                  <h3 className="text-lg">{c.title}</h3>
+                  <p className="mt-2 text-muted-foreground text-[15px]">{c.body}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
+
 
       {/* Roles */}
       <section className="py-20 bg-fog">

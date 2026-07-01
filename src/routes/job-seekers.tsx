@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHero, SiteLayout } from "@/components/SiteLayout";
 import { type FormEvent, useState } from "react";
 
@@ -9,10 +9,10 @@ export const Route = createFileRoute("/job-seekers")({
       {
         name: "description",
         content:
-          "Browse IT and tech job openings across the U.S. Qore Hire connects software, data science, cloud, and cybersecurity professionals with roles that fit.",
+          "Submit your resume to Qore Hire and get matched to unlisted IT and tech roles across the U.S. Software, data, cloud, and cybersecurity placements.",
       },
       { property: "og:title", content: "IT Jobs and Tech Careers | Qore Hire" },
-      { property: "og:description", content: "Browse IT and tech job openings across the U.S." },
+      { property: "og:description", content: "Submit your resume and get matched to unlisted IT and tech roles across the U.S." },
       { property: "og:url", content: "https://qorehire.com/job-seekers" },
     ],
     links: [{ rel: "canonical", href: "https://qorehire.com/job-seekers" }],
@@ -27,13 +27,22 @@ const whyUs = [
   ["Contract or Full Time", "We place people in both project based and permanent roles, depending on what you are looking for."],
 ];
 
-const roles = [
-  ["Senior Data Engineer", "Remote", "Contract to Hire"],
-  ["Cloud DevOps Engineer", "Austin, TX", "Direct Hire"],
-  ["Cybersecurity Analyst", "Remote", "Contract"],
-  ["Full Stack Developer", "Chicago, IL", "Direct Hire"],
-  ["Machine Learning Engineer", "Remote", "Direct Hire"],
-  ["SAP Functional Consultant", "New York, NY", "Contract"],
+const rolePills = [
+  "Software Development",
+  "Cloud and DevOps",
+  "Data Analytics and AI",
+  "Cybersecurity",
+  "Infrastructure and Networking",
+  "Project Management",
+  "Quality Assurance and Testing",
+  "Business Analysis",
+];
+
+const applySteps = [
+  "A real person reads your resume. Not a keyword filter. A recruiter who knows the difference between a data analyst and a data engineer looks at your background.",
+  "We reach out if there is a fit. If something matches now or comes up soon, you will hear from us directly, usually within a few days.",
+  "We prep you before any interview. We will walk you through who you are meeting and what they care about, so you are not walking in cold.",
+  "You get an answer either way. If it is not a fit right now, we will tell you, not leave you wondering.",
 ];
 
 function JobSeekers() {
@@ -49,7 +58,12 @@ function JobSeekers() {
         eyebrow="For Job Seekers"
         title="Find Your Next IT Job Faster"
         intro="Sending your resume into a job board and waiting is not a strategy. We work directly with hiring managers across the U.S. and match you to roles based on what you actually know how to do."
-      />
+      >
+        <div className="flex flex-wrap gap-3">
+          <a href="#apply" className="btn-primary hover:bg-[#0a2340]">Submit Your Resume</a>
+          <Link to="/contact" className="btn-outline hover:bg-white">Talk to a Recruiter</Link>
+        </div>
+      </PageHero>
 
       <section className="py-20 bg-white">
         <div className="container-page">
@@ -65,28 +79,62 @@ function JobSeekers() {
         </div>
       </section>
 
+      {/* Meet Your Recruiter */}
+      <section className="py-20 bg-fog">
+        <div className="container-page max-w-4xl">
+          <div className="card-surface flex flex-col md:flex-row gap-8 items-center md:items-start">
+            <div className="w-32 h-32 shrink-0 rounded-full bg-gradient-to-br from-navy to-cyan-brand flex items-center justify-center text-white text-3xl font-bold" style={{ fontFamily: "var(--font-display)" }}>
+              JR
+            </div>
+            <div>
+              <div className="text-xs font-semibold uppercase tracking-widest text-cyan-brand">Meet Your Recruiter</div>
+              <h3 className="mt-2 text-2xl">Jordan Reyes</h3>
+              <p className="text-sm text-muted-foreground">Technical Recruiter, Qore Hire</p>
+              <blockquote className="mt-4 text-lg text-ink/90 border-l-4 border-cyan-brand pl-4">
+                “I spend most of my day talking to engineers about what they actually want, not just what a job title says. If I submit you for something, it is because I think you would actually want it too.”
+              </blockquote>
+              <p className="mt-4 text-xs uppercase tracking-widest text-muted-foreground">
+                Sample profile, replace with a real team member before launch.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Roles We Typically Fill */}
+      <section className="py-20 bg-white">
+        <div className="container-page max-w-4xl">
+          <h2>Roles We Typically Fill</h2>
+          <p className="mt-4 text-muted-foreground text-lg">
+            We do not post every opening publicly, and listings go stale fast. These are the kinds of roles we place most often. Submit your resume and we will reach out if something matches.
+          </p>
+          <ul className="mt-8 flex flex-wrap gap-3">
+            {rolePills.map((r) => (
+              <li
+                key={r}
+                className="inline-flex items-center rounded-full border border-navy/20 bg-fog px-4 py-2 text-sm font-medium text-navy hover:border-cyan-brand hover:bg-white transition-colors"
+              >
+                {r}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* What Happens After You Apply */}
       <section className="py-20 bg-fog">
         <div className="container-page">
-          <div className="flex items-baseline justify-between gap-4 flex-wrap">
-            <h2>Open Roles</h2>
-            <span className="text-xs uppercase tracking-widest text-muted-foreground">Sample listings</span>
-          </div>
-          <div className="mt-10 grid md:grid-cols-2 gap-5">
-            {roles.map(([title, loc, type]) => (
-              <article key={title} className="card-surface flex flex-col justify-between">
-                <div>
-                  <span className="inline-block text-[11px] font-semibold uppercase tracking-widest text-cyan-brand">
-                    {type}
-                  </span>
-                  <h3 className="mt-2">{title}</h3>
-                  <p className="mt-2 text-sm text-muted-foreground">{loc}</p>
+          <h2>What Happens After You Apply</h2>
+          <ol className="mt-10 grid md:grid-cols-2 gap-5">
+            {applySteps.map((s, i) => (
+              <li key={i} className="card-surface flex gap-4">
+                <div className="w-9 h-9 shrink-0 rounded-full bg-navy text-white flex items-center justify-center font-bold">
+                  {i + 1}
                 </div>
-                <div className="mt-5">
-                  <a href="#apply" className="btn-outline text-sm hover:bg-white">Apply</a>
-                </div>
-              </article>
+                <p className="text-muted-foreground">{s}</p>
+              </li>
             ))}
-          </div>
+          </ol>
         </div>
       </section>
 
@@ -126,7 +174,6 @@ function JobSeekers() {
               </div>
               <div className="flex flex-wrap gap-3">
                 <button type="submit" className="btn-primary hover:bg-[#0a2340]">Submit Resume</button>
-                <a href="#" className="btn-outline hover:bg-fog">Browse All Open Roles</a>
               </div>
             </form>
           )}
