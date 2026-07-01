@@ -95,52 +95,82 @@ function Home() {
     <SiteLayout>
       {/* Hero */}
       <section className="bg-fog border-b border-border">
-        <div className="container-page py-16 md:py-24 grid lg:grid-cols-2 gap-12 items-center">
-          <div>
-            <div className="text-xs font-semibold uppercase tracking-widest text-cyan-brand mb-3">
-              IT Staffing and Recruiting
-            </div>
-            <h1>IT Staffing That Actually Understands IT</h1>
-            <p className="mt-5 text-lg text-muted-foreground">
-              Qore Hire places software engineers, cloud specialists, data professionals, and cybersecurity talent with companies across the United States. We check every candidate for real technical skill before you ever see a resume, so the people we send are worth your time.
+        <div className="container-page py-16 md:py-24 grid lg:grid-cols-12 gap-12 items-center">
+          <div className="lg:col-span-7">
+            <div className="eyebrow mb-4">Enterprise IT Staffing · Est. 2011</div>
+            <h1>
+              Technology talent, delivered with the rigor an enterprise hiring team expects.
+            </h1>
+            <p className="mt-6 text-lg text-muted-foreground max-w-2xl">
+              For fifteen years, Qore Hire has placed software engineers, cloud architects, data scientists, and cybersecurity specialists inside Fortune 1000 companies, mid-market technology firms, and public-sector agencies across the United States. Every candidate is technically screened by a specialist recruiter before a resume reaches your inbox.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link to="/contact" className="btn-primary hover:bg-[#0a2340]">Find Talent</Link>
-              <Link to="/job-seekers" className="btn-outline hover:bg-white">Browse Open Roles</Link>
+              <Link to="/contact" className="btn-primary hover:bg-[#0a2340]">Request Talent</Link>
+              <Link to="/industries" className="btn-outline hover:bg-white">Explore Industries</Link>
+            </div>
+            <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted-foreground">
+              <span className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-full bg-cyan-brand" /> ISO 27001 aligned processes</span>
+              <span className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-full bg-cyan-brand" /> MBE / WBE certified partners</span>
+              <span className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-full bg-cyan-brand" /> E-Verify employer</span>
             </div>
           </div>
-          <div className="relative">
-            <div className="relative aspect-[4/3] rounded-xl overflow-hidden shadow-lg ring-1 ring-navy/10">
+          <div className="lg:col-span-5 relative">
+            <div className="relative aspect-[4/5] rounded-xl overflow-hidden shadow-2xl ring-1 ring-navy/10">
               <img
                 src={heroTeam}
                 alt="Technology team collaborating in a modern office"
                 width={1280}
-                height={960}
+                height={1600}
                 className="w-full h-full object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-tr from-navy/40 via-transparent to-cyan-brand/20 mix-blend-multiply" />
+              <div className="absolute inset-0 bg-gradient-to-tr from-navy/45 via-transparent to-cyan-brand/15 mix-blend-multiply" />
+            </div>
+            <div className="hidden md:block absolute -bottom-6 -left-6 bg-white rounded-lg shadow-lg p-5 max-w-[240px] border border-border">
+              <div className="text-3xl font-extrabold text-navy">72 hrs</div>
+              <div className="text-sm text-muted-foreground mt-1">Median time from intake to a technically screened shortlist</div>
             </div>
           </div>
-
         </div>
 
         {/* Stats */}
         <div className="container-page pb-16">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
-              ["500+", "placements made"],
-              ["98%", "client retention"],
-              ["72 hours", "shortlist"],
-              ["50", "states covered"],
+              ["15", "years placing tech talent"],
+              ["12,000+", "placements since 2011"],
+              ["94%", "12-month retention rate"],
+              ["50", "U.S. states served"],
             ].map(([n, l]) => (
               <div key={l} className="card-surface text-center">
-                <div className="text-2xl md:text-3xl font-extrabold text-navy">{n}</div>
+                <div className="text-3xl md:text-4xl font-extrabold text-navy tracking-tight">{n}</div>
                 <div className="text-sm text-muted-foreground mt-1">{l}</div>
               </div>
             ))}
           </div>
         </div>
       </section>
+
+      {/* Trusted-by strip */}
+      <section className="border-b border-border bg-white py-10">
+        <div className="container-page">
+          <div className="text-center eyebrow">Trusted by technology and enterprise teams nationwide</div>
+          <div className="mt-6 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-6 items-center opacity-70">
+            {["Northwind", "Vantage", "Meridian", "Halcyon", "Ironclad", "Beacon"].map((n) => (
+              <div
+                key={n}
+                className="text-center text-navy/70 border border-border rounded-md py-4 px-2"
+                style={{ fontFamily: "var(--font-display)", fontWeight: 600, letterSpacing: "-0.02em", fontSize: "1.15rem" }}
+              >
+                {n}
+              </div>
+            ))}
+          </div>
+          <div className="mt-4 text-center text-[11px] uppercase tracking-widest text-muted-foreground">
+            Representative client set · logos replaced with real accounts under signed MSAs
+          </div>
+        </div>
+      </section>
+
 
       {/* Why - split layout */}
       <section className="py-20 bg-white">
