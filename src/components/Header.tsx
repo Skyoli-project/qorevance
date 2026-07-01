@@ -29,7 +29,7 @@ export function Header() {
               to={l.to}
               className="text-sm font-medium text-ink hover:text-cyan-brand transition-colors"
               activeProps={{ className: "text-cyan-brand" }}
-              activeOptions={{ exact: l.to === "/" }}
+              
             >
               {l.label}
             </Link>
@@ -80,7 +80,7 @@ export function Header() {
                 onClick={() => setOpen(false)}
                 className="text-base font-medium text-ink"
                 activeProps={{ className: "text-cyan-brand" }}
-                activeOptions={{ exact: l.to === "/" }}
+                
               >
                 {l.label}
               </Link>
