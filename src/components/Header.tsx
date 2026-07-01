@@ -3,14 +3,15 @@ import { useState } from "react";
 import { Logo } from "./Logo";
 
 const navLinks = [
-  { to: "/", label: "Home" },
   { to: "/services", label: "Services" },
+  { to: "/industries", label: "Industries" },
   { to: "/employers", label: "For Employers" },
   { to: "/job-seekers", label: "For Job Seekers" },
+  { to: "/insights", label: "Insights" },
   { to: "/about", label: "About" },
-  { to: "/faq", label: "FAQ" },
   { to: "/contact", label: "Contact" },
 ] as const;
+
 
 export function Header() {
   const [open, setOpen] = useState(false);
