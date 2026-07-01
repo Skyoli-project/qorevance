@@ -305,7 +305,144 @@ function Home() {
         </div>
       </section>
 
-      {/* CTA band */}
+      {/* Industries */}
+      <section className="py-20 bg-white">
+        <div className="container-page">
+          <div className="grid lg:grid-cols-12 gap-10 items-end">
+            <div className="lg:col-span-7">
+              <div className="eyebrow">Industries We Serve</div>
+              <h2 className="mt-3">Sector-specialized recruiters, not generalists with a job board.</h2>
+            </div>
+            <p className="lg:col-span-5 text-muted-foreground">
+              A payments engineer, a claims analyst, and a SCADA developer live in three different worlds. Our recruiters specialize by industry so the shortlist is built by someone already fluent in yours.
+            </p>
+          </div>
+          <div className="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {[
+              ["Financial Services", "Core banking, payments, trading, risk"],
+              ["Healthcare and Life Sciences", "EHR, HL7/FHIR, clinical data, HIPAA"],
+              ["Retail and E-Commerce", "Commerce, OMS, personalization, search"],
+              ["Manufacturing", "ERP, MES, warehouse, industrial IoT"],
+              ["Insurance", "Guidewire, claims automation, actuarial data"],
+              ["Telecom and Media", "OSS/BSS, 5G edge, streaming platforms"],
+              ["Energy and Utilities", "Grid, SCADA, field service, GIS"],
+              ["Public Sector", "Cleared talent, digital services, DevSecOps"],
+            ].map(([t, s]) => (
+              <div key={t} className="card-surface">
+                <h3 className="text-base">{t}</h3>
+                <p className="mt-2 text-sm text-muted-foreground">{s}</p>
+              </div>
+            ))}
+          </div>
+          <div className="mt-8">
+            <Link to="/industries" className="font-semibold">See how we staff each industry →</Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Case studies */}
+      <section className="py-20 bg-fog">
+        <div className="container-page">
+          <div className="flex items-baseline justify-between gap-4 flex-wrap">
+            <div>
+              <div className="eyebrow">Client Outcomes</div>
+              <h2 className="mt-2">Selected engagements from the last twelve months.</h2>
+            </div>
+            <span className="text-xs uppercase tracking-widest text-muted-foreground">Sample content</span>
+          </div>
+          <div className="mt-10 grid md:grid-cols-3 gap-6">
+            {[
+              {
+                sector: "Financial Services",
+                headline: "Stood up a 14-person payments modernization team in 9 weeks",
+                body: "A top-25 U.S. bank needed engineering capacity to migrate a legacy card processing platform to an event-driven architecture on AWS. We placed 14 contract-to-hire engineers across backend, platform, and QA in under ten weeks. Eleven converted to full-time within a year.",
+                stat: "9 weeks · 14 hires · 79% conversion",
+              },
+              {
+                sector: "Healthcare",
+                headline: "Rebuilt a payer's HL7 integration bench after two consultancies stalled",
+                body: "A regional payer had a stalled integration program and mounting compliance risk. We assembled a five-person HL7 and FHIR team with prior payer experience, embedded them alongside the client's architects, and cleared the backlog inside a quarter.",
+                stat: "5 hires · 1 quarter · backlog cleared",
+              },
+              {
+                sector: "Retail",
+                headline: "Ran a headless commerce replatform through peak season without a miss",
+                body: "A national specialty retailer needed a MACH-architected replatform in place before Black Friday. We staffed the delivery team, including engineering leads, DevOps, and search specialists, and stayed on through peak. Peak traffic ran without a Sev-1.",
+                stat: "8 hires · zero Sev-1 in peak",
+              },
+            ].map((cs) => (
+              <article key={cs.headline} className="card-surface flex flex-col">
+                <div className="eyebrow">{cs.sector}</div>
+                <h3 className="mt-3">{cs.headline}</h3>
+                <p className="mt-3 text-muted-foreground text-[15px] flex-1">{cs.body}</p>
+                <div className="mt-5 pt-4 border-t border-border text-sm font-semibold text-navy">
+                  {cs.stat}
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Certifications and partnerships */}
+      <section className="py-16 bg-white border-y border-border">
+        <div className="container-page">
+          <div className="grid lg:grid-cols-12 gap-10 items-center">
+            <div className="lg:col-span-4">
+              <div className="eyebrow">Certifications and Partnerships</div>
+              <h2 className="mt-3">Compliance and posture our enterprise clients require.</h2>
+            </div>
+            <div className="lg:col-span-8 grid grid-cols-2 md:grid-cols-4 gap-3">
+              {[
+                ["SOC 2", "Type II aligned"],
+                ["ISO 27001", "Aligned processes"],
+                ["MBE / WBE", "Certified partners"],
+                ["E-Verify", "Employer of record"],
+                ["AWS", "Select Consulting Partner"],
+                ["Microsoft", "Solutions Partner, Digital & App Innovation"],
+                ["Google Cloud", "Services Partner"],
+                ["FedRAMP", "Support for eligible programs"],
+              ].map(([t, s]) => (
+                <div key={t} className="border border-border rounded-lg p-4 text-center bg-fog">
+                  <div className="font-bold text-navy" style={{ fontFamily: "var(--font-display)" }}>{t}</div>
+                  <div className="text-xs text-muted-foreground mt-1 leading-snug">{s}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Insights preview */}
+      <section className="py-20 bg-fog">
+        <div className="container-page">
+          <div className="flex items-baseline justify-between gap-4 flex-wrap">
+            <div>
+              <div className="eyebrow">Insights</div>
+              <h2 className="mt-2">Reports and benchmarks from our delivery team.</h2>
+            </div>
+            <Link to="/insights" className="font-semibold self-end">All insights →</Link>
+          </div>
+          <div className="mt-10 grid md:grid-cols-3 gap-6">
+            {[
+              ["Salary Guide", "2026 U.S. Technology Salary Guide", "Base compensation and contract bill rates for 42 roles across 20 U.S. metros."],
+              ["Market Report", "Where AI hiring is really happening in 2026", "The shift from generalist ML engineers to applied AI engineers, with pay bands."],
+              ["Playbook", "Contract-to-hire agreements that actually convert", "Clauses and evaluation checkpoints that separate engagements that convert from ones that expire."],
+            ].map(([cat, t, b]) => (
+              <article key={t} className="card-surface flex flex-col">
+                <div className="eyebrow">{cat}</div>
+                <h3 className="mt-3">{t}</h3>
+                <p className="mt-3 text-muted-foreground text-[15px] flex-1">{b}</p>
+                <div className="mt-5 pt-4 border-t border-border">
+                  <Link to="/insights" className="font-semibold">Read →</Link>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+
       <section className="bg-navy text-white py-16">
         <div className="container-page text-center">
           <h2 className="text-white">Ready to Hire, or Ready to Get Hired?</h2>
