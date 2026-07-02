@@ -28,16 +28,8 @@ const whyUs: Array<[string, string]> = [
   ["Contract or Full Time", "We place people in both project based and permanent roles, depending on what you are looking for."],
 ];
 
-const rolePills = [
-  "Software Development",
-  "Cloud and DevOps",
-  "Data Analytics and AI",
-  "Cybersecurity",
-  "Infrastructure and Networking",
-  "Project Management",
-  "Quality Assurance and Testing",
-  "Business Analysis",
-];
+
+
 
 const applySteps = [
   "A real person reads your resume, start to finish, before anything gets forwarded to a client. Someone who knows the difference between a data analyst and a data engineer, and screens accordingly.",
