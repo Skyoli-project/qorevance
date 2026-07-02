@@ -1,32 +1,23 @@
 import type { ReactNode } from "react";
 
 /**
- * TwoColList — bold heading on the left (~1/3), description on the right (~2/3),
- * with a thin hairline rule beneath each row. No borders, no fills, no dots.
+ * TwoColList — simple responsive grid of title + body. No hairlines, no dots.
  */
 export function TwoColList({ items }: { items: Array<[string, string]> }) {
   return (
-    <ul className="mt-10 border-t border-border">
+    <div className="mt-10 grid gap-10 md:grid-cols-2 lg:grid-cols-3">
       {items.map(([title, body]) => (
-        <li
-          key={title}
-          className="grid md:grid-cols-3 gap-4 md:gap-10 py-5 md:py-6 border-b border-border"
-        >
-          <div className="md:col-span-1">
-            <h3 className="text-navy">{title}</h3>
-          </div>
-          <div className="md:col-span-2">
-            <p className="text-muted-foreground text-[17px] leading-relaxed">{body}</p>
-          </div>
-        </li>
+        <div key={title}>
+          <h3 className="text-navy text-lg">{title}</h3>
+          <p className="mt-3 text-muted-foreground leading-relaxed">{body}</p>
+        </div>
       ))}
-    </ul>
+    </div>
   );
 }
 
 /**
- * Timeline — vertical line down the left, small solid navy circle with the
- * step number, heading + description on the right.
+ * Timeline — clean numbered steps in a horizontal grid. No vertical rail.
  */
 export function Timeline({
   items,
@@ -36,28 +27,28 @@ export function Timeline({
   numbered?: boolean;
 }) {
   return (
-    <ol className="mt-10 relative">
-      <div
-        aria-hidden
-        className="absolute left-4 top-2 bottom-2 w-px bg-border"
-      />
+    <div className="mt-10 grid gap-10 md:grid-cols-2 lg:grid-cols-3">
       {items.map((it, i) => (
-        <li key={i} className="relative pl-14 pb-10 last:pb-0">
-          <div className="absolute left-0 top-0 w-9 h-9 rounded-full bg-navy text-white flex items-center justify-center font-bold text-sm ring-4 ring-white">
-            {numbered ? i + 1 : "•"}
-          </div>
-          {it.title && <h3 className="text-navy leading-tight">{it.title}</h3>}
-          <p className={`text-muted-foreground text-[17px] leading-relaxed ${it.title ? "mt-2" : ""}`}>
+        <div key={i}>
+          {numbered && (
+            <div className="text-sm font-bold tracking-widest text-cyan-brand">
+              {String(i + 1).padStart(2, "0")}
+            </div>
+          )}
+          {it.title && (
+            <h3 className={`text-navy text-lg ${numbered ? "mt-3" : ""}`}>{it.title}</h3>
+          )}
+          <p className={`text-muted-foreground leading-relaxed ${it.title || numbered ? "mt-3" : ""}`}>
             {it.body}
           </p>
-        </li>
+        </div>
       ))}
-    </ol>
+    </div>
   );
 }
 
 /**
- * EngagementTable — brochure-style comparison table.
+ * EngagementTable — simple card grid, not a brochure table.
  */
 export function EngagementTable({
   rows,
@@ -65,25 +56,16 @@ export function EngagementTable({
   rows: Array<{ model: string; what: string; ideal: string }>;
 }) {
   return (
-    <div className="mt-10 overflow-x-auto">
-      <table className="w-full text-left border-collapse">
-        <thead>
-          <tr className="bg-navy text-white">
-            <th className="py-4 px-5 font-semibold text-sm uppercase tracking-wider w-1/4">Model</th>
-            <th className="py-4 px-5 font-semibold text-sm uppercase tracking-wider w-1/2">What It Is</th>
-            <th className="py-4 px-5 font-semibold text-sm uppercase tracking-wider w-1/4">Ideal For</th>
-          </tr>
-        </thead>
-        <tbody>
-          {rows.map((r) => (
-            <tr key={r.model} className="border-b border-border align-top">
-              <td className="py-3.5 px-5 font-semibold text-navy">{r.model}</td>
-              <td className="py-3.5 px-5 text-muted-foreground">{r.what}</td>
-              <td className="py-3.5 px-5 text-muted-foreground">{r.ideal}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
+    <div className="mt-10 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+      {rows.map((r) => (
+        <div key={r.model}>
+          <h3 className="text-navy text-lg">{r.model}</h3>
+          <p className="mt-3 text-muted-foreground leading-relaxed">{r.what}</p>
+          <p className="mt-4 text-sm text-ink/80">
+            <span className="font-semibold text-navy">Ideal for:</span> {r.ideal}
+          </p>
+        </div>
+      ))}
     </div>
   );
 }
@@ -118,10 +100,6 @@ export function PullQuote({
   );
 }
 
-/**
- * SectionDivider — thin hairline used between white sections in place of
- * alternating background fills.
- */
 export function SectionDivider({ children }: { children?: ReactNode }) {
   return <div className="container-page"><div className="border-t border-border">{children}</div></div>;
 }
