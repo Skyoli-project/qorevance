@@ -207,12 +207,12 @@ function Home() {
           <div className="mt-12 grid gap-10 md:grid-cols-3">
             {steps.map((s) => (
               <div key={s.n}>
-                <div className="text-sm font-bold tracking-widest text-cyan-brand">{s.n}</div>
-                <h3 className="mt-3 text-navy text-lg">{s.title}</h3>
+                <h3 className="text-navy text-lg">{s.title}</h3>
                 <p className="mt-3 text-muted-foreground leading-relaxed">{s.body}</p>
               </div>
             ))}
           </div>
+
         </div>
       </section>
 
