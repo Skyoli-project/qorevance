@@ -29,6 +29,17 @@ export function Footer() {
         </div>
 
         <div>
+          <h4 className="text-white font-semibold text-sm uppercase tracking-wider">For Employers</h4>
+          <ul className="mt-4 space-y-2 text-sm">
+            <li><Link to="/employers" className="text-white/80 hover:text-white">Submit a Job</Link></li>
+            <li><Link to="/services" className="text-white/80 hover:text-white">Direct Hire</Link></li>
+            <li><Link to="/services" className="text-white/80 hover:text-white">Contract Staffing</Link></li>
+            <li><Link to="/services" className="text-white/80 hover:text-white">Managed Staffing</Link></li>
+          </ul>
+        </div>
+
+
+        <div>
           <h4 className="text-white font-semibold text-sm uppercase tracking-wider">For Job Seekers</h4>
           <ul className="mt-4 space-y-2 text-sm">
             <li><Link to="/job-seekers" className="text-white/80 hover:text-white">Submit Your Resume</Link></li>
