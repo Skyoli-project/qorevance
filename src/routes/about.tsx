@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHero, SiteLayout } from "@/components/SiteLayout";
+import { TwoColList } from "@/components/Blocks";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
