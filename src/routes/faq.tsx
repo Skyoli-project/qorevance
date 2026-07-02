@@ -59,10 +59,8 @@ const faqs = [
     q: "Do you place remote, hybrid, and onsite roles?",
     a: "All three. We can help you figure out which makes sense given the role, your budget, and your location.",
   },
-  {
-    q: "What does it cost to work with Qore Hire?",
-    a: "It depends on the engagement type. Contract and contract to hire roles are typically priced as a markup on the bill rate. Direct hire is a placement fee based on compensation. We will walk through exact numbers on your first call.",
-  },
+
+
   {
     q: "How do I apply or submit my resume?",
     a: "Go to the For Job Seekers page and submit your resume, or apply to a specific listing. A recruiter will reach out if your background matches something open or coming up.",
