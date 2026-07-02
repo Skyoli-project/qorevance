@@ -211,24 +211,28 @@ export function IconGrid({ groups }: { groups: IconGroup[] }) {
       {groups.map((g) => (
         <div key={g.category}>
           <div
-            className="text-xs font-semibold text-ink mb-8"
+            className="text-xs font-semibold text-ink mb-10 text-center"
             style={{ textTransform: "uppercase", letterSpacing: "0.18em" }}
           >
             {g.category}
           </div>
-          <div className="grid gap-x-10 gap-y-10 md:grid-cols-3">
+
+          <div className="grid gap-x-10 gap-y-12 md:grid-cols-3">
             {g.items.map((it) => (
-              <div key={it.label}>
-                <HexIcon>
-                  <Glyph name={it.glyph} />
-                </HexIcon>
-                <h3 className="mt-4 text-base text-navy">{it.label}</h3>
-                <p className="mt-2 text-[15px] leading-relaxed text-muted-foreground">
+              <div key={it.label} className="flex flex-col items-center text-center">
+                <div className="flex items-center justify-center">
+                  <HexIcon>
+                    <Glyph name={it.glyph} />
+                  </HexIcon>
+                </div>
+                <h3 className="mt-5 text-base text-navy">{it.label}</h3>
+                <p className="mt-3 text-[15px] leading-relaxed text-muted-foreground max-w-sm">
                   {it.description}
                 </p>
               </div>
             ))}
           </div>
+
         </div>
       ))}
     </div>
