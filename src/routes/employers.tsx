@@ -65,37 +65,19 @@ function Employers() {
             </div>
             <h2>Four steps between your job description and a shortlist worth reading.</h2>
           </div>
-          <div className="mt-14 space-y-16">
-            {vetting.map(([t, b], i) => {
-              const reversed = i % 2 === 1;
-              return (
-                <div
-                  key={t}
-                  className={`grid lg:grid-cols-12 gap-8 items-center ${reversed ? "lg:[&>*:first-child]:col-start-7" : ""}`}
-                >
-                  <div className={`lg:col-span-6 ${reversed ? "lg:order-2" : ""}`}>
-                    <div className="flex items-center gap-4">
-                      <div className="w-12 h-12 shrink-0 rounded-full bg-navy text-white flex items-center justify-center font-bold text-lg">
-                        {i + 1}
-                      </div>
-                      <h3 className="text-2xl">{t}</h3>
-                    </div>
-                    <p className="mt-4 text-muted-foreground text-lg">{b}</p>
-                  </div>
-                  <div className={`lg:col-span-6 ${reversed ? "lg:order-1" : ""}`}>
-                    <div className="aspect-[5/3] rounded-xl bg-gradient-to-br from-navy to-cyan-brand relative overflow-hidden flex items-center justify-center">
-                      <span className="text-white/90 text-6xl font-bold" style={{ fontFamily: "var(--font-display)" }}>
-                        0{i + 1}
-                      </span>
-                      <div className="absolute inset-0 opacity-20" style={{
-                        backgroundImage: "radial-gradient(circle at 20% 30%, rgba(255,255,255,0.3), transparent 40%), radial-gradient(circle at 80% 70%, rgba(255,255,255,0.2), transparent 40%)",
-                      }} />
-                    </div>
-                  </div>
+          <ol className="mt-10 grid md:grid-cols-2 gap-5">
+            {vetting.map(([t, b], i) => (
+              <li key={t} className="card-surface flex gap-4">
+                <div className="w-9 h-9 shrink-0 rounded-full bg-navy text-white flex items-center justify-center font-bold">
+                  {i + 1}
                 </div>
-              );
-            })}
-          </div>
+                <div>
+                  <h3 className="text-lg">{t}</h3>
+                  <p className="mt-2 text-muted-foreground text-[15px]">{b}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
         </div>
       </section>
 
@@ -124,28 +106,6 @@ function Employers() {
                 <p className="mt-3 text-muted-foreground">{b}</p>
               </article>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Meet Your Account Manager */}
-      <section className="py-20 bg-fog">
-        <div className="container-page max-w-4xl">
-          <div className="card-surface flex flex-col md:flex-row gap-8 items-center md:items-start">
-            <div className="w-32 h-32 shrink-0 rounded-full bg-gradient-to-br from-navy to-cyan-brand flex items-center justify-center text-white text-3xl font-bold" style={{ fontFamily: "var(--font-display)" }}>
-              MB
-            </div>
-            <div>
-              <div className="text-xs font-semibold uppercase tracking-widest text-cyan-brand">Meet Your Account Manager</div>
-              <h3 className="mt-2 text-2xl">Morgan Blake</h3>
-              <p className="text-sm text-muted-foreground">Senior Account Manager, Qore Hire</p>
-              <blockquote className="mt-4 text-lg text-ink/90 border-l-4 border-cyan-brand pl-4">
-                “My job is to actually understand your team before I send you anyone. I would rather ask three extra questions upfront than waste your time with the wrong resume.”
-              </blockquote>
-              <p className="mt-4 text-xs uppercase tracking-widest text-muted-foreground">
-                Sample profile, replace with a real team member before launch.
-              </p>
-            </div>
           </div>
         </div>
       </section>
