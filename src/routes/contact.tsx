@@ -35,7 +35,7 @@ function Contact() {
         intro="Whether you are hiring or looking for your next role, reach out and we will get back to you within a business day."
       />
 
-      <section className="py-20 bg-white">
+      <section className="py-16 bg-white">
         <div className="container-page grid lg:grid-cols-2 gap-10">
           {/* Form */}
           <div>
