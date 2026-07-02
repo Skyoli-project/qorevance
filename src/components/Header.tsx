@@ -16,12 +16,12 @@ export function Header() {
   const [open, setOpen] = useState(false);
   return (
     <header className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-border">
-      <div className="container-page flex items-center justify-between h-16">
+      <div className="container-page flex items-center justify-between h-20">
         <Link to="/" className="shrink-0" aria-label="Qore Hire home">
           <Logo />
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-6" aria-label="Primary">
+        <nav className="hidden lg:flex items-center gap-7" aria-label="Primary">
           {navLinks.map((l) => (
             <Link
               key={l.to}
@@ -34,13 +34,7 @@ export function Header() {
           ))}
         </nav>
 
-        <div className="hidden md:flex items-center gap-4">
-          <a
-            href="tel:+18005550100"
-            className="text-sm font-medium text-ink hover:text-cyan-brand"
-          >
-            (800) 555-0100
-          </a>
+        <div className="hidden md:flex items-center gap-3">
           <Link
             to="/employers"
             className="btn-outline text-sm hover:bg-fog"
@@ -54,6 +48,7 @@ export function Header() {
             Find Talent
           </Link>
         </div>
+
 
 
         <button

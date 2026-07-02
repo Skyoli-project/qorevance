@@ -89,16 +89,16 @@ const howWeWork = [
 function Home() {
   return (
     <SiteLayout>
-      {/* Hero — fog background (kept) */}
+      {/* Hero */}
       <section className="bg-fog border-b border-border">
-        <div className="container-page py-16 md:py-24 grid lg:grid-cols-12 gap-12 items-center">
+        <div className="container-page py-14 md:py-20 grid lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-7">
             <div className="eyebrow mb-4">IT Staffing and Recruiting</div>
             <h1>
               Technology talent, delivered with the rigor an enterprise hiring team expects.
             </h1>
             <p className="mt-6 text-lg text-muted-foreground max-w-2xl">
-              Qore Hire places software engineers, cloud specialists, data professionals, and cybersecurity talent with companies across the United States. We check every candidate for real technical skill before you ever see a resume, so the people we send are worth your time.
+              Qore Hire places software engineers, cloud specialists, data professionals, and cybersecurity talent with companies across the United States. Every candidate is technically screened by a specialist recruiter before you see a resume, so the shortlist you review is short for a reason.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link to="/contact" className="btn-primary hover:bg-[#0a2340]">Request Talent</Link>
@@ -120,81 +120,116 @@ function Home() {
         </div>
       </section>
 
-      {/* Why Clients Work With Us — two column list */}
-      <section className="py-20 bg-white">
-        <div className="container-page">
-          <div className="max-w-3xl">
-            <h2>Why Clients Work With Us</h2>
-          </div>
-          <TwoColList items={whyCards} />
-          <div className="mt-8">
-            <a href="#process" className="font-medium text-navy underline underline-offset-4">See how we work</a>
-          </div>
-        </div>
-      </section>
-
-      {/* Roles — two column list */}
-      <section className="py-20 bg-white border-t border-border">
-        <div className="container-page">
-          <div className="max-w-3xl">
-            <h2>Technology Roles We Staff</h2>
-            <p className="mt-4 text-muted-foreground max-w-3xl">
-              Different roles need different sourcing. Here is where we spend most of our time.
+      {/* Why Clients Work With Us — split editorial */}
+      <section className="py-16 bg-white">
+        <div className="container-page grid lg:grid-cols-12 gap-12">
+          <div className="lg:col-span-4">
+            <div className="eyebrow mb-3">Why Clients Work With Us</div>
+            <h2>Built for the roles a generalist recruiter cannot fill.</h2>
+            <p className="mt-5 text-muted-foreground">
+              We are a specialist IT staffing firm, which means our recruiters, our sourcing channels, and our screening process were all built for technology hiring. The five points on the right are the reasons clients stay with us past the first placement.
             </p>
+            <a href="#process" className="inline-block mt-6 font-medium text-navy underline underline-offset-4">
+              See how we work
+            </a>
           </div>
-          <IconGrid groups={roleGroups} />
+          <div className="lg:col-span-8">
+            <TwoColList items={whyCards} />
+          </div>
         </div>
       </section>
 
-      {/* Engagements — table */}
-      <section className="py-20 bg-white border-t border-border">
+      {/* Roles */}
+      <section className="py-16 bg-white border-t border-border">
+        <div className="container-page">
+          <div className="grid lg:grid-cols-12 gap-12">
+            <div className="lg:col-span-4">
+              <div className="eyebrow mb-3">Technology Roles We Staff</div>
+              <h2>Nine practice areas, one specialist recruiter per search.</h2>
+              <p className="mt-5 text-muted-foreground">
+                Every practice area is owned by a recruiter who works those roles full time. That is how a systems administrator search does not end up with cloud architect resumes, and how a data engineer search does not end up with data analysts.
+              </p>
+            </div>
+            <div className="lg:col-span-8">
+              <IconGrid groups={roleGroups} />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Engagements */}
+      <section className="py-16 bg-fog border-t border-border">
         <div className="container-page">
           <div className="max-w-3xl">
+            <div className="eyebrow mb-3">Engagement Models</div>
             <h2>How We Structure Engagements</h2>
-            <p className="mt-4 text-muted-foreground">
-              We offer a few ways to bring someone on, depending on what you are trying to solve.
+            <p className="mt-4 text-muted-foreground text-lg">
+              Most hiring problems fall into one of four shapes. Pick the model that matches the outcome you need. If you are not sure, we will help you decide on the first call.
             </p>
           </div>
           <EngagementTable rows={engagementRows} />
           <div className="mt-8">
-            <Link to="/services" className="font-medium text-navy underline underline-offset-4">See all services</Link>
+            <Link to="/services" className="font-medium text-navy underline underline-offset-4">
+              See all services
+            </Link>
           </div>
         </div>
       </section>
 
-      {/* Steps — timeline */}
-      <section id="process" className="py-20 bg-white border-t border-border scroll-mt-20">
-        <div className="container-page max-w-4xl">
-          <h2>What Happens After You Call Us</h2>
-          <Timeline items={steps} />
-        </div>
-      </section>
-
-      {/* Why this matters — kept as accented callout */}
-      <section className="py-20 bg-white border-t border-border">
-        <div className="container-page">
-          <div className="border-l-4 border-cyan-brand pl-8 py-2 max-w-4xl">
-            <h2>Why This Work Matters</h2>
-            <p className="mt-4 text-lg text-ink/90">
-              A hiring mistake in a technical role is expensive. It costs the salary, the ramp up time, and the momentum of whatever that person was supposed to build. Our job is to lower that risk. A good interview and a good hire are not the same thing, and our screening is built around that gap.
+      {/* Process — timeline in a split layout */}
+      <section id="process" className="py-16 bg-white border-t border-border scroll-mt-20">
+        <div className="container-page grid lg:grid-cols-12 gap-12">
+          <div className="lg:col-span-4">
+            <div className="eyebrow mb-3">Our Process</div>
+            <h2>What Happens After You Call Us</h2>
+            <p className="mt-5 text-muted-foreground">
+              A defined, six-step delivery process. You always know where the search stands, who has been screened, and what is coming next.
             </p>
           </div>
+          <div className="lg:col-span-8">
+            <Timeline items={steps} />
+          </div>
         </div>
       </section>
 
-      {/* How We Work — timeline */}
-      <section className="py-20 bg-white border-t border-border">
-        <div className="container-page max-w-4xl">
-          <h2>How We Work</h2>
-          <p className="mt-4 text-lg text-muted-foreground">
-            A simple, direct process built around specialist recruiters, technical screening, and honest communication with both sides.
-          </p>
-          <Timeline items={howWeWork} />
+      {/* Why this matters — editorial callout */}
+      <section className="py-16 bg-white border-t border-border">
+        <div className="container-page">
+          <div className="grid lg:grid-cols-12 gap-12 items-start max-w-6xl">
+            <div className="lg:col-span-3">
+              <div className="eyebrow">Point of View</div>
+            </div>
+            <div className="lg:col-span-9 border-l-4 border-cyan-brand pl-8">
+              <h2>Why This Work Matters</h2>
+              <p className="mt-4 text-lg text-ink/90">
+                A hiring mistake in a technical role is expensive. It costs the salary, the ramp up time, and the momentum of whatever that person was supposed to build. Our job is to lower that risk. A good interview and a good hire are not the same thing, and our screening is built around that gap.
+              </p>
+              <p className="mt-4 text-muted-foreground">
+                That principle shapes everything downstream: how we run intake calls, how we structure the technical screen, how we brief candidates before an interview, and how we stay involved after a placement. It is why our clients come back for the next requisition.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* How We Work */}
+      <section className="py-16 bg-fog border-t border-border">
+        <div className="container-page grid lg:grid-cols-12 gap-12">
+          <div className="lg:col-span-4">
+            <div className="eyebrow mb-3">Delivery Method</div>
+            <h2>How We Work</h2>
+            <p className="mt-5 text-muted-foreground">
+              A simple, direct process built around specialist recruiters, technical screening, and honest communication with both sides of the search.
+            </p>
+          </div>
+          <div className="lg:col-span-8">
+            <Timeline items={howWeWork} />
+          </div>
         </div>
       </section>
 
       {/* Closing CTA */}
-      <section className="bg-navy text-white py-16">
+      <section className="bg-navy text-white py-14">
         <div className="container-page text-center">
           <h2 className="text-white">Ready to Hire, or Ready to Get Hired?</h2>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
@@ -210,3 +245,4 @@ function Home() {
     </SiteLayout>
   );
 }
+

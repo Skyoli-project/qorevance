@@ -25,7 +25,8 @@ export function PageHero({
 }) {
   return (
     <section className="bg-fog border-b border-border">
-      <div className="container-page py-14 md:py-20 max-w-4xl">
+      <div className="container-page py-12 md:py-16 max-w-4xl">
+
         {eyebrow && (
           <div className="text-xs font-semibold uppercase tracking-widest text-cyan-brand mb-3">
             {eyebrow}

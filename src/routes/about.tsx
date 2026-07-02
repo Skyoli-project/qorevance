@@ -37,7 +37,7 @@ function About() {
       />
 
       {/* Who we are */}
-      <section className="py-20 bg-white">
+      <section className="py-16 bg-white">
         <div className="container-page max-w-3xl space-y-5 text-lg text-ink/90">
           <p>
             Qore Hire is a U.S. based IT staffing and recruiting firm. We only work in technology: software development, data science and AI, cloud infrastructure, cybersecurity, and related roles, so the people running your search actually understand what they are hiring for.
@@ -61,7 +61,7 @@ function About() {
       </section>
 
       {/* Values */}
-      <section className="py-20 bg-white">
+      <section className="py-16 bg-white">
         <div className="container-page">
           <div className="eyebrow">What We Stand For</div>
           <h2 className="mt-3">Four principles that show up in every engagement.</h2>

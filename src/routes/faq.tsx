@@ -79,7 +79,7 @@ function FAQ() {
         intro="Straight answers about how we work, what we charge, and what to expect from our process."
       />
 
-      <section className="py-20 bg-white">
+      <section className="py-16 bg-white">
         <div className="container-page max-w-3xl">
           <div className="divide-y divide-border border border-border rounded-lg bg-white">
             {faqs.map((f, i) => {

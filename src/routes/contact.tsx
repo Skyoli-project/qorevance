@@ -35,7 +35,7 @@ function Contact() {
         intro="Whether you are hiring or looking for your next role, reach out and we will get back to you within a business day."
       />
 
-      <section className="py-20 bg-white">
+      <section className="py-16 bg-white">
         <div className="container-page grid lg:grid-cols-2 gap-10">
           {/* Form */}
           <div>
@@ -79,8 +79,8 @@ function Contact() {
           <div>
             <h2>Contact Details</h2>
             <div className="mt-6 card-surface space-y-4">
-              <Detail label="Phone" value={<a href="tel:+18005550100" className="font-semibold">(800) 555-0100</a>} />
               <Detail label="Email" value={<a href="mailto:info@qorehire.com" className="font-semibold">info@qorehire.com</a>} />
+
               <Detail label="Location" value="United States, nationwide" />
               <Detail label="Business Hours" value="Monday to Friday, 8am to 6pm CT" />
               <div>
