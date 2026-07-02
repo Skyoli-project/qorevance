@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHero, SiteLayout } from "@/components/SiteLayout";
+import { TwoColList, Timeline } from "@/components/Blocks";
 import { type FormEvent, useState } from "react";
 
 export const Route = createFileRoute("/employers")({
