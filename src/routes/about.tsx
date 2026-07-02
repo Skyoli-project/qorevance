@@ -65,14 +65,7 @@ function About() {
         <div className="container-page">
           <div className="eyebrow">What We Stand For</div>
           <h2 className="mt-3">Four principles that show up in every engagement.</h2>
-          <div className="mt-10 grid md:grid-cols-2 gap-6">
-            {values.map(([t, b]) => (
-              <article key={t} className="card-surface">
-                <h3>{t}</h3>
-                <p className="mt-3 text-muted-foreground">{b}</p>
-              </article>
-            ))}
-          </div>
+          <TwoColList items={values as Array<[string, string]>} />
         </div>
       </section>
 
