@@ -28,25 +28,22 @@ export const Route = createFileRoute("/services")({
 const engagements = [
   {
     title: "Contract Staffing",
-    body: "You get a skilled technology professional for a defined period, and we handle the employment side of things. You manage the work.",
-    ideal: "short term projects, seasonal workload spikes, and specialized work that does not need a permanent hire.",
+    body: "A skilled technology professional for a defined period. We handle the employment side, you manage the work. Well suited to short term projects, seasonal workload spikes, and specialized work that does not need a permanent hire.",
   },
   {
     title: "Contract to Hire",
-    body: "A candidate works with you on a contract basis first. If it is working after a set period, you convert them to a full time employee.",
-    ideal: "teams that want proof before committing long term.",
+    body: "A candidate works with you on a contract basis first. If it is working after a set period, you convert them to a full time employee. A good fit for teams that want proof before committing long term.",
   },
   {
     title: "Direct Hire",
-    body: "We run the search, screening, and negotiation, and deliver a candidate ready for a permanent offer.",
-    ideal: "roles where you need someone in for the long haul from day one.",
+    body: "We run the search, screening, and negotiation, and deliver a candidate ready for a permanent offer. Best for roles where you need someone in for the long haul from day one.",
   },
   {
     title: "Managed Staffing",
-    body: "For larger, multi role initiatives, we take on sourcing, onboarding, check ins, and reporting, as if we were part of your internal recruiting team.",
-    ideal: "teams scaling several roles or standing up a new function quickly.",
+    body: "For larger, multi role initiatives, we take on sourcing, onboarding, check ins, and reporting, as if we were part of your internal recruiting team. Made for teams scaling several roles or standing up a new function quickly.",
   },
 ];
+
 
 const specialtyGroups: IconGroup[] = [
   {
@@ -85,23 +82,23 @@ function Services() {
         intro="We work with companies that need technical talent and cannot afford to get the hire wrong. Below are the ways we engage and the roles we fill most often."
       />
 
-      <section className="py-16 bg-white">
+      <section className="py-12 bg-white">
         <div className="container-page">
           <h2>Engagement Models</h2>
           <EngagementTable
-            rows={engagements.map((e) => ({ model: e.title, what: e.body, ideal: e.ideal }))}
+            rows={engagements.map((e) => ({ model: e.title, what: e.body }))}
           />
         </div>
       </section>
 
-      <section className="py-16 bg-white border-t border-border">
+      <section className="py-12 bg-white border-t border-border">
         <div className="container-page">
           <h2>Technical Specialties</h2>
           <IconGrid groups={specialtyGroups} />
         </div>
       </section>
 
-      <section className="py-16 bg-white">
+      <section className="py-12 bg-white">
         <div className="container-page text-center">
           <p className="text-lg text-ink">Not sure which model fits?</p>
           <Link to="/contact" className="btn-primary mt-5 hover:bg-[#0a2340]">

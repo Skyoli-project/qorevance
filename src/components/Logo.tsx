@@ -2,8 +2,8 @@ export function Logo({ className = "" }: { className?: string }) {
   return (
     <div className={`flex items-center gap-3 ${className}`}>
       <svg
-        width="46"
-        height="52"
+        width="58"
+        height="64"
         viewBox="0 0 38 42"
         fill="none"
         aria-hidden="true"
@@ -21,11 +21,11 @@ export function Logo({ className = "" }: { className?: string }) {
         <circle cx="19" cy="28" r="2.4" fill="#2E8FE0" />
       </svg>
       <div className="leading-none">
-        <div className="text-2xl font-extrabold tracking-tight">
+        <div className="text-3xl font-extrabold tracking-tight">
           <span className="text-navy">Qore</span>
           <span className="text-cyan-brand">Hire</span>
         </div>
-        <div className="mt-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-ink/60">
+        <div className="mt-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-ink/60">
           IT Staffing &amp; Recruiting
         </div>
       </div>

@@ -37,7 +37,7 @@ function About() {
       />
 
       {/* Who we are */}
-      <section className="py-16 bg-white">
+      <section className="py-12 bg-white">
         <div className="container-page max-w-3xl space-y-5 text-lg text-ink/90">
           <p>
             Qore Hire is a U.S. based IT staffing and recruiting firm. We only work in technology: software development, data science and AI, cloud infrastructure, cybersecurity, and related roles, so the people running your search actually understand what they are hiring for.
@@ -49,7 +49,7 @@ function About() {
       </section>
 
       {/* Mission */}
-      <section className="py-16 bg-white">
+      <section className="py-12 bg-white">
         <div className="container-page">
           <div className="border-l-4 border-cyan-brand bg-fog p-8 md:p-12 rounded-r-lg max-w-4xl">
             <div className="eyebrow">Our Mission</div>
@@ -61,7 +61,7 @@ function About() {
       </section>
 
       {/* Values */}
-      <section className="py-16 bg-white">
+      <section className="py-12 bg-white">
         <div className="container-page">
           <div className="eyebrow">What We Stand For</div>
           <h2 className="mt-3">Four principles that show up in every engagement.</h2>
@@ -70,7 +70,7 @@ function About() {
       </section>
 
       {/* CTA */}
-      <section className="py-16 bg-white">
+      <section className="py-12 bg-white">
         <div className="container-page text-center">
           <h2>Let's talk about what you are hiring for.</h2>
           <div className="mt-6 flex flex-wrap justify-center gap-3">

@@ -21,7 +21,7 @@ export function TwoColList({ items }: { items: Array<[string, string]> }) {
  */
 export function Timeline({
   items,
-  numbered = true,
+  numbered = false,
 }: {
   items: Array<{ title?: string; body: string }>;
   numbered?: boolean;
@@ -53,7 +53,7 @@ export function Timeline({
 export function EngagementTable({
   rows,
 }: {
-  rows: Array<{ model: string; what: string; ideal: string }>;
+  rows: Array<{ model: string; what: string }>;
 }) {
   return (
     <div className="mt-10 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
@@ -61,14 +61,12 @@ export function EngagementTable({
         <div key={r.model}>
           <h3 className="text-navy text-lg">{r.model}</h3>
           <p className="mt-3 text-muted-foreground leading-relaxed">{r.what}</p>
-          <p className="mt-4 text-sm text-ink/80">
-            <span className="font-semibold text-navy">Ideal for:</span> {r.ideal}
-          </p>
         </div>
       ))}
     </div>
   );
 }
+
 
 /**
  * PullQuote — large serif pull quote with small-caps attribution.

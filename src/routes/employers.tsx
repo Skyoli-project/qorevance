@@ -69,7 +69,7 @@ function Employers() {
         intro="A bad technical hire is expensive, in salary, in ramp up time, and in whatever that person was supposed to be building. We handle the sourcing and screening so you only meet candidates worth your time."
       />
 
-      <section className="py-16 bg-white">
+      <section className="py-12 bg-white">
         <div className="container-page max-w-4xl">
           <div className="max-w-2xl">
             <div className="eyebrow mb-3">Our Vetting Process</div>
@@ -80,14 +80,14 @@ function Employers() {
       </section>
 
 
-      <section className="py-16 bg-white border-t border-border">
+      <section className="py-12 bg-white border-t border-border">
         <div className="container-page">
           <h2>Industries We Serve</h2>
           <IconGrid groups={industryGroups} />
         </div>
       </section>
 
-      <section className="py-16 bg-white border-t border-border">
+      <section className="py-12 bg-white border-t border-border">
         <div className="container-page">
           <h2>Why Employers Choose Us</h2>
           <TwoColList items={whyChoose as Array<[string, string]>} />
@@ -95,7 +95,7 @@ function Employers() {
       </section>
 
 
-      <section className="py-16 bg-fog border-t border-border">
+      <section className="py-12 bg-fog border-t border-border">
         <div className="container-page max-w-3xl">
           <h2>Submit a Job</h2>
           <p className="mt-3 text-muted-foreground">

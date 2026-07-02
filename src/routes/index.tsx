@@ -58,10 +58,7 @@ const why = [
     title: "Shortlists in a Week",
     body: "Sourcing and screening happen in parallel. Most clients see a shortlist within their first week.",
   },
-  {
-    title: "Nationwide Reach",
-    body: "We place talent in every major U.S. technology market for remote, hybrid, and onsite roles.",
-  },
+
   {
     title: "One Point of Contact",
     body: "One account manager who learns your stack and your standards, not a rotating cast of recruiters.",
@@ -111,7 +108,7 @@ function Home() {
     <SiteLayout>
       {/* Hero */}
       <section className="bg-fog border-b border-border">
-        <div className="container-page py-14 md:py-20 grid lg:grid-cols-12 gap-12 items-center">
+        <div className="container-page py-10 md:py-14 grid lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-7">
             <div className="eyebrow mb-4">IT Staffing and Recruiting</div>
             <h1>
@@ -141,7 +138,7 @@ function Home() {
       </section>
 
       {/* Services */}
-      <section className="py-16 bg-white">
+      <section className="py-12 bg-white">
         <div className="container-page">
           <div className="max-w-3xl">
             <h2>Our Services</h2>
@@ -166,7 +163,7 @@ function Home() {
       </section>
 
       {/* Why Qore Hire */}
-      <section className="py-16 bg-fog border-t border-border">
+      <section className="py-12 bg-fog border-t border-border">
         <div className="container-page">
           <div className="max-w-3xl">
             <h2>Why Companies Choose Qore Hire</h2>
@@ -186,7 +183,7 @@ function Home() {
       </section>
 
       {/* Practice Areas */}
-      <section className="py-16 bg-white border-t border-border">
+      <section className="py-12 bg-white border-t border-border">
         <div className="container-page">
           <div className="max-w-3xl">
             <h2>Practice Areas</h2>
@@ -199,7 +196,7 @@ function Home() {
       </section>
 
       {/* Process */}
-      <section className="py-16 bg-fog border-t border-border">
+      <section className="py-12 bg-fog border-t border-border">
         <div className="container-page">
           <div className="max-w-3xl">
             <h2>How We Work</h2>
@@ -210,12 +207,12 @@ function Home() {
           <div className="mt-12 grid gap-10 md:grid-cols-3">
             {steps.map((s) => (
               <div key={s.n}>
-                <div className="text-sm font-bold tracking-widest text-cyan-brand">{s.n}</div>
-                <h3 className="mt-3 text-navy text-lg">{s.title}</h3>
+                <h3 className="text-navy text-lg">{s.title}</h3>
                 <p className="mt-3 text-muted-foreground leading-relaxed">{s.body}</p>
               </div>
             ))}
           </div>
+
         </div>
       </section>
 

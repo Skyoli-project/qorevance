@@ -13,7 +13,6 @@ export function SiteLayout({ children }: { children: ReactNode }) {
 }
 
 export function PageHero({
-  eyebrow,
   title,
   intro,
   children,
@@ -25,17 +24,12 @@ export function PageHero({
 }) {
   return (
     <section className="bg-fog border-b border-border">
-      <div className="container-page py-12 md:py-16 max-w-4xl">
-
-        {eyebrow && (
-          <div className="text-xs font-semibold uppercase tracking-widest text-cyan-brand mb-3">
-            {eyebrow}
-          </div>
-        )}
+      <div className="container-page py-10 md:py-14 max-w-4xl">
         <h1>{title}</h1>
-        {intro && <p className="mt-5 text-lg text-muted-foreground">{intro}</p>}
+        {intro && <p className="mt-4 text-lg text-muted-foreground">{intro}</p>}
         {children && <div className="mt-6">{children}</div>}
       </div>
     </section>
   );
 }
+

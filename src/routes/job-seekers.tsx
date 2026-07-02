@@ -28,16 +28,8 @@ const whyUs: Array<[string, string]> = [
   ["Contract or Full Time", "We place people in both project based and permanent roles, depending on what you are looking for."],
 ];
 
-const rolePills = [
-  "Software Development",
-  "Cloud and DevOps",
-  "Data Analytics and AI",
-  "Cybersecurity",
-  "Infrastructure and Networking",
-  "Project Management",
-  "Quality Assurance and Testing",
-  "Business Analysis",
-];
+
+
 
 const applySteps = [
   "A real person reads your resume, start to finish, before anything gets forwarded to a client. Someone who knows the difference between a data analyst and a data engineer, and screens accordingly.",
@@ -66,7 +58,7 @@ function JobSeekers() {
         </div>
       </PageHero>
 
-      <section className="py-16 bg-white">
+      <section className="py-12 bg-white">
         <div className="container-page">
           <h2>Why Work With Us</h2>
           <TwoColList items={whyUs} />
@@ -74,35 +66,18 @@ function JobSeekers() {
       </section>
 
 
-      {/* Roles We Typically Fill */}
-      <section className="py-16 bg-white border-t border-border">
-        <div className="container-page max-w-4xl">
-          <h2>Roles We Typically Fill</h2>
-          <p className="mt-4 text-muted-foreground text-lg">
-            We do not post every opening publicly, and listings go stale fast. These are the kinds of roles we place most often. Submit your resume and we will reach out if something matches.
-          </p>
-          <ul className="mt-8 flex flex-wrap gap-3">
-            {rolePills.map((r) => (
-              <li
-                key={r}
-                className="inline-flex items-center rounded-full border border-navy/20 bg-fog px-4 py-2 text-sm font-medium text-navy hover:border-cyan-brand hover:bg-white transition-colors"
-              >
-                {r}
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
+
+
 
       {/* What Happens After You Apply */}
-      <section className="py-16 bg-white border-t border-border">
+      <section className="py-12 bg-white border-t border-border">
         <div className="container-page max-w-4xl">
           <h2>What Happens After You Apply</h2>
           <Timeline items={applySteps.map((s) => ({ body: s }))} />
         </div>
       </section>
 
-      <section id="apply" className="py-16 bg-white">
+      <section id="apply" className="py-12 bg-white">
         <div className="container-page max-w-3xl">
           <h2>Submit Your Resume</h2>
           <p className="mt-3 text-muted-foreground">
