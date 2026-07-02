@@ -20,7 +20,7 @@ export const Route = createFileRoute("/about")({
   component: About,
 });
 
-const values = [
+const values: Array<[string, string]> = [
   ["Technical Rigor", "Every candidate is technically screened by a specialist recruiter, then reviewed by a delivery lead before a resume reaches the client."],
   ["Speed With Honesty", "We publish target timelines at the start of an engagement and update the client weekly. If a role needs adjusting, we say so."],
   ["Placements That Last", "We optimize for twelve-month retention, not initial fill. Our commercial model has an extended replacement window because we mean it."],
