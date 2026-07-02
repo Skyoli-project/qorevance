@@ -211,11 +211,12 @@ export function IconGrid({ groups }: { groups: IconGroup[] }) {
       {groups.map((g) => (
         <div key={g.category}>
           <div
-            className="text-xs font-semibold text-ink mb-8"
+            className="text-xs font-semibold text-ink mb-10 text-center"
             style={{ textTransform: "uppercase", letterSpacing: "0.18em" }}
           >
             {g.category}
           </div>
+
           <div className="grid gap-x-10 gap-y-12 md:grid-cols-3">
             {g.items.map((it) => (
               <div key={it.label} className="flex flex-col items-center text-center">
