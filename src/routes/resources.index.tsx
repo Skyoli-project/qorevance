@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHero, SiteLayout } from "@/components/SiteLayout";
 
-export const Route = createFileRoute("/insights/")({
+export const Route = createFileRoute("/resources/")({
   head: () => ({
     meta: [
       { title: "IT Career Insights & Hiring Blog | Qore Hire" },
@@ -16,9 +16,9 @@ export const Route = createFileRoute("/insights/")({
         content:
           "Resume tips, IT job market trends, and free certifications you can use to move your tech career forward.",
       },
-      { property: "og:url", content: "https://qorehire.com/insights" },
+      { property: "og:url", content: "https://qorehire.com/resources" },
     ],
-    links: [{ rel: "canonical", href: "https://qorehire.com/insights" }],
+    links: [{ rel: "canonical", href: "https://qorehire.com/resources" }],
   }),
   component: Insights,
 });
@@ -67,7 +67,7 @@ function Insights() {
             {posts.map((p) => (
               <li key={p.slug}>
                 <Link
-                  to="/insights/$slug"
+                  to="/resources/$slug"
                   params={{ slug: p.slug }}
                   className="card-surface block h-full hover:border-cyan-brand transition-colors"
                 >

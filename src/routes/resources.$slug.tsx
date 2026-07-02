@@ -257,7 +257,7 @@ const posts: Record<string, Post> = {
   },
 };
 
-export const Route = createFileRoute("/insights/$slug")({
+export const Route = createFileRoute("/resources/$slug")({
   loader: ({ params }) => {
     const post = posts[params.slug];
     if (!post) throw notFound();
@@ -268,7 +268,7 @@ export const Route = createFileRoute("/insights/$slug")({
       return { meta: [{ title: "Article not found | Qore Hire" }, { name: "robots", content: "noindex" }] };
     }
     const { post } = loaderData;
-    const url = `https://qorehire.com/insights/${post.slug}`;
+    const url = `https://qorehire.com/resources/${post.slug}`;
     return {
       meta: [
         { title: post.metaTitle },
@@ -286,7 +286,7 @@ export const Route = createFileRoute("/insights/$slug")({
     <SiteLayout>
       <PageHero title="Article not found" intro="That article does not exist or has moved." />
       <div className="container-page py-12">
-        <Link to="/insights" className="btn-primary hover:bg-[#0a2340]">Back to Insights</Link>
+        <Link to="/resources" className="btn-primary hover:bg-[#0a2340]">Back to Insights</Link>
       </div>
     </SiteLayout>
   ),
@@ -302,7 +302,7 @@ function PostPage() {
     datePublished: post.date,
     author: { "@type": "Organization", name: "Qore Hire" },
     publisher: { "@type": "Organization", name: "Qore Hire" },
-    mainEntityOfPage: `https://qorehire.com/insights/${post.slug}`,
+    mainEntityOfPage: `https://qorehire.com/resources/${post.slug}`,
   };
   return (
     <SiteLayout>
@@ -314,7 +314,7 @@ function PostPage() {
           {post.content}
         </div>
         <div className="container-page max-w-3xl mt-12 flex flex-wrap gap-3">
-          <Link to="/insights" className="btn-outline hover:bg-fog">More Insights</Link>
+          <Link to="/resources" className="btn-outline hover:bg-fog">More Insights</Link>
           <Link to="/job-seekers" className="btn-primary hover:bg-[#0a2340]">Submit Your Resume</Link>
         </div>
       </article>
