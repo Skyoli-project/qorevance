@@ -73,29 +73,30 @@ const roleGroups: IconGroup[] = [
   {
     category: "Engineering",
     items: [
-      { glyph: "software", label: "Software Development", description: "Full stack, mobile, and platform engineers." },
-      { glyph: "cloud", label: "Cloud and DevOps", description: "AWS, Azure, and GCP engineers and architects." },
-      { glyph: "emerging", label: "Emerging Technology", description: "Blockchain, IoT, and AR/VR specialists." },
+      { glyph: "software", label: "Software Development", description: "Full stack, front end, back end, and mobile engineers working across React, Node, Python, .NET, Java, Go, iOS, and Android, from greenfield builds to legacy modernization." },
+      { glyph: "cloud", label: "Cloud and DevOps", description: "AWS, Azure, and GCP engineers and architects who own infrastructure end to end: Terraform, Kubernetes, CI/CD pipelines, observability, and the pages that come in at 2 a.m." },
+      { glyph: "emerging", label: "Emerging Technology", description: "Blockchain, IoT, and AR/VR practitioners with production experience, not weekend project resumes. A smaller but active bench for specialized initiatives." },
     ],
   },
   {
     category: "Data and Security",
     items: [
-      { glyph: "data", label: "Data, AI and ML", description: "Data engineers, ML engineers, and AI specialists." },
-      { glyph: "security", label: "Cybersecurity", description: "SOC analysts, security engineers, and GRC roles." },
-      { glyph: "erp", label: "ERP and Enterprise Apps", description: "SAP, Oracle, Workday, and Salesforce." },
+      { glyph: "data", label: "Data, AI and ML", description: "Data engineers, analytics engineers, and ML engineers who have taken models past prototype, into production, with monitoring, retraining, and cost controls behind them." },
+      { glyph: "security", label: "Cybersecurity", description: "SOC analysts, security engineers, cloud security specialists, and GRC leads who can harden systems and defend them without stalling the roadmap." },
+      { glyph: "erp", label: "ERP and Enterprise Apps", description: "Functional and technical consultants across SAP, Oracle, Workday, and Salesforce, for implementations, upgrades, and long-running support." },
     ],
   },
   {
     category: "Delivery and Operations",
     items: [
-      { glyph: "infra", label: "Infrastructure and Networking", description: "Systems administrators and network engineers." },
-      { glyph: "qa", label: "Quality Assurance", description: "Manual, automation, and performance testers." },
-      { glyph: "pm", label: "Project and Program Management", description: "Technical PMs, Scrum Masters, and delivery leads." },
-      { glyph: "ba", label: "Business Analysis", description: "Requirements and systems analysts." },
+      { glyph: "infra", label: "Infrastructure and Networking", description: "Systems administrators, network engineers, and site reliability engineers who keep the platform running quietly, the way it is supposed to." },
+      { glyph: "qa", label: "Quality Assurance", description: "Manual, automation, and performance test engineers experienced with Selenium, Cypress, Playwright, and load testing at production scale." },
+      { glyph: "pm", label: "Project and Program Management", description: "Technical PMs, Scrum Masters, and delivery leads who bring structure to complex initiatives without drowning teams in ceremony." },
+      { glyph: "ba", label: "Business Analysis", description: "Business and systems analysts who translate stakeholder needs into requirements engineering teams can actually build against." },
     ],
   },
 ];
+
 
 const steps = [
   { n: "01", title: "Intake", body: "A working session on the role, the team, the stack, and what success looks like in the first ninety days." },
