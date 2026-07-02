@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { TwoColList, Timeline, EngagementTable } from "@/components/Blocks";
+import { IconGrid, type IconGroup } from "@/components/HexIcon";
 import heroTeam from "@/assets/hero-team.jpg";
 
 
@@ -35,17 +36,32 @@ const whyCards: Array<[string, string]> = [
   ["Direct Communication", "You get one point of contact who learns your tech stack and hiring standards, instead of a different recruiter every time you call."],
 ];
 
-const roles: Array<[string, string]> = [
-  ["Software Development and Engineering", "Full stack, mobile, and platform engineers."],
-  ["Cloud and DevOps", "Engineers and architects across AWS, Azure, and GCP."],
-  ["Data Analytics and AI", "Data engineers, ML engineers, and AI specialists."],
-  ["Cybersecurity", "SOC analysts, security engineers, and GRC roles."],
-  ["ERP and Enterprise Applications", "SAP, Oracle, Workday, and Salesforce."],
-  ["Quality Assurance and Testing", "Manual, automation, and performance testers."],
-  ["Infrastructure and Network Engineering", "Systems administrators and network engineers."],
-  ["Project and Program Management", "Technical PMs, Scrum Masters, and delivery leads."],
-  ["Business Analysis", "Requirements and systems analysts."],
-  ["Emerging Technology", "Blockchain, IoT, and AR/VR specialists."],
+const roleGroups: IconGroup[] = [
+  {
+    category: "Engineering",
+    items: [
+      { glyph: "software", label: "Software Development and Engineering", description: "Full stack, mobile, and platform engineers." },
+      { glyph: "cloud", label: "Cloud and DevOps", description: "Engineers and architects across AWS, Azure, and GCP." },
+      { glyph: "emerging", label: "Emerging Technology", description: "Blockchain, IoT, and AR/VR specialists." },
+    ],
+  },
+  {
+    category: "Data and Security",
+    items: [
+      { glyph: "data", label: "Data Analytics and AI", description: "Data engineers, ML engineers, and AI specialists." },
+      { glyph: "security", label: "Cybersecurity", description: "SOC analysts, security engineers, and GRC roles." },
+      { glyph: "erp", label: "ERP and Enterprise Applications", description: "SAP, Oracle, Workday, and Salesforce." },
+    ],
+  },
+  {
+    category: "Delivery and Operations",
+    items: [
+      { glyph: "infra", label: "Infrastructure and Network Engineering", description: "Systems administrators and network engineers." },
+      { glyph: "qa", label: "Quality Assurance and Testing", description: "Manual, automation, and performance testers." },
+      { glyph: "pm", label: "Project and Program Management", description: "Technical PMs, Scrum Masters, and delivery leads." },
+      { glyph: "ba", label: "Business Analysis", description: "Requirements and systems analysts." },
+    ],
+  },
 ];
 
 const engagementRows = [
@@ -130,7 +146,7 @@ function Home() {
               Different roles need different sourcing. Here is where we spend most of our time.
             </p>
           </div>
-          <TwoColList items={roles} />
+          <IconGrid groups={roleGroups} />
           <div className="mt-8">
             <Link to="/services" className="font-semibold">
               See how we staff each of these roles →

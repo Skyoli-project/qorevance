@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHero, SiteLayout } from "@/components/SiteLayout";
 import { TwoColList, Timeline } from "@/components/Blocks";
+import { IconGrid, type IconGroup } from "@/components/HexIcon";
 import { type FormEvent, useState } from "react";
 
 export const Route = createFileRoute("/employers")({
@@ -28,13 +29,23 @@ const vetting: Array<[string, string]> = [
   ["Interview and Offer Support", "We help schedule interviews, collect feedback, and manage the offer process."],
 ];
 
-const industries: Array<[string, string]> = [
-  ["Healthcare", "We staff engineering, data, and infrastructure roles for providers and health tech companies who need to work within HIPAA."],
-  ["Finance and FinTech", "We place professionals who understand compliance, security, and the pace financial technology moves at."],
-  ["Retail and Ecommerce", "We staff platform, data, and DevOps teams that keep high traffic commerce systems online."],
-  ["SaaS and Technology", "We help software companies scale engineering and product teams quickly."],
-  ["Manufacturing", "We support ERP, automation, and infrastructure hiring for modern manufacturing operations."],
-  ["Government and Public Sector", "We place IT professionals who can work within public sector compliance requirements."],
+const industryGroups: IconGroup[] = [
+  {
+    category: "Regulated Industries",
+    items: [
+      { glyph: "healthcare", label: "Healthcare", description: "We staff engineering, data, and infrastructure roles for providers and health tech companies who need to work within HIPAA." },
+      { glyph: "finance", label: "Finance and FinTech", description: "We place professionals who understand compliance, security, and the pace financial technology moves at." },
+      { glyph: "government", label: "Government and Public Sector", description: "We place IT professionals who can work within public sector compliance requirements." },
+    ],
+  },
+  {
+    category: "Commerce and Software",
+    items: [
+      { glyph: "retail", label: "Retail and Ecommerce", description: "We staff platform, data, and DevOps teams that keep high traffic commerce systems online." },
+      { glyph: "saas", label: "SaaS and Technology", description: "We help software companies scale engineering and product teams quickly." },
+      { glyph: "manufacturing", label: "Manufacturing", description: "We support ERP, automation, and infrastructure hiring for modern manufacturing operations." },
+    ],
+  },
 ];
 
 const whyChoose: Array<[string, string]> = [
@@ -72,7 +83,7 @@ function Employers() {
       <section className="py-20 bg-white border-t border-border">
         <div className="container-page">
           <h2>Industries We Serve</h2>
-          <TwoColList items={industries as Array<[string, string]>} />
+          <IconGrid groups={industryGroups} />
         </div>
       </section>
 
