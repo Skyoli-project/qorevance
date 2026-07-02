@@ -3,7 +3,21 @@ import type {} from "@tanstack/react-start";
 
 const BASE_URL = "https://qorehire.com";
 
-const paths = ["/", "/services", "/employers", "/job-seekers", "/about", "/privacy", "/terms", "/faq", "/contact"];
+const paths = [
+  "/",
+  "/services",
+  "/employers",
+  "/job-seekers",
+  "/about",
+  "/insights",
+  "/insights/resume-tips-for-tech-roles",
+  "/insights/it-job-market-2026",
+  "/insights/free-certifications-to-upskill",
+  "/privacy",
+  "/terms",
+  "/faq",
+  "/contact",
+];
 
 export const Route = createFileRoute("/sitemap.xml")({
   server: {
