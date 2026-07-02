@@ -21,7 +21,7 @@ export const Route = createFileRoute("/about")({
 });
 
 const values: Array<[string, string]> = [
-  ["Technical Rigor", "Every candidate is technically screened by a specialist recruiter, then reviewed by a delivery lead before a resume reaches the client."],
+  ["Technical Rigor", "Every technical claim on a resume gets checked before a candidate reaches you. No exceptions on this one."],
   ["Speed With Honesty", "We publish target timelines at the start of an engagement and update the client weekly. If a role needs adjusting, we say so."],
   ["Placements That Last", "We optimize for twelve-month retention, not initial fill. Our commercial model has an extended replacement window because we mean it."],
   ["Straight Dealing", "Candidates and clients get the same story. If we can't do a search well, we tell you before we start."],
