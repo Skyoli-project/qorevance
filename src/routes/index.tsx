@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { TwoColList, Timeline, EngagementTable } from "@/components/Blocks";
+import { IconGrid, type IconGroup } from "@/components/HexIcon";
 import heroTeam from "@/assets/hero-team.jpg";
 
 
