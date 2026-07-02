@@ -124,15 +124,11 @@ function Home() {
       <section className="py-20 bg-white">
         <div className="container-page">
           <div className="max-w-3xl">
-            <div className="eyebrow mb-3">Why Clients Work With Us</div>
-            <h2>Recruiters who understand the work, not just the job title.</h2>
-            <p className="mt-5 text-lg text-muted-foreground">
-              We built Qore Hire around a simple idea. Send fewer, better candidates, back it up with real screening, and stay in touch after the hire.
-            </p>
+            <h2>Why Clients Work With Us</h2>
           </div>
           <TwoColList items={whyCards} />
           <div className="mt-8">
-            <Link to="/services" className="font-semibold">See how we work →</Link>
+            <a href="#process" className="font-medium text-navy underline underline-offset-4">See how we work</a>
           </div>
         </div>
       </section>
@@ -147,11 +143,6 @@ function Home() {
             </p>
           </div>
           <IconGrid groups={roleGroups} />
-          <div className="mt-8">
-            <Link to="/services" className="font-semibold">
-              See how we staff each of these roles →
-            </Link>
-          </div>
         </div>
       </section>
 
@@ -166,13 +157,13 @@ function Home() {
           </div>
           <EngagementTable rows={engagementRows} />
           <div className="mt-8">
-            <Link to="/services" className="font-semibold">See all services →</Link>
+            <Link to="/services" className="font-medium text-navy underline underline-offset-4">See all services</Link>
           </div>
         </div>
       </section>
 
       {/* Steps — timeline */}
-      <section className="py-20 bg-white border-t border-border">
+      <section id="process" className="py-20 bg-white border-t border-border scroll-mt-20">
         <div className="container-page max-w-4xl">
           <h2>What Happens After You Call Us</h2>
           <Timeline items={steps} />

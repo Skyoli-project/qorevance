@@ -10,7 +10,7 @@ export function TwoColList({ items }: { items: Array<[string, string]> }) {
       {items.map(([title, body]) => (
         <li
           key={title}
-          className="grid md:grid-cols-3 gap-6 md:gap-10 py-8 md:py-10 border-b border-border"
+          className="grid md:grid-cols-3 gap-4 md:gap-10 py-5 md:py-6 border-b border-border"
         >
           <div className="md:col-span-1">
             <h3 className="text-navy">{title}</h3>
@@ -77,9 +77,9 @@ export function EngagementTable({
         <tbody>
           {rows.map((r) => (
             <tr key={r.model} className="border-b border-border align-top">
-              <td className="py-5 px-5 font-semibold text-navy">{r.model}</td>
-              <td className="py-5 px-5 text-muted-foreground">{r.what}</td>
-              <td className="py-5 px-5 text-muted-foreground">{r.ideal}</td>
+              <td className="py-3.5 px-5 font-semibold text-navy">{r.model}</td>
+              <td className="py-3.5 px-5 text-muted-foreground">{r.what}</td>
+              <td className="py-3.5 px-5 text-muted-foreground">{r.ideal}</td>
             </tr>
           ))}
         </tbody>
