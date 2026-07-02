@@ -7,6 +7,7 @@
 @theme inline {
   --font-sans: "Roboto", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
   --font-display: "Roboto", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-serif: "Fraunces", "Newsreader", Georgia, "Times New Roman", serif;
 
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
@@ -34,7 +35,7 @@
 
 
 :root {
-  --radius: 0.5rem;
+  --radius: 0.25rem;
 
   /* Brand */
   --navy: #0C2B4E;
@@ -97,7 +98,7 @@
   background-color: var(--navy);
   color: #ffffff;
   padding: 0.7rem 1.25rem;
-  border-radius: 8px;
+  border-radius: 4px;
   font-weight: 600;
   transition: background-color .15s ease, transform .05s ease;
   border: 1px solid var(--navy);
@@ -113,7 +114,7 @@
   background-color: transparent;
   color: var(--navy);
   padding: 0.7rem 1.25rem;
-  border-radius: 8px;
+  border-radius: 4px;
   font-weight: 600;
   border: 1px solid var(--navy);
   transition: background-color .15s ease, color .15s ease;
@@ -122,15 +123,13 @@
 @utility card-surface {
   background-color: #ffffff;
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: 4px;
   padding: 1.5rem;
   box-shadow: 0 1px 2px rgba(12, 43, 78, 0.04);
-  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+  transition: border-color .15s ease;
 }
 .card-surface:hover {
-  transform: translateY(-2px);
   border-color: var(--cyan-brand);
-  box-shadow: 0 8px 20px rgba(12, 43, 78, 0.08);
 }
 
 

@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHero, SiteLayout } from "@/components/SiteLayout";
+import { TwoColList, Timeline } from "@/components/Blocks";
 import { type FormEvent, useState } from "react";
 
 export const Route = createFileRoute("/employers")({
@@ -20,14 +21,14 @@ export const Route = createFileRoute("/employers")({
   component: Employers,
 });
 
-const vetting = [
+const vetting: Array<[string, string]> = [
   ["Requirements Call", "We ask about the role, the must have skills, the team, and the timeline, not just what is in the job description."],
   ["Technical Screening", "Candidates are evaluated by our recruiters, and for specialized roles, by outside technical reviewers."],
   ["Shortlist", "You get a small number of candidates with notes on why each one fits. No resume dumps."],
   ["Interview and Offer Support", "We help schedule interviews, collect feedback, and manage the offer process."],
 ];
 
-const industries = [
+const industries: Array<[string, string]> = [
   ["Healthcare", "We staff engineering, data, and infrastructure roles for providers and health tech companies who need to work within HIPAA."],
   ["Finance and FinTech", "We place professionals who understand compliance, security, and the pace financial technology moves at."],
   ["Retail and Ecommerce", "We staff platform, data, and DevOps teams that keep high traffic commerce systems online."],
@@ -36,7 +37,7 @@ const industries = [
   ["Government and Public Sector", "We place IT professionals who can work within public sector compliance requirements."],
 ];
 
-const whyChoose = [
+const whyChoose: Array<[string, string]> = [
   ["Single Point of Contact", "You work with one account manager who knows your history and preferences, not a different recruiter every time you call."],
   ["Replacement Guarantee", "If a placement does not work out within the guarantee period in your agreement, we find a replacement at no extra cost."],
   ["Clear Pricing", "You know the fee structure before you sign anything. No hidden markups."],
@@ -58,60 +59,32 @@ function Employers() {
       />
 
       <section className="py-20 bg-white">
-        <div className="container-page">
+        <div className="container-page max-w-4xl">
           <div className="max-w-2xl">
-            <div className="text-xs font-semibold uppercase tracking-widest text-cyan-brand mb-3">
-              Our Vetting Process
-            </div>
+            <div className="eyebrow mb-3">Our Vetting Process</div>
             <h2>Four steps between your job description and a shortlist worth reading.</h2>
           </div>
-          <ol className="mt-10 grid md:grid-cols-2 gap-5">
-            {vetting.map(([t, b], i) => (
-              <li key={t} className="card-surface flex gap-4">
-                <div className="w-9 h-9 shrink-0 rounded-full bg-navy text-white flex items-center justify-center font-bold">
-                  {i + 1}
-                </div>
-                <div>
-                  <h3 className="text-lg">{t}</h3>
-                  <p className="mt-2 text-muted-foreground text-[15px]">{b}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
+          <Timeline items={vetting.map(([title, body]) => ({ title, body }))} />
         </div>
       </section>
 
 
-      <section className="py-20 bg-fog">
+      <section className="py-20 bg-white border-t border-border">
         <div className="container-page">
           <h2>Industries We Serve</h2>
-          <div className="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {industries.map(([t, b]) => (
-              <article key={t} className="card-surface">
-                <h3>{t}</h3>
-                <p className="mt-3 text-muted-foreground text-[15px]">{b}</p>
-              </article>
-            ))}
-          </div>
+          <TwoColList items={industries as Array<[string, string]>} />
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-white border-t border-border">
         <div className="container-page">
           <h2>Why Employers Choose Us</h2>
-          <div className="mt-10 grid md:grid-cols-2 gap-6">
-            {whyChoose.map(([t, b]) => (
-              <article key={t} className="card-surface">
-                <h3>{t}</h3>
-                <p className="mt-3 text-muted-foreground">{b}</p>
-              </article>
-            ))}
-          </div>
+          <TwoColList items={whyChoose as Array<[string, string]>} />
         </div>
       </section>
 
 
-      <section className="py-20 bg-fog">
+      <section className="py-20 bg-fog border-t border-border">
         <div className="container-page max-w-3xl">
           <h2>Submit a Job</h2>
           <p className="mt-3 text-muted-foreground">

@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHero, SiteLayout } from "@/components/SiteLayout";
+import { TwoColList } from "@/components/Blocks";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -19,7 +20,7 @@ export const Route = createFileRoute("/about")({
   component: About,
 });
 
-const values = [
+const values: Array<[string, string]> = [
   ["Technical Rigor", "Every candidate is technically screened by a specialist recruiter, then reviewed by a delivery lead before a resume reaches the client."],
   ["Speed With Honesty", "We publish target timelines at the start of an engagement and update the client weekly. If a role needs adjusting, we say so."],
   ["Placements That Last", "We optimize for twelve-month retention, not initial fill. Our commercial model has an extended replacement window because we mean it."],
@@ -64,14 +65,7 @@ function About() {
         <div className="container-page">
           <div className="eyebrow">What We Stand For</div>
           <h2 className="mt-3">Four principles that show up in every engagement.</h2>
-          <div className="mt-10 grid md:grid-cols-2 gap-6">
-            {values.map(([t, b]) => (
-              <article key={t} className="card-surface">
-                <h3>{t}</h3>
-                <p className="mt-3 text-muted-foreground">{b}</p>
-              </article>
-            ))}
-          </div>
+          <TwoColList items={values as Array<[string, string]>} />
         </div>
       </section>
 

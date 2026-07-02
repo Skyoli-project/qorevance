@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHero, SiteLayout } from "@/components/SiteLayout";
+import { TwoColList, Timeline } from "@/components/Blocks";
 import { type FormEvent, useState } from "react";
 
 export const Route = createFileRoute("/job-seekers")({
@@ -20,7 +21,7 @@ export const Route = createFileRoute("/job-seekers")({
   component: JobSeekers,
 });
 
-const whyUs = [
+const whyUs: Array<[string, string]> = [
   ["Unlisted Roles", "Some of our openings never get posted publicly. They come to us directly from hiring managers we work with regularly."],
   ["Resume and Interview Help", "We help you explain your experience clearly and prepare for the specific interview process at each company."],
   ["Straight Answers", "You will hear from us either way, even when it is a no."],
@@ -68,20 +69,13 @@ function JobSeekers() {
       <section className="py-20 bg-white">
         <div className="container-page">
           <h2>Why Work With Us</h2>
-          <div className="mt-10 grid md:grid-cols-2 gap-6">
-            {whyUs.map(([t, b]) => (
-              <article key={t} className="card-surface">
-                <h3>{t}</h3>
-                <p className="mt-3 text-muted-foreground">{b}</p>
-              </article>
-            ))}
-          </div>
+          <TwoColList items={whyUs} />
         </div>
       </section>
 
 
       {/* Roles We Typically Fill */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-white border-t border-border">
         <div className="container-page max-w-4xl">
           <h2>Roles We Typically Fill</h2>
           <p className="mt-4 text-muted-foreground text-lg">
@@ -101,19 +95,10 @@ function JobSeekers() {
       </section>
 
       {/* What Happens After You Apply */}
-      <section className="py-20 bg-fog">
-        <div className="container-page">
+      <section className="py-20 bg-white border-t border-border">
+        <div className="container-page max-w-4xl">
           <h2>What Happens After You Apply</h2>
-          <ol className="mt-10 grid md:grid-cols-2 gap-5">
-            {applySteps.map((s, i) => (
-              <li key={i} className="card-surface flex gap-4">
-                <div className="w-9 h-9 shrink-0 rounded-full bg-navy text-white flex items-center justify-center font-bold">
-                  {i + 1}
-                </div>
-                <p className="text-muted-foreground">{s}</p>
-              </li>
-            ))}
-          </ol>
+          <Timeline items={applySteps.map((s) => ({ body: s }))} />
         </div>
       </section>
 
