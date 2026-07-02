@@ -73,7 +73,7 @@ const engagementRows = [
 
 const steps = [
   { body: "We talk. You tell us about the role, the team, and the timeline. We ask a lot of questions." },
-  { body: "We source. We search our network and active channels for people who match what you actually need, not just the job title." },
+  { body: "We source. We search our network and active channels for people who match the role you are trying to fill, not the job title on the requisition." },
   { body: "We screen. Every candidate is checked for technical ability and background before we send them your way." },
   { body: "You get a shortlist. A small number of candidates, with notes on why each one made the cut." },
   { body: "We help you close. If you make an offer, we help coordinate the start date and paperwork." },
@@ -176,7 +176,7 @@ function Home() {
           <div className="border-l-4 border-cyan-brand pl-8 py-2 max-w-4xl">
             <h2>Why This Work Matters</h2>
             <p className="mt-4 text-lg text-ink/90">
-              A hiring mistake in a technical role is expensive. It costs the salary, the ramp up time, and the momentum of whatever that person was supposed to build. Our job is to lower that risk by finding people who can actually do the work, not just talk about it in an interview.
+              A hiring mistake in a technical role is expensive. It costs the salary, the ramp up time, and the momentum of whatever that person was supposed to build. Our job is to lower that risk. A good interview and a good hire are not the same thing, and our screening is built around that gap.
             </p>
           </div>
         </div>

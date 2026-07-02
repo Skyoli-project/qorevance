@@ -23,7 +23,7 @@ export const Route = createFileRoute("/employers")({
 });
 
 const vetting: Array<[string, string]> = [
-  ["Requirements Call", "We ask about the role, the must have skills, the team, and the timeline, not just what is in the job description."],
+  ["Requirements Call", "We ask about the role, the must have skills, the team, and the timeline. The job description alone rarely tells us enough."],
   ["Technical Screening", "Candidates are evaluated by our recruiters, and for specialized roles, by outside technical reviewers."],
   ["Shortlist", "You get a small number of candidates with notes on why each one fits. No resume dumps."],
   ["Interview and Offer Support", "We help schedule interviews, collect feedback, and manage the offer process."],

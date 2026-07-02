@@ -60,7 +60,7 @@ const specialtyGroups: IconGroup[] = [
   {
     category: "Data and Security",
     items: [
-      { glyph: "data", label: "Data Science and AI/ML", description: "We source data engineers and machine learning engineers who can get a model into production, not just build one in a notebook." },
+      { glyph: "data", label: "Data Science and AI/ML", description: "We source data engineers and machine learning engineers who have taken a model past the prototype stage, into production, with monitoring and a retraining plan behind it." },
       { glyph: "security", label: "Cybersecurity", description: "We place SOC analysts, security engineers, and GRC specialists who can protect systems without slowing the business down." },
       { glyph: "erp", label: "ERP and Enterprise Applications", description: "We place implementation and support specialists across SAP, Oracle, Workday, and Salesforce." },
     ],
