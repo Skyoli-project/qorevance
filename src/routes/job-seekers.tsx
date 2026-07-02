@@ -69,20 +69,13 @@ function JobSeekers() {
       <section className="py-20 bg-white">
         <div className="container-page">
           <h2>Why Work With Us</h2>
-          <div className="mt-10 grid md:grid-cols-2 gap-6">
-            {whyUs.map(([t, b]) => (
-              <article key={t} className="card-surface">
-                <h3>{t}</h3>
-                <p className="mt-3 text-muted-foreground">{b}</p>
-              </article>
-            ))}
-          </div>
+          <TwoColList items={whyUs} />
         </div>
       </section>
 
 
       {/* Roles We Typically Fill */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-white border-t border-border">
         <div className="container-page max-w-4xl">
           <h2>Roles We Typically Fill</h2>
           <p className="mt-4 text-muted-foreground text-lg">
@@ -102,19 +95,10 @@ function JobSeekers() {
       </section>
 
       {/* What Happens After You Apply */}
-      <section className="py-20 bg-fog">
-        <div className="container-page">
+      <section className="py-20 bg-white border-t border-border">
+        <div className="container-page max-w-4xl">
           <h2>What Happens After You Apply</h2>
-          <ol className="mt-10 grid md:grid-cols-2 gap-5">
-            {applySteps.map((s, i) => (
-              <li key={i} className="card-surface flex gap-4">
-                <div className="w-9 h-9 shrink-0 rounded-full bg-navy text-white flex items-center justify-center font-bold">
-                  {i + 1}
-                </div>
-                <p className="text-muted-foreground">{s}</p>
-              </li>
-            ))}
-          </ol>
+          <Timeline items={applySteps.map((s) => ({ body: s }))} />
         </div>
       </section>
 
