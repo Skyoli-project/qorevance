@@ -83,7 +83,7 @@ function Employers() {
       <section className="py-20 bg-white border-t border-border">
         <div className="container-page">
           <h2>Industries We Serve</h2>
-          <TwoColList items={industries as Array<[string, string]>} />
+          <IconGrid groups={industryGroups} />
         </div>
       </section>
 
