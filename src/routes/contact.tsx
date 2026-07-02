@@ -79,8 +79,8 @@ function Contact() {
           <div>
             <h2>Contact Details</h2>
             <div className="mt-6 card-surface space-y-4">
-              <Detail label="Phone" value={<a href="tel:+18005550100" className="font-semibold">(800) 555-0100</a>} />
               <Detail label="Email" value={<a href="mailto:info@qorehire.com" className="font-semibold">info@qorehire.com</a>} />
+
               <Detail label="Location" value="United States, nationwide" />
               <Detail label="Business Hours" value="Monday to Friday, 8am to 6pm CT" />
               <div>

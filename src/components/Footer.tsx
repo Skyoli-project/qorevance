@@ -12,14 +12,10 @@ export function Footer() {
           <p className="mt-4 text-sm text-white/80 max-w-xs">
             Connecting U.S. businesses with technology talent that actually fits.
           </p>
-          <div className="mt-5 text-sm text-white/80 space-y-1">
-            <div>
-              <a href="tel:+18005550100" className="hover:text-white">(800) 555-0100</a>
-            </div>
-            <div>
-              <a href="mailto:info@qorehire.com" className="hover:text-white">info@qorehire.com</a>
-            </div>
+          <div className="mt-5 text-sm text-white/80">
+            <a href="mailto:info@qorehire.com" className="hover:text-white">info@qorehire.com</a>
           </div>
+
         </div>
 
         <div>
