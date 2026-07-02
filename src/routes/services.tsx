@@ -47,7 +47,7 @@ const engagements = [
   },
 ];
 
-const specialties = [
+const specialties: Array<[string, string]> = [
   ["Software Development and Engineering", "We place full stack, front end, back end, and mobile engineers, from early stage startups building their first product to enterprise teams maintaining large platforms."],
   ["Data Science and AI/ML", "We source data engineers and machine learning engineers who can get a model into production, not just build one in a notebook."],
   ["Cloud and DevOps", "Our network includes AWS, Azure, and GCP certified engineers who design and run infrastructure at scale."],
