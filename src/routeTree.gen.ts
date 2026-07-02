@@ -14,8 +14,6 @@ import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as ServicesRouteImport } from './routes/services'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as JobSeekersRouteImport } from './routes/job-seekers'
-import { Route as InsightsRouteImport } from './routes/insights'
-import { Route as IndustriesRouteImport } from './routes/industries'
 import { Route as FaqRouteImport } from './routes/faq'
 import { Route as EmployersRouteImport } from './routes/employers'
 import { Route as ContactRouteImport } from './routes/contact'
@@ -45,16 +43,6 @@ const PrivacyRoute = PrivacyRouteImport.update({
 const JobSeekersRoute = JobSeekersRouteImport.update({
   id: '/job-seekers',
   path: '/job-seekers',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const InsightsRoute = InsightsRouteImport.update({
-  id: '/insights',
-  path: '/insights',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const IndustriesRoute = IndustriesRouteImport.update({
-  id: '/industries',
-  path: '/industries',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FaqRoute = FaqRouteImport.update({
@@ -89,8 +77,6 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/employers': typeof EmployersRoute
   '/faq': typeof FaqRoute
-  '/industries': typeof IndustriesRoute
-  '/insights': typeof InsightsRoute
   '/job-seekers': typeof JobSeekersRoute
   '/privacy': typeof PrivacyRoute
   '/services': typeof ServicesRoute
@@ -103,8 +89,6 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/employers': typeof EmployersRoute
   '/faq': typeof FaqRoute
-  '/industries': typeof IndustriesRoute
-  '/insights': typeof InsightsRoute
   '/job-seekers': typeof JobSeekersRoute
   '/privacy': typeof PrivacyRoute
   '/services': typeof ServicesRoute
@@ -118,8 +102,6 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/employers': typeof EmployersRoute
   '/faq': typeof FaqRoute
-  '/industries': typeof IndustriesRoute
-  '/insights': typeof InsightsRoute
   '/job-seekers': typeof JobSeekersRoute
   '/privacy': typeof PrivacyRoute
   '/services': typeof ServicesRoute
@@ -134,8 +116,6 @@ export interface FileRouteTypes {
     | '/contact'
     | '/employers'
     | '/faq'
-    | '/industries'
-    | '/insights'
     | '/job-seekers'
     | '/privacy'
     | '/services'
@@ -148,8 +128,6 @@ export interface FileRouteTypes {
     | '/contact'
     | '/employers'
     | '/faq'
-    | '/industries'
-    | '/insights'
     | '/job-seekers'
     | '/privacy'
     | '/services'
@@ -162,8 +140,6 @@ export interface FileRouteTypes {
     | '/contact'
     | '/employers'
     | '/faq'
-    | '/industries'
-    | '/insights'
     | '/job-seekers'
     | '/privacy'
     | '/services'
@@ -177,8 +153,6 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   EmployersRoute: typeof EmployersRoute
   FaqRoute: typeof FaqRoute
-  IndustriesRoute: typeof IndustriesRoute
-  InsightsRoute: typeof InsightsRoute
   JobSeekersRoute: typeof JobSeekersRoute
   PrivacyRoute: typeof PrivacyRoute
   ServicesRoute: typeof ServicesRoute
@@ -221,20 +195,6 @@ declare module '@tanstack/react-router' {
       path: '/job-seekers'
       fullPath: '/job-seekers'
       preLoaderRoute: typeof JobSeekersRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/insights': {
-      id: '/insights'
-      path: '/insights'
-      fullPath: '/insights'
-      preLoaderRoute: typeof InsightsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/industries': {
-      id: '/industries'
-      path: '/industries'
-      fullPath: '/industries'
-      preLoaderRoute: typeof IndustriesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/faq': {
@@ -281,8 +241,6 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   EmployersRoute: EmployersRoute,
   FaqRoute: FaqRoute,
-  IndustriesRoute: IndustriesRoute,
-  InsightsRoute: InsightsRoute,
   JobSeekersRoute: JobSeekersRoute,
   PrivacyRoute: PrivacyRoute,
   ServicesRoute: ServicesRoute,
@@ -292,13 +250,3 @@ const rootRouteChildren: RootRouteChildren = {
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
-
-import type { getRouter } from './router.tsx'
-import type { startInstance } from './start.ts'
-declare module '@tanstack/react-start' {
-  interface Register {
-    ssr: true
-    router: Awaited<ReturnType<typeof getRouter>>
-    config: Awaited<ReturnType<typeof startInstance.getOptions>>
-  }
-}
