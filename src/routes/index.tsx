@@ -56,9 +56,9 @@ const why = [
   },
   {
     title: "Shortlists in a Week",
-
-    body: "We place talent in every major U.S. technology market for remote, hybrid, and onsite roles.",
+    body: "Sourcing and screening happen in parallel. Most clients see a shortlist within their first week.",
   },
+
   {
     title: "One Point of Contact",
     body: "One account manager who learns your stack and your standards, not a rotating cast of recruiters.",
