@@ -56,10 +56,7 @@ const why = [
   },
   {
     title: "Shortlists in a Week",
-    body: "Sourcing and screening happen in parallel. Most clients see a shortlist within their first week.",
-  },
-  {
-    title: "Nationwide Reach",
+
     body: "We place talent in every major U.S. technology market for remote, hybrid, and onsite roles.",
   },
   {
