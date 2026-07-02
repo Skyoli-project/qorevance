@@ -108,7 +108,7 @@ function Home() {
     <SiteLayout>
       {/* Hero */}
       <section className="bg-fog border-b border-border">
-        <div className="container-page py-14 md:py-20 grid lg:grid-cols-12 gap-12 items-center">
+        <div className="container-page py-10 md:py-14 grid lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-7">
             <div className="eyebrow mb-4">IT Staffing and Recruiting</div>
             <h1>
@@ -138,7 +138,7 @@ function Home() {
       </section>
 
       {/* Services */}
-      <section className="py-16 bg-white">
+      <section className="py-12 bg-white">
         <div className="container-page">
           <div className="max-w-3xl">
             <h2>Our Services</h2>
@@ -163,7 +163,7 @@ function Home() {
       </section>
 
       {/* Why Qore Hire */}
-      <section className="py-16 bg-fog border-t border-border">
+      <section className="py-12 bg-fog border-t border-border">
         <div className="container-page">
           <div className="max-w-3xl">
             <h2>Why Companies Choose Qore Hire</h2>
@@ -183,7 +183,7 @@ function Home() {
       </section>
 
       {/* Practice Areas */}
-      <section className="py-16 bg-white border-t border-border">
+      <section className="py-12 bg-white border-t border-border">
         <div className="container-page">
           <div className="max-w-3xl">
             <h2>Practice Areas</h2>
@@ -196,7 +196,7 @@ function Home() {
       </section>
 
       {/* Process */}
-      <section className="py-16 bg-fog border-t border-border">
+      <section className="py-12 bg-fog border-t border-border">
         <div className="container-page">
           <div className="max-w-3xl">
             <h2>How We Work</h2>

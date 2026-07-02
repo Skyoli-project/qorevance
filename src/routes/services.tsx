@@ -82,7 +82,7 @@ function Services() {
         intro="We work with companies that need technical talent and cannot afford to get the hire wrong. Below are the ways we engage and the roles we fill most often."
       />
 
-      <section className="py-16 bg-white">
+      <section className="py-12 bg-white">
         <div className="container-page">
           <h2>Engagement Models</h2>
           <EngagementTable
@@ -91,14 +91,14 @@ function Services() {
         </div>
       </section>
 
-      <section className="py-16 bg-white border-t border-border">
+      <section className="py-12 bg-white border-t border-border">
         <div className="container-page">
           <h2>Technical Specialties</h2>
           <IconGrid groups={specialtyGroups} />
         </div>
       </section>
 
-      <section className="py-16 bg-white">
+      <section className="py-12 bg-white">
         <div className="container-page text-center">
           <p className="text-lg text-ink">Not sure which model fits?</p>
           <Link to="/contact" className="btn-primary mt-5 hover:bg-[#0a2340]">

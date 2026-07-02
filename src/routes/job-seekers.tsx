@@ -66,7 +66,7 @@ function JobSeekers() {
         </div>
       </PageHero>
 
-      <section className="py-16 bg-white">
+      <section className="py-12 bg-white">
         <div className="container-page">
           <h2>Why Work With Us</h2>
           <TwoColList items={whyUs} />
@@ -75,7 +75,7 @@ function JobSeekers() {
 
 
       {/* Roles We Typically Fill */}
-      <section className="py-16 bg-white border-t border-border">
+      <section className="py-12 bg-white border-t border-border">
         <div className="container-page max-w-4xl">
           <h2>Roles We Typically Fill</h2>
           <p className="mt-4 text-muted-foreground text-lg">
@@ -95,14 +95,14 @@ function JobSeekers() {
       </section>
 
       {/* What Happens After You Apply */}
-      <section className="py-16 bg-white border-t border-border">
+      <section className="py-12 bg-white border-t border-border">
         <div className="container-page max-w-4xl">
           <h2>What Happens After You Apply</h2>
           <Timeline items={applySteps.map((s) => ({ body: s }))} />
         </div>
       </section>
 
-      <section id="apply" className="py-16 bg-white">
+      <section id="apply" className="py-12 bg-white">
         <div className="container-page max-w-3xl">
           <h2>Submit Your Resume</h2>
           <p className="mt-3 text-muted-foreground">
