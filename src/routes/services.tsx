@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHero, SiteLayout } from "@/components/SiteLayout";
-import { TwoColList, EngagementTable } from "@/components/Blocks";
+import { EngagementTable } from "@/components/Blocks";
+import { IconGrid, type IconGroup } from "@/components/HexIcon";
 
 export const Route = createFileRoute("/services")({
   head: () => ({
