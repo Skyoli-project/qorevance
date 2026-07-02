@@ -54,7 +54,7 @@ function About() {
           <div className="border-l-4 border-cyan-brand bg-fog p-8 md:p-12 rounded-r-lg max-w-4xl">
             <div className="eyebrow">Our Mission</div>
             <p className="mt-3 text-2xl text-ink leading-snug" style={{ fontFamily: "var(--font-display)", fontWeight: 500, letterSpacing: "-0.01em" }}>
-              We think a staffing firm should make hiring easier, not just faster. That means saying no to a candidate who is not right, even when it would be easier to fill the seat.
+              A staffing firm's job is to make hiring easier, not only quicker. Sometimes that means telling a client no on a candidate who is not right, even when saying yes would be the easier call.
             </p>
           </div>
         </div>

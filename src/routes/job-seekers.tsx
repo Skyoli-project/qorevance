@@ -40,7 +40,7 @@ const rolePills = [
 ];
 
 const applySteps = [
-  "A real person reads your resume. Not a keyword filter. A recruiter who knows the difference between a data analyst and a data engineer looks at your background.",
+  "A real person reads your resume, start to finish, before anything gets forwarded to a client. Someone who knows the difference between a data analyst and a data engineer, and screens accordingly.",
   "We reach out if there is a fit. If something matches now or comes up soon, you will hear from us directly, usually within a few days.",
   "We prep you before any interview. We will walk you through who you are meeting and what they care about, so you are not walking in cold.",
   "You get an answer either way. If it is not a fit right now, we will tell you, not leave you wondering.",
