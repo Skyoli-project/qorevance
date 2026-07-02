@@ -81,56 +81,11 @@ function Contact() {
             <div className="mt-6 card-surface space-y-4">
               <Detail label="Email" value={<a href="mailto:info@qorehire.com" className="font-semibold">info@qorehire.com</a>} />
 
-              <Detail label="Location" value="United States, nationwide" />
+              <Detail label="Location" value="United States" />
               <Detail label="Business Hours" value="Monday to Friday, 8am to 6pm CT" />
-              <div>
-                <div className="text-xs font-semibold uppercase tracking-widest text-cyan-brand">Follow</div>
-                <div className="mt-2 flex gap-2">
-                  {["LinkedIn", "X", "Facebook"].map((s) => (
-                    <a
-                      key={s}
-                      href="#"
-                      aria-label={s}
-                      className="w-9 h-9 rounded-md border border-border flex items-center justify-center text-navy hover:bg-fog"
-                    >
-                      <span className="text-xs font-semibold">{s[0]}</span>
-                    </a>
-                  ))}
-                </div>
-              </div>
-            </div>
-
-            <div className="mt-6 card-surface p-0 overflow-hidden">
-              <div
-                role="img"
-                aria-label="Map of the United States showing Qore Hire nationwide coverage"
-                className="h-56 w-full relative bg-fog"
-              >
-                <svg viewBox="0 0 400 220" className="w-full h-full">
-                  <rect width="400" height="220" fill="#F4F7FA" />
-                  <path
-                    d="M40 90 Q80 60 130 70 T230 60 T340 80 L360 130 Q320 160 260 155 T160 165 T50 150 Z"
-                    fill="#0C2B4E"
-                    opacity="0.9"
-                  />
-                  {[
-                    [80, 120, "SF Bay"],
-                    [140, 90, "Seattle"],
-                    [230, 140, "Austin"],
-                    [300, 90, "Chicago"],
-                    [340, 110, "NYC"],
-                  ].map(([x, y, city]) => (
-                    <g key={city as string}>
-                      <circle cx={x as number} cy={y as number} r="5" fill="#2E8FE0" stroke="white" strokeWidth="2" />
-                      <text x={(x as number) + 8} y={(y as number) + 4} fontSize="10" fill="white" fontWeight="600">
-                        {city}
-                      </text>
-                    </g>
-                  ))}
-                </svg>
-              </div>
             </div>
           </div>
+
         </div>
       </section>
     </SiteLayout>
