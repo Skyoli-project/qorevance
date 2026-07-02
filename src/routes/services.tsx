@@ -72,39 +72,16 @@ function Services() {
       <section className="py-20 bg-white">
         <div className="container-page">
           <h2>Engagement Models</h2>
-          <div className="mt-10 grid md:grid-cols-2 gap-6">
-            {engagements.map((e) => (
-              <article key={e.title} className="card-surface">
-                <h3>{e.title}</h3>
-                <p className="mt-3 text-muted-foreground">{e.body}</p>
-                <p className="mt-4 text-sm">
-                  <span className="font-semibold text-navy">Ideal for:</span>{" "}
-                  <span className="text-muted-foreground">{e.ideal}</span>
-                </p>
-              </article>
-            ))}
-          </div>
+          <EngagementTable
+            rows={engagements.map((e) => ({ model: e.title, what: e.body, ideal: e.ideal }))}
+          />
         </div>
       </section>
 
-      <section className="py-20 bg-fog">
+      <section className="py-20 bg-white border-t border-border">
         <div className="container-page">
           <h2>Technical Specialties</h2>
-          <div className="mt-10 grid md:grid-cols-2 gap-6">
-            {specialties.map(([title, body]) => (
-              <article key={title} className="card-surface">
-                <div className="flex items-start gap-3">
-                  <div className="w-9 h-9 rounded-md bg-navy/5 border border-navy/10 flex items-center justify-center text-cyan-brand font-bold shrink-0">
-                    {title.charAt(0)}
-                  </div>
-                  <div>
-                    <h3>{title}</h3>
-                    <p className="mt-2 text-muted-foreground text-[15px]">{body}</p>
-                  </div>
-                </div>
-              </article>
-            ))}
-          </div>
+          <TwoColList items={specialties as Array<[string, string]>} />
         </div>
       </section>
 
