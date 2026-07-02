@@ -41,7 +41,7 @@ const roleGroups: IconGroup[] = [
     category: "Engineering",
     items: [
       { glyph: "software", label: "Software Development and Engineering", description: "Full stack, mobile, and platform engineers." },
-      { glyph: "cloud", label: "Cloud and DevOps", description: "Engineers and architects across AWS, Azure, and GCP." },
+      { glyph: "cloud", label: "Cloud and DevOps", description: "Engineers and architects across AWS, Azure, and GCP who own infrastructure end to end: deployments, incident response, and the pages that come in at 2 a.m." },
       { glyph: "emerging", label: "Emerging Technology", description: "Blockchain, IoT, and AR/VR specialists." },
     ],
   },
