@@ -74,25 +74,8 @@ function JobSeekers() {
       </section>
 
 
-      {/* Roles We Typically Fill */}
-      <section className="py-12 bg-white border-t border-border">
-        <div className="container-page max-w-4xl">
-          <h2>Roles We Typically Fill</h2>
-          <p className="mt-4 text-muted-foreground text-lg">
-            We do not post every opening publicly, and listings go stale fast. These are the kinds of roles we place most often. Submit your resume and we will reach out if something matches.
-          </p>
-          <ul className="mt-8 flex flex-wrap gap-3">
-            {rolePills.map((r) => (
-              <li
-                key={r}
-                className="inline-flex items-center rounded-full border border-navy/20 bg-fog px-4 py-2 text-sm font-medium text-navy hover:border-cyan-brand hover:bg-white transition-colors"
-              >
-                {r}
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
+
+
 
       {/* What Happens After You Apply */}
       <section className="py-12 bg-white border-t border-border">
