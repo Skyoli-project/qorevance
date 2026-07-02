@@ -286,7 +286,7 @@ export const Route = createFileRoute("/resources/$slug")({
     <SiteLayout>
       <PageHero title="Article not found" intro="That article does not exist or has moved." />
       <div className="container-page py-12">
-        <Link to="/resources" className="btn-primary hover:bg-[#0a2340]">Back to Insights</Link>
+        <Link to="/resources" className="btn-primary hover:bg-[#0a2340]">Back to Resources</Link>
       </div>
     </SiteLayout>
   ),
@@ -314,7 +314,7 @@ function PostPage() {
           {post.content}
         </div>
         <div className="container-page max-w-3xl mt-12 flex flex-wrap gap-3">
-          <Link to="/resources" className="btn-outline hover:bg-fog">More Insights</Link>
+          <Link to="/resources" className="btn-outline hover:bg-fog">More Resources</Link>
           <Link to="/job-seekers" className="btn-primary hover:bg-[#0a2340]">Submit Your Resume</Link>
         </div>
       </article>
