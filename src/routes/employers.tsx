@@ -28,7 +28,7 @@ const vetting: Array<[string, string]> = [
   ["Interview and Offer Support", "We help schedule interviews, collect feedback, and manage the offer process."],
 ];
 
-const industries = [
+const industries: Array<[string, string]> = [
   ["Healthcare", "We staff engineering, data, and infrastructure roles for providers and health tech companies who need to work within HIPAA."],
   ["Finance and FinTech", "We place professionals who understand compliance, security, and the pace financial technology moves at."],
   ["Retail and Ecommerce", "We staff platform, data, and DevOps teams that keep high traffic commerce systems online."],
@@ -37,7 +37,7 @@ const industries = [
   ["Government and Public Sector", "We place IT professionals who can work within public sector compliance requirements."],
 ];
 
-const whyChoose = [
+const whyChoose: Array<[string, string]> = [
   ["Single Point of Contact", "You work with one account manager who knows your history and preferences, not a different recruiter every time you call."],
   ["Replacement Guarantee", "If a placement does not work out within the guarantee period in your agreement, we find a replacement at no extra cost."],
   ["Clear Pricing", "You know the fee structure before you sign anything. No hidden markups."],
