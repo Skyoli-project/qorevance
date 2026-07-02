@@ -48,17 +48,32 @@ const engagements = [
   },
 ];
 
-const specialties: Array<[string, string]> = [
-  ["Software Development and Engineering", "We place full stack, front end, back end, and mobile engineers, from early stage startups building their first product to enterprise teams maintaining large platforms."],
-  ["Data Science and AI/ML", "We source data engineers and machine learning engineers who can get a model into production, not just build one in a notebook."],
-  ["Cloud and DevOps", "Our network includes AWS, Azure, and GCP certified engineers who design and run infrastructure at scale."],
-  ["Cybersecurity", "We place SOC analysts, security engineers, and GRC specialists who can protect systems without slowing the business down."],
-  ["IT Infrastructure and Networking", "We staff systems administrators and network engineers who keep the basics of your technology stack running."],
-  ["Project and Program Management", "Our technical PMs and Scrum Masters bring structure to complicated initiatives without adding unnecessary process."],
-  ["ERP and Enterprise Applications", "We place implementation and support specialists across SAP, Oracle, Workday, and Salesforce."],
-  ["Quality Assurance and Testing", "From manual QA to automated and performance testing, we help you catch problems before your customers do."],
-  ["Business Analysis", "Our business analysts translate what the business needs into requirements engineers can actually build."],
-  ["Emerging Technology", "For blockchain, IoT, AR/VR, and other specialized work, we tap a smaller but active network of people working in these areas."],
+const specialtyGroups: IconGroup[] = [
+  {
+    category: "Build and Ship",
+    items: [
+      { glyph: "software", label: "Software Development and Engineering", description: "We place full stack, front end, back end, and mobile engineers, from early stage startups building their first product to enterprise teams maintaining large platforms." },
+      { glyph: "cloud", label: "Cloud and DevOps", description: "Our network includes AWS, Azure, and GCP certified engineers who design and run infrastructure at scale." },
+      { glyph: "emerging", label: "Emerging Technology", description: "For blockchain, IoT, AR/VR, and other specialized work, we tap a smaller but active network of people working in these areas." },
+    ],
+  },
+  {
+    category: "Data and Security",
+    items: [
+      { glyph: "data", label: "Data Science and AI/ML", description: "We source data engineers and machine learning engineers who can get a model into production, not just build one in a notebook." },
+      { glyph: "security", label: "Cybersecurity", description: "We place SOC analysts, security engineers, and GRC specialists who can protect systems without slowing the business down." },
+      { glyph: "erp", label: "ERP and Enterprise Applications", description: "We place implementation and support specialists across SAP, Oracle, Workday, and Salesforce." },
+    ],
+  },
+  {
+    category: "Delivery and Operations",
+    items: [
+      { glyph: "infra", label: "IT Infrastructure and Networking", description: "We staff systems administrators and network engineers who keep the basics of your technology stack running." },
+      { glyph: "qa", label: "Quality Assurance and Testing", description: "From manual QA to automated and performance testing, we help you catch problems before your customers do." },
+      { glyph: "pm", label: "Project and Program Management", description: "Our technical PMs and Scrum Masters bring structure to complicated initiatives without adding unnecessary process." },
+      { glyph: "ba", label: "Business Analysis", description: "Our business analysts translate what the business needs into requirements engineers can actually build." },
+    ],
+  },
 ];
 
 function Services() {
