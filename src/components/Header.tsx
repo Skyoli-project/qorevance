@@ -16,7 +16,7 @@ export function Header() {
   const [open, setOpen] = useState(false);
   return (
     <header className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-border">
-      <div className="container-page flex items-center justify-between h-20">
+      <div className="container-page flex items-center justify-between h-24">
         <Link to="/" className="shrink-0" aria-label="Qore Hire home">
           <Logo />
         </Link>
