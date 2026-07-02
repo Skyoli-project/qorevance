@@ -86,7 +86,7 @@ function Services() {
         <div className="container-page">
           <h2>Engagement Models</h2>
           <EngagementTable
-            rows={engagements.map((e) => ({ model: e.title, what: e.body, ideal: e.ideal }))}
+            rows={engagements.map((e) => ({ model: e.title, what: e.body }))}
           />
         </div>
       </section>
