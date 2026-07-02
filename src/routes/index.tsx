@@ -146,7 +146,7 @@ function Home() {
               Different roles need different sourcing. Here is where we spend most of our time.
             </p>
           </div>
-          <TwoColList items={roles} />
+          <IconGrid groups={roleGroups} />
           <div className="mt-8">
             <Link to="/services" className="font-semibold">
               See how we staff each of these roles →
