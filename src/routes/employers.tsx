@@ -84,7 +84,7 @@ function Employers() {
       </section>
 
 
-      <section className="py-20 bg-fog">
+      <section className="py-20 bg-fog border-t border-border">
         <div className="container-page max-w-3xl">
           <h2>Submit a Job</h2>
           <p className="mt-3 text-muted-foreground">
