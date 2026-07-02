@@ -97,7 +97,7 @@ function Services() {
       <section className="py-20 bg-white border-t border-border">
         <div className="container-page">
           <h2>Technical Specialties</h2>
-          <TwoColList items={specialties as Array<[string, string]>} />
+          <IconGrid groups={specialtyGroups} />
         </div>
       </section>
 
