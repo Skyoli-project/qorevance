@@ -235,32 +235,28 @@ function Home() {
         </div>
       </section>
 
-      {/* Testimonials */}
+      {/* How We Work */}
       <section className="py-20 bg-fog">
         <div className="container-page">
-          <div className="flex items-baseline justify-between gap-4 flex-wrap">
-            <h2>What Clients Say</h2>
-            <span className="text-xs uppercase tracking-widest text-muted-foreground">Sample content</span>
-          </div>
-          <div className="mt-10 grid md:grid-cols-2 gap-6">
+          <h2>How We Work</h2>
+          <p className="mt-4 text-lg text-muted-foreground max-w-3xl">
+            A simple, direct process built around specialist recruiters, technical screening, and honest communication with both sides.
+          </p>
+          <div className="mt-10 grid md:grid-cols-3 gap-6">
             {[
-              [
-                "We had three qualified candidates within a week, and all three could actually speak to the tech stack in the interview.",
-                "Engineering Director, sample client",
-              ],
-              [
-                "Qore Hire found us a contract to hire DevOps engineer who ended up staying two years.",
-                "VP of IT, sample client",
-              ],
-            ].map(([quote, who]) => (
-              <blockquote key={who} className="card-surface">
-                <p className="text-lg text-ink">“{quote}”</p>
-                <footer className="mt-4 text-sm text-muted-foreground">— {who}</footer>
-              </blockquote>
+              ["Understand the Requirement", "We start with a working session on the role, the team, the tech stack, and what success looks like in the first ninety days."],
+              ["Source and Screen", "Specialist recruiters run a targeted search, technical screen every candidate, and only send profiles that meet the bar we agreed on."],
+              ["Support the Placement", "We stay involved through offer, onboarding, and the ramp-up period so both the client and the candidate get a good outcome."],
+            ].map(([t, b]) => (
+              <div key={t} className="card-surface">
+                <h3>{t}</h3>
+                <p className="mt-3 text-muted-foreground">{b}</p>
+              </div>
             ))}
           </div>
         </div>
       </section>
+
 
       <section className="bg-navy text-white py-16">
         <div className="container-page text-center">

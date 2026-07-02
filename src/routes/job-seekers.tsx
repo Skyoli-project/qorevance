@@ -79,27 +79,6 @@ function JobSeekers() {
         </div>
       </section>
 
-      {/* Meet Your Recruiter */}
-      <section className="py-20 bg-fog">
-        <div className="container-page max-w-4xl">
-          <div className="card-surface flex flex-col md:flex-row gap-8 items-center md:items-start">
-            <div className="w-32 h-32 shrink-0 rounded-full bg-gradient-to-br from-navy to-cyan-brand flex items-center justify-center text-white text-3xl font-bold" style={{ fontFamily: "var(--font-display)" }}>
-              JR
-            </div>
-            <div>
-              <div className="text-xs font-semibold uppercase tracking-widest text-cyan-brand">Meet Your Recruiter</div>
-              <h3 className="mt-2 text-2xl">Jordan Reyes</h3>
-              <p className="text-sm text-muted-foreground">Technical Recruiter, Qore Hire</p>
-              <blockquote className="mt-4 text-lg text-ink/90 border-l-4 border-cyan-brand pl-4">
-                “I spend most of my day talking to engineers about what they actually want, not just what a job title says. If I submit you for something, it is because I think you would actually want it too.”
-              </blockquote>
-              <p className="mt-4 text-xs uppercase tracking-widest text-muted-foreground">
-                Sample profile, replace with a real team member before launch.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* Roles We Typically Fill */}
       <section className="py-20 bg-white">
