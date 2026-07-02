@@ -310,7 +310,7 @@ function PostPage() {
         <div className="text-sm text-muted-foreground">{post.date} · {post.read}</div>
       </PageHero>
       <article className="py-16 bg-white">
-        <div className="container-page max-w-3xl prose prose-slate prose-lg max-w-none prose-headings:font-bold prose-h2:mt-10 prose-h2:mb-3 prose-h3:mt-6 prose-h3:mb-2 prose-p:text-ink/85 prose-li:text-ink/85">
+        <div className="container-page max-w-3xl article-body">
           {post.content}
         </div>
         <div className="container-page max-w-3xl mt-12 flex flex-wrap gap-3">
