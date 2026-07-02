@@ -21,7 +21,7 @@ export const Route = createFileRoute("/job-seekers")({
   component: JobSeekers,
 });
 
-const whyUs = [
+const whyUs: Array<[string, string]> = [
   ["Unlisted Roles", "Some of our openings never get posted publicly. They come to us directly from hiring managers we work with regularly."],
   ["Resume and Interview Help", "We help you explain your experience clearly and prepare for the specific interview process at each company."],
   ["Straight Answers", "You will hear from us either way, even when it is a no."],
