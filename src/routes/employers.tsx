@@ -70,7 +70,7 @@ function Employers() {
       >
         <div className="flex flex-wrap gap-3">
           <a href="#submit-a-job" className="btn-primary hover:bg-[#0a2340]">Submit a Job</a>
-          <Link to="/contact" className="btn-outline hover:bg-white">Book an Intake Call</Link>
+          <Link to="/contact" className="btn-outline hover:bg-white">Schedule a Consultation</Link>
         </div>
       </PageHero>
 

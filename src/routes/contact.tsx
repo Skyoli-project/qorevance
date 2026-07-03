@@ -79,7 +79,7 @@ function Contact() {
           <div>
             <h2>Contact Details</h2>
             <div className="mt-6 card-surface space-y-4">
-              <Detail label="Email" value={<a href="mailto:info@qorehire.com" className="font-semibold">info@qorehire.com</a>} />
+              <Detail label="Email" value={<a href="mailto:info@qorehire.com" className="text-ink hover:text-cyan-brand">info@qorehire.com</a>} />
 
               <Detail label="Location" value="United States" />
               <Detail label="Business Hours" value="Monday to Friday, 8am to 6pm CT" />

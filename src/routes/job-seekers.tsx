@@ -90,7 +90,7 @@ function JobSeekers() {
       <section className="py-12 bg-white border-t border-border">
         <div className="container-page max-w-4xl">
           <h2>What Happens After You Apply</h2>
-          <Timeline items={applySteps} numbered />
+          <Timeline items={applySteps} />
         </div>
       </section>
 
