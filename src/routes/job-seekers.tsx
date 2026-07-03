@@ -31,12 +31,29 @@ const whyUs: Array<[string, string]> = [
 
 
 
-const applySteps = [
-  "A real person reads your resume, start to finish, before anything gets forwarded to a client. Someone who knows the difference between a data analyst and a data engineer, and screens accordingly.",
-  "We reach out if there is a fit. If something matches now or comes up soon, you will hear from us directly, usually within a few days.",
-  "We prep you before any interview. We will walk you through who you are meeting and what they care about, so you are not walking in cold.",
-  "You get an answer either way. If it is not a fit right now, we will tell you, not leave you wondering.",
+const applySteps: Array<{ title: string; body: string }> = [
+  {
+    title: "A recruiter reads your resume",
+    body: "Not a keyword filter. A specialist who works your discipline reviews your background end to end, so a data engineer never gets pitched a data analyst role and a backend engineer never lands in a QA pipeline.",
+  },
+  {
+    title: "We call to understand what you are looking for",
+    body: "Location, comp range, stack, remote or onsite, contract or permanent, industries you want to avoid. We would rather ask up front than waste your time on the wrong role.",
+  },
+  {
+    title: "We match you to open and upcoming roles",
+    body: "If something fits today, you hear from us within a few business days. If nothing fits yet, you stay in our active bench for future openings, not a black hole database.",
+  },
+  {
+    title: "We prepare you for every interview",
+    body: "A briefing on the hiring manager, the team, the tech stack, and the questions they tend to focus on. You walk in prepared, not guessing.",
+  },
+  {
+    title: "You get an answer either way",
+    body: "Feedback after every interview, and a straight yes or no on the outcome. No ghosting, no vague follow ups, no wondering where things stand.",
+  },
 ];
+
 
 function JobSeekers() {
   const [sent, setSent] = useState(false);
