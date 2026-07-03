@@ -187,12 +187,6 @@ function Home() {
       <section className="py-12 bg-white border-t border-border">
         <div className="container-page">
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
-            <div className="max-w-xl">
-              <h2>How We Approach the Work</h2>
-              <p className="mt-4 text-muted-foreground text-lg">
-                We recruit the way we would want to be recruited: directly, honestly, and with a clear understanding of the work.
-              </p>
-            </div>
             <figure className="relative aspect-[16/10] rounded overflow-hidden shadow-sm ring-1 ring-navy/10">
               <img
                 src="https://images.unsplash.com/photo-1774600134168-b9ebd714e4e1?auto=format&fit=crop&w=1200&q=80"
@@ -202,6 +196,12 @@ function Home() {
                 className="w-full h-full object-cover"
               />
             </figure>
+            <div className="max-w-xl">
+              <h2>How We Approach the Work</h2>
+              <p className="mt-4 text-muted-foreground text-lg">
+                We recruit the way we would want to be recruited: directly, honestly, and with a clear understanding of the work.
+              </p>
+            </div>
           </div>
         </div>
       </section>
