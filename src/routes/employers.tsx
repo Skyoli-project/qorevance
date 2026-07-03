@@ -67,7 +67,13 @@ function Employers() {
         eyebrow="For Employers"
         title="Hire Technical Talent Without the Guesswork"
         intro="A bad technical hire is expensive, in salary, in ramp up time, and in whatever that person was supposed to be building. We handle the sourcing and screening so you only meet candidates worth your time."
-      />
+      >
+        <div className="flex flex-wrap gap-3">
+          <a href="#submit-a-job" className="btn-primary hover:bg-[#0a2340]">Submit a Job</a>
+          <Link to="/contact" className="btn-outline hover:bg-white">Book an Intake Call</Link>
+        </div>
+      </PageHero>
+
 
       <section className="py-12 bg-white">
         <div className="container-page max-w-4xl">
