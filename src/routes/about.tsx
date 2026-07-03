@@ -74,7 +74,7 @@ function About() {
         <div className="container-page text-center">
           <h2>Let's talk about what you are hiring for.</h2>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
-            <Link to="/contact" className="btn-primary hover:bg-[#0a2340]">Talk to a Specialist</Link>
+            <Link to="/contact" className="btn-primary hover:bg-[#0a2340]">Talk to a Recruiter</Link>
             <Link to="/services" className="btn-outline hover:bg-fog">See Our Services</Link>
           </div>
         </div>
