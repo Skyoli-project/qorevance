@@ -183,6 +183,47 @@ function Home() {
         </div>
       </section>
 
+      {/* People */}
+      <section className="py-12 bg-white border-t border-border">
+        <div className="container-page">
+          <div className="max-w-3xl">
+            <h2>The People Behind the Placements</h2>
+            <p className="mt-4 text-muted-foreground text-lg">
+              We recruit the way we would want to be recruited: directly, honestly, and with a clear understanding of the work.
+            </p>
+          </div>
+          <div className="mt-10 grid gap-6 md:grid-cols-3">
+            <figure className="relative aspect-[4/3] rounded overflow-hidden shadow-sm ring-1 ring-navy/10">
+              <img
+                src="https://images.unsplash.com/photo-1774600134168-b9ebd714e4e1?auto=format&fit=crop&w=800&q=80"
+                alt="Team collaborating on laptops in a modern office"
+                loading="lazy"
+                decoding="async"
+                className="w-full h-full object-cover"
+              />
+            </figure>
+            <figure className="relative aspect-[4/3] rounded overflow-hidden shadow-sm ring-1 ring-navy/10">
+              <img
+                src="https://images.unsplash.com/photo-1758873269117-d5845126928a?auto=format&fit=crop&w=800&q=80"
+                alt="Team reviewing plans around a whiteboard"
+                loading="lazy"
+                decoding="async"
+                className="w-full h-full object-cover"
+              />
+            </figure>
+            <figure className="relative aspect-[4/3] rounded overflow-hidden shadow-sm ring-1 ring-navy/10">
+              <img
+                src="https://images.unsplash.com/photo-1758691737003-2edd1be8b891?auto=format&fit=crop&w=800&q=80"
+                alt="Two colleagues working together on a laptop"
+                loading="lazy"
+                decoding="async"
+                className="w-full h-full object-cover"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
       {/* Practice Areas */}
       <section className="py-12 bg-white border-t border-border">
         <div className="container-page">
