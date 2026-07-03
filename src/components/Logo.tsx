@@ -23,8 +23,10 @@ export function Logo({ className = "" }: { className?: string }) {
       <div className="leading-none">
         <div className="text-3xl font-extrabold tracking-tight">
           <span className="text-navy">Qore</span>
+          <span aria-hidden="true">&nbsp;</span>
           <span className="text-cyan-brand">Hire</span>
         </div>
+
         <div className="mt-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-ink/60">
           IT Staffing &amp; Recruiting
         </div>
