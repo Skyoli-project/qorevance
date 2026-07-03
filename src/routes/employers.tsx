@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHero, SiteLayout } from "@/components/SiteLayout";
 import { TwoColList, Timeline } from "@/components/Blocks";
 import { IconGrid, type IconGroup } from "@/components/HexIcon";
@@ -67,7 +67,13 @@ function Employers() {
         eyebrow="For Employers"
         title="Hire Technical Talent Without the Guesswork"
         intro="A bad technical hire is expensive, in salary, in ramp up time, and in whatever that person was supposed to be building. We handle the sourcing and screening so you only meet candidates worth your time."
-      />
+      >
+        <div className="flex flex-wrap gap-3">
+          <a href="#submit-a-job" className="btn-primary hover:bg-[#0a2340]">Submit a Job</a>
+          <Link to="/contact" className="btn-outline hover:bg-white">Book an Intake Call</Link>
+        </div>
+      </PageHero>
+
 
       <section className="py-12 bg-white">
         <div className="container-page max-w-4xl">
@@ -95,7 +101,7 @@ function Employers() {
       </section>
 
 
-      <section className="py-12 bg-fog border-t border-border">
+      <section id="submit-a-job" className="py-12 bg-fog border-t border-border">
         <div className="container-page max-w-3xl">
           <h2>Submit a Job</h2>
           <p className="mt-3 text-muted-foreground">

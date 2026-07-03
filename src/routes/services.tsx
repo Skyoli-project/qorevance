@@ -98,14 +98,25 @@ function Services() {
         </div>
       </section>
 
-      <section className="py-12 bg-white">
-        <div className="container-page text-center">
-          <p className="text-lg text-ink">Not sure which model fits?</p>
-          <Link to="/contact" className="btn-primary mt-5 hover:bg-[#0a2340]">
-            Talk to a staffing specialist
-          </Link>
+      <section className="bg-navy text-white py-14">
+        <div className="container-page grid gap-8 md:grid-cols-[1fr_auto] md:items-center">
+          <div>
+            <h2 className="text-white">Not sure which engagement fits?</h2>
+            <p className="mt-3 text-white/80 max-w-2xl">
+              Tell us about the role, the timeline, and what has not worked before. A staffing specialist will recommend the model that gets you a good hire fastest, and follow up within one business day.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <Link to="/contact" className="btn-primary bg-cyan-brand border-cyan-brand hover:bg-white hover:text-navy">
+              Talk to a Specialist
+            </Link>
+            <Link to="/employers" className="btn-outline border-white text-white hover:bg-white hover:text-navy">
+              Submit a Job
+            </Link>
+          </div>
         </div>
       </section>
+
     </SiteLayout>
   );
 }

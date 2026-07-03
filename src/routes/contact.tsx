@@ -88,6 +88,30 @@ function Contact() {
 
         </div>
       </section>
+
+      <section className="py-12 bg-fog border-t border-border">
+        <div className="container-page">
+          <div className="max-w-3xl">
+            <h2>What Happens Next</h2>
+            <p className="mt-3 text-muted-foreground text-lg">
+              A short, predictable path from your first message to a working shortlist or role match.
+            </p>
+          </div>
+          <div className="mt-10 grid gap-10 md:grid-cols-3">
+            {[
+              { t: "We reply within one business day", b: "A specialist reads your message and gets back to you personally, not an auto responder. No form goes into a queue no one watches." },
+              { t: "A short intake call", b: "Fifteen to thirty minutes on the role or the career move. We ask about must haves, timeline, comp, and what has not worked before, so we do not waste the next call." },
+              { t: "Matched to real people or roles", b: "Employers get a curated shortlist, usually within the first week. Job seekers get matched to open roles or added to our active bench for what is coming up." },
+            ].map((s) => (
+              <div key={s.t}>
+                <h3 className="text-navy text-lg">{s.t}</h3>
+                <p className="mt-3 text-muted-foreground leading-relaxed">{s.b}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
     </SiteLayout>
   );
 }
