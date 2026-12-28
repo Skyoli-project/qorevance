@@ -6,13 +6,13 @@ import { type FormEvent, useState } from "react";
 export const Route = createFileRoute("/job-seekers")({
   head: () => ({
     meta: [
-      { title: "IT Jobs and Tech Careers | Find Your Next Role | Qore Hire" },
+      { title: "IT Jobs and Tech Careers | Find Your Next Role | Qorevance" },
       {
         name: "description",
         content:
-          "Submit your resume to Qore Hire and get matched to unlisted IT and tech roles across the U.S. Software, data, cloud, and cybersecurity placements.",
+          "Submit your resume to Qorevance and get matched to unlisted IT and tech roles across the U.S. Software, data, cloud, and cybersecurity placements.",
       },
-      { property: "og:title", content: "IT Jobs and Tech Careers | Qore Hire" },
+      { property: "og:title", content: "IT Jobs and Tech Careers | Qorevance" },
       { property: "og:description", content: "Submit your resume and get matched to unlisted IT and tech roles across the U.S." },
       { property: "og:url", content: "https://qorehire.com/job-seekers" },
     ],
@@ -70,12 +70,12 @@ function JobSeekers() {
         intro="Sending your resume into a job board and waiting is not a strategy. We work directly with hiring managers across the U.S. and match you to roles based on what you actually know how to do."
       >
         <div className="flex flex-wrap gap-3">
-          <a href="#apply" className="btn-primary hover:bg-[#0a2340]">Submit Your Resume</a>
-          <Link to="/contact" className="btn-outline hover:bg-white">Talk to a Recruiter</Link>
+          <a href="#apply" className="btn-primary hover:bg-primary/85">Submit Your Resume</a>
+          <Link to="/contact" className="btn-outline hover:bg-background">Talk to a Recruiter</Link>
         </div>
       </PageHero>
 
-      <section className="py-12 bg-white">
+      <section className="py-12 bg-background">
         <div className="container-page">
           <h2>Why Work With Us</h2>
           <TwoColList items={whyUs} />
@@ -87,14 +87,14 @@ function JobSeekers() {
 
 
       {/* What Happens After You Apply */}
-      <section className="py-12 bg-white border-t border-border">
+      <section className="py-12 bg-background border-t border-border">
         <div className="container-page max-w-4xl">
           <h2>What Happens After You Apply</h2>
           <Timeline items={applySteps} />
         </div>
       </section>
 
-      <section id="apply" className="py-12 bg-white">
+      <section id="apply" className="py-12 bg-background">
         <div className="container-page max-w-3xl">
           <h2>Submit Your Resume</h2>
           <p className="mt-3 text-muted-foreground">
@@ -117,7 +117,7 @@ function JobSeekers() {
                 <input
                   type="file"
                   name="resume"
-                  className="block w-full text-sm text-ink file:mr-4 file:py-2 file:px-4 file:rounded-md file:border-0 file:bg-navy file:text-white file:font-semibold hover:file:bg-[#0a2340]"
+                  className="block w-full text-sm text-ink file:mr-4 file:py-2 file:px-4 file:rounded-md file:border-0 file:bg-deep file:text-foreground file:font-semibold hover:file:bg-primary/85"
                 />
               </div>
               <div>
@@ -125,11 +125,11 @@ function JobSeekers() {
                 <textarea
                   name="message"
                   rows={4}
-                  className="w-full rounded-md border border-input p-3 bg-white focus:outline-none focus:ring-2 focus:ring-cyan-brand"
+                  className="w-full rounded-md border border-input p-3 bg-background focus:outline-none focus:ring-2 focus:ring-cyan-brand"
                 />
               </div>
               <div className="flex flex-wrap gap-3">
-                <button type="submit" className="btn-primary hover:bg-[#0a2340]">Submit Resume</button>
+                <button type="submit" className="btn-primary hover:bg-primary/85">Submit Resume</button>
               </div>
             </form>
           )}
@@ -148,7 +148,7 @@ function Field({ label, name, type = "text", required }: { label: string; name: 
         name={name}
         type={type}
         required={required}
-        className="w-full h-11 rounded-md border border-input px-3 bg-white focus:outline-none focus:ring-2 focus:ring-cyan-brand"
+        className="w-full h-11 rounded-md border border-input px-3 bg-background focus:outline-none focus:ring-2 focus:ring-cyan-brand"
       />
     </div>
   );

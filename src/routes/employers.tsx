@@ -7,13 +7,13 @@ import { type FormEvent, useState } from "react";
 export const Route = createFileRoute("/employers")({
   head: () => ({
     meta: [
-      { title: "Hire IT Talent | IT Staffing for Employers | Qore Hire" },
+      { title: "Hire IT Talent | IT Staffing for Employers | Qorevance" },
       {
         name: "description",
         content:
-          "Hire vetted software, data, and cloud professionals fast. Qore Hire handles sourcing and technical screening for U.S. employers, from contract to direct hire.",
+          "Hire vetted software, data, and cloud professionals fast. Qorevance handles sourcing and technical screening for U.S. employers, from contract to direct hire.",
       },
-      { property: "og:title", content: "Hire IT Talent | Qore Hire" },
+      { property: "og:title", content: "Hire IT Talent | Qorevance" },
       { property: "og:description", content: "Vetted software, data, and cloud professionals for U.S. employers." },
       { property: "og:url", content: "https://qorehire.com/employers" },
     ],
@@ -69,13 +69,13 @@ function Employers() {
         intro="A bad technical hire is expensive, in salary, in ramp up time, and in whatever that person was supposed to be building. We handle the sourcing and screening so you only meet candidates worth your time."
       >
         <div className="flex flex-wrap gap-3">
-          <a href="#submit-a-job" className="btn-primary hover:bg-[#0a2340]">Submit a Job</a>
-          <Link to="/contact" className="btn-outline hover:bg-white">Talk to Our Recruiters</Link>
+          <a href="#submit-a-job" className="btn-primary hover:bg-primary/85">Submit a Job</a>
+          <Link to="/contact" className="btn-outline hover:bg-background">Talk to Our Recruiters</Link>
         </div>
       </PageHero>
 
 
-      <section className="py-12 bg-white">
+      <section className="py-12 bg-background">
         <div className="container-page max-w-4xl">
           <div className="max-w-2xl">
             <div className="eyebrow mb-3">Our Vetting Process</div>
@@ -86,14 +86,14 @@ function Employers() {
       </section>
 
 
-      <section className="py-12 bg-white border-t border-border">
+      <section className="py-12 bg-background border-t border-border">
         <div className="container-page">
           <h2>Industries We Serve</h2>
           <IconGrid groups={industryGroups} />
         </div>
       </section>
 
-      <section className="py-12 bg-white border-t border-border">
+      <section className="py-12 bg-background border-t border-border">
         <div className="container-page">
           <h2>Why Employers Choose Us</h2>
           <TwoColList items={whyChoose as Array<[string, string]>} />
@@ -108,7 +108,7 @@ function Employers() {
             Tell us about the role. A staffing specialist will reach out within one business day.
           </p>
           {sent ? (
-            <div className="mt-8 card-surface border-cyan-brand/40 bg-white">
+            <div className="mt-8 card-surface border-cyan-brand/40 bg-background">
               <p className="text-navy font-semibold">Thanks. We received your request and will be in touch shortly.</p>
             </div>
           ) : (
@@ -123,7 +123,7 @@ function Employers() {
                   <label className="block text-sm font-medium text-navy mb-1.5">Employment Type</label>
                   <select
                     name="type"
-                    className="w-full h-11 rounded-md border border-input px-3 bg-white focus:outline-none focus:ring-2 focus:ring-cyan-brand"
+                    className="w-full h-11 rounded-md border border-input px-3 bg-background focus:outline-none focus:ring-2 focus:ring-cyan-brand"
                   >
                     <option>Contract</option>
                     <option>Contract to Hire</option>
@@ -136,12 +136,12 @@ function Employers() {
                 <textarea
                   name="details"
                   rows={5}
-                  className="w-full rounded-md border border-input p-3 bg-white focus:outline-none focus:ring-2 focus:ring-cyan-brand"
+                  className="w-full rounded-md border border-input p-3 bg-background focus:outline-none focus:ring-2 focus:ring-cyan-brand"
                   placeholder="Tech stack, timeline, location, and anything else we should know."
                 />
               </div>
               <div>
-                <button type="submit" className="btn-primary hover:bg-[#0a2340]">Submit</button>
+                <button type="submit" className="btn-primary hover:bg-primary/85">Submit</button>
               </div>
             </form>
           )}
@@ -172,7 +172,7 @@ function Field({
         name={name}
         type={type}
         required={required}
-        className="w-full h-11 rounded-md border border-input px-3 bg-white focus:outline-none focus:ring-2 focus:ring-cyan-brand"
+        className="w-full h-11 rounded-md border border-input px-3 bg-background focus:outline-none focus:ring-2 focus:ring-cyan-brand"
       />
     </div>
   );

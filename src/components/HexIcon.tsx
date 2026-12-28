@@ -17,7 +17,7 @@ export function HexIcon({ children }: { children: ReactNode }) {
       <polygon
         points="20,4 34,12 34,28 20,36 6,28 6,12"
         fill="none"
-        stroke="#0C2B4E"
+        stroke="var(--cyan-brand)"
         strokeWidth="1.5"
       />
       {children}
@@ -44,7 +44,7 @@ export type GlyphKey =
   | "government";
 
 export function Glyph({ name }: { name: GlyphKey }) {
-  const s = "#2E8FE0";
+  const s = "var(--cyan-brand)";
   switch (name) {
     case "software":
       return (
@@ -207,17 +207,17 @@ export type IconGroup = {
  */
 export function IconGrid({ groups }: { groups: IconGroup[] }) {
   return (
-    <div className="mt-12 space-y-14">
+    <div className="mt-10 space-y-10">
       {groups.map((g) => (
         <div key={g.category}>
           <div
-            className="text-xs font-semibold text-ink mb-10 text-center"
+            className="text-xs font-semibold text-cyan-brand mb-7 text-center"
             style={{ textTransform: "uppercase", letterSpacing: "0.18em" }}
           >
             {g.category}
           </div>
 
-          <div className="grid gap-x-10 gap-y-12 md:grid-cols-3">
+          <div className="grid gap-x-10 gap-y-8 md:grid-cols-3">
             {g.items.map((it) => (
               <div key={it.label} className="flex flex-col items-center text-center">
                 <div className="flex items-center justify-center">

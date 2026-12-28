@@ -4,12 +4,14 @@ import { PageHero, SiteLayout } from "@/components/SiteLayout";
 export const Route = createFileRoute("/privacy")({
   head: () => ({
     meta: [
-      { title: "Privacy Policy | Qore Hire" },
+      { title: "Privacy Policy | Qorevance" },
       {
         name: "description",
         content:
-          "How Qore Hire collects, uses, and protects information submitted through this website, including resumes and contact requests.",
+          "How Qorevance collects, uses, and protects information submitted through this website, including resumes and contact requests.",
       },
+      { property: "og:title", content: "Privacy Policy | Qorevance" },
+      { property: "og:description", content: "Information about privacy and your use of the Qorevance website." },
     ],
     links: [{ rel: "canonical", href: "https://qorehire.com/privacy" }],
   }),
@@ -19,8 +21,8 @@ export const Route = createFileRoute("/privacy")({
 function Privacy() {
   return (
     <SiteLayout>
-      <PageHero eyebrow="Legal" title="Privacy Policy" intro="This policy explains what information Qore Hire collects through this website, how it is used, and the choices available to you." />
-      <section className="py-16 bg-white">
+      <PageHero eyebrow="Legal" title="Privacy Policy" intro="This policy explains what information Qorevance collects through this website, how it is used, and the choices available to you." />
+      <section className="py-16 bg-background">
         <div className="container-page max-w-3xl article-body">
           <p><strong>Effective date:</strong> January 1, 2026</p>
 
@@ -60,7 +62,7 @@ function Privacy() {
 
           <h2>Contact</h2>
           <p>
-            Questions about this policy can be sent to <a href="mailto:info@qorehire.com">info@qorehire.com</a> or by calling (800) 555-0100.
+            Questions about this policy can be sent to <a href="mailto:info@qorevance.com">info@qorevance.com</a>.
           </p>
         </div>
       </section>

@@ -76,23 +76,16 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 const orgJsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  name: "Qore Hire",
+  name: "Qorevance",
   url: "https://qorehire.com",
-  logo: "https://qorehire.com/logo.png",
   description:
     "IT staffing and recruiting agency serving employers and job seekers across the United States",
   areaServed: "United States",
   contactPoint: {
     "@type": "ContactPoint",
-    telephone: "+1-800-555-0100",
-    email: "info@qorehire.com",
+    email: "info@qorevance.com",
     contactType: "customer service",
   },
-  sameAs: [
-    "https://www.linkedin.com/company/qorehire",
-    "https://x.com/qorehire",
-    "https://www.facebook.com/qorehire",
-  ],
 };
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
@@ -100,9 +93,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { name: "author", content: "Qore Hire" },
+      { name: "author", content: "Qorevance" },
+      { title: "Qorevance | IT Staffing & Recruiting" },
+      { name: "description", content: "Technology-focused staffing and recruiting for employers and job seekers in the United States." },
       { property: "og:type", content: "website" },
-      { property: "og:site_name", content: "Qore Hire" },
+      { property: "og:site_name", content: "Qorevance" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [

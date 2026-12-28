@@ -5,13 +5,13 @@ import { type FormEvent, useState } from "react";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact Qore Hire | IT Staffing Agency" },
+      { title: "Contact Qorevance | IT Staffing Agency" },
       {
         name: "description",
         content:
-          "Get in touch with Qore Hire to hire IT talent or apply for tech roles. Nationwide U.S. staffing support for employers and job seekers.",
+          "Get in touch with Qorevance to hire IT talent or apply for tech roles. Nationwide U.S. staffing support for employers and job seekers.",
       },
-      { property: "og:title", content: "Contact Qore Hire" },
+      { property: "og:title", content: "Contact Qorevance" },
       { property: "og:description", content: "Nationwide U.S. staffing support for employers and job seekers." },
       { property: "og:url", content: "https://qorehire.com/contact" },
     ],
@@ -35,7 +35,7 @@ function Contact() {
         intro="Whether you are hiring or looking for your next role, reach out and we will get back to you within a business day."
       />
 
-      <section className="py-12 bg-white">
+      <section className="py-12 bg-background">
         <div className="container-page grid lg:grid-cols-2 gap-10">
           {/* Form */}
           <div>
@@ -53,7 +53,7 @@ function Contact() {
                   <label className="block text-sm font-medium text-navy mb-1.5">I am a</label>
                   <select
                     name="role"
-                    className="w-full h-11 rounded-md border border-input px-3 bg-white focus:outline-none focus:ring-2 focus:ring-cyan-brand"
+                    className="w-full h-11 rounded-md border border-input px-3 bg-background focus:outline-none focus:ring-2 focus:ring-cyan-brand"
                   >
                     <option>Employer</option>
                     <option>Job Seeker</option>
@@ -65,11 +65,11 @@ function Contact() {
                     name="message"
                     rows={5}
                     required
-                    className="w-full rounded-md border border-input p-3 bg-white focus:outline-none focus:ring-2 focus:ring-cyan-brand"
+                    className="w-full rounded-md border border-input p-3 bg-background focus:outline-none focus:ring-2 focus:ring-cyan-brand"
                   />
                 </div>
                 <div>
-                  <button type="submit" className="btn-primary hover:bg-[#0a2340]">Submit</button>
+                  <button type="submit" className="btn-primary hover:bg-primary/85">Submit</button>
                 </div>
               </form>
             )}
@@ -79,7 +79,7 @@ function Contact() {
           <div>
             <h2>Contact Details</h2>
             <div className="mt-6 card-surface space-y-4">
-              <Detail label="Email" value={<a href="mailto:info@qorehire.com" className="text-ink hover:text-cyan-brand">info@qorehire.com</a>} />
+              <Detail label="Email" value={<a href="mailto:info@qorevance.com" className="text-ink hover:text-cyan-brand">info@qorevance.com</a>} />
 
               <Detail label="Location" value="United States" />
               <Detail label="Business Hours" value="Monday to Friday, 8am to 6pm CT" />
@@ -125,7 +125,7 @@ function Field({ label, name, type = "text", required }: { label: string; name: 
         name={name}
         type={type}
         required={required}
-        className="w-full h-11 rounded-md border border-input px-3 bg-white focus:outline-none focus:ring-2 focus:ring-cyan-brand"
+        className="w-full h-11 rounded-md border border-input px-3 bg-background focus:outline-none focus:ring-2 focus:ring-cyan-brand"
       />
     </div>
   );

@@ -6,13 +6,13 @@ import { IconGrid, type IconGroup } from "@/components/HexIcon";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "IT Staffing Services: Contract, Contract to Hire, and Direct Hire | Qore Hire" },
+      { title: "IT Staffing Services: Contract, Contract to Hire, and Direct Hire | Qorevance" },
       {
         name: "description",
         content:
-          "Qore Hire's IT staffing services cover contract, contract to hire, direct hire, and managed staffing across software, data science and AI, cloud, and cybersecurity.",
+          "Qorevance's IT staffing services cover contract, contract to hire, direct hire, and managed staffing across software, data science and AI, cloud, and cybersecurity.",
       },
-      { property: "og:title", content: "IT Staffing Services | Qore Hire" },
+      { property: "og:title", content: "IT Staffing Services | Qorevance" },
       {
         property: "og:description",
         content:
@@ -82,7 +82,7 @@ function Services() {
         intro="We work with companies that need technical talent and cannot afford to get the hire wrong. Below are the ways we engage and the roles we fill most often."
       />
 
-      <section className="py-12 bg-white">
+      <section className="py-12 bg-background">
         <div className="container-page">
           <h2>Engagement Models</h2>
           <EngagementTable
@@ -91,26 +91,26 @@ function Services() {
         </div>
       </section>
 
-      <section className="py-12 bg-white border-t border-border">
+      <section className="py-12 bg-background border-t border-border">
         <div className="container-page">
           <h2>Technical Specialties</h2>
           <IconGrid groups={specialtyGroups} />
         </div>
       </section>
 
-      <section className="bg-navy text-white py-14">
+      <section className="bg-deep text-foreground py-14">
         <div className="container-page grid gap-8 md:grid-cols-[1fr_auto] md:items-center">
           <div>
-            <h2 className="text-white">Not sure which engagement fits?</h2>
-            <p className="mt-3 text-white/80 max-w-2xl">
+            <h2 className="text-foreground">Not sure which engagement fits?</h2>
+            <p className="mt-3 text-foreground/80 max-w-2xl">
               Tell us about the role, the timeline, and what has not worked before. A recruiter will recommend the model that gets you a good hire fastest, and follow up within one business day.
             </p>
           </div>
           <div className="flex flex-wrap gap-3">
-            <Link to="/contact" className="btn-primary bg-cyan-brand border-cyan-brand hover:bg-white hover:text-navy">
+            <Link to="/contact" className="btn-primary">
               Talk to a Recruiter
             </Link>
-            <Link to="/employers" className="btn-outline border-white text-white hover:bg-white hover:text-navy">
+            <Link to="/employers" className="btn-outline border-foreground text-foreground hover:bg-background hover:text-navy">
               Submit a Job
             </Link>
           </div>

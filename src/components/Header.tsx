@@ -15,13 +15,13 @@ const navLinks = [
 export function Header() {
   const [open, setOpen] = useState(false);
   return (
-    <header className="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-border">
-      <div className="container-page flex items-center justify-between h-24">
-        <Link to="/" className="shrink-0" aria-label="Qore Hire home">
+    <header className="sticky top-0 z-50 bg-background/95 backdrop-blur border-b border-border">
+      <div className="container-page flex items-center justify-between gap-5 h-20 md:h-24">
+        <Link to="/" className="shrink-0" aria-label="Qorevance home">
           <Logo />
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-7" aria-label="Primary">
+        <nav className="hidden xl:flex items-center gap-6" aria-label="Primary">
           {navLinks.map((l) => (
             <Link
               key={l.to}
@@ -43,7 +43,7 @@ export function Header() {
           </Link>
           <Link
             to="/contact"
-            className="btn-primary text-sm hover:bg-[#0a2340]"
+            className="btn-primary text-sm hover:bg-primary/85"
           >
             Find Talent
           </Link>
@@ -53,7 +53,7 @@ export function Header() {
 
         <button
           onClick={() => setOpen((v) => !v)}
-          className="lg:hidden p-2 text-navy"
+          className="xl:hidden shrink-0 p-2 text-navy"
           aria-label="Toggle menu"
           aria-expanded={open}
         >
@@ -64,7 +64,7 @@ export function Header() {
       </div>
 
       {open && (
-        <div className="lg:hidden border-t border-border bg-white">
+        <div className="xl:hidden border-t border-border bg-background">
           <nav className="container-page py-4 flex flex-col gap-3" aria-label="Mobile">
             {navLinks.map((l) => (
               <Link
@@ -81,7 +81,7 @@ export function Header() {
               <Link to="/employers" onClick={() => setOpen(false)} className="btn-outline text-sm flex-1 hover:bg-fog">
                 Submit a Job
               </Link>
-              <Link to="/contact" onClick={() => setOpen(false)} className="btn-primary text-sm flex-1 hover:bg-[#0a2340]">
+              <Link to="/contact" onClick={() => setOpen(false)} className="btn-primary text-sm flex-1 hover:bg-primary/85">
                 Find Talent
               </Link>
             </div>

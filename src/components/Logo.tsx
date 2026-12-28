@@ -1,35 +1,16 @@
 export function Logo({ className = "" }: { className?: string }) {
   return (
-    <div className={`flex items-center gap-3 ${className}`}>
-      <svg
-        width="58"
-        height="64"
-        viewBox="0 0 38 42"
-        fill="none"
-        aria-hidden="true"
-        className="shrink-0"
-      >
-        <path
-          d="M19 2 L34 11 L34 31 L19 40 L4 31 L4 11 Z"
-          fill="#0C2B4E"
-        />
-        <line x1="12" y1="16" x2="26" y2="16" stroke="#2E8FE0" strokeWidth="1.2" />
-        <line x1="12" y1="16" x2="19" y2="28" stroke="#2E8FE0" strokeWidth="1.2" />
-        <line x1="26" y1="16" x2="19" y2="28" stroke="#2E8FE0" strokeWidth="1.2" />
-        <circle cx="12" cy="16" r="2.4" fill="#2E8FE0" />
-        <circle cx="26" cy="16" r="2.4" fill="#2E8FE0" />
-        <circle cx="19" cy="28" r="2.4" fill="#2E8FE0" />
+    <div className={`flex items-center gap-2.5 ${className}`}>
+      <svg width="43" height="48" viewBox="0 0 38 42" fill="none" aria-hidden="true" className="shrink-0">
+        <path d="M19 2 L34 11 L34 31 L19 40 L4 31 L4 11 Z" stroke="var(--cyan-brand)" strokeWidth="1.7" />
+        <path d="M12 16H26L19 28L12 16Z" stroke="var(--cyan-brand)" strokeWidth="1.2" />
+        <circle cx="12" cy="16" r="2.4" fill="var(--cyan-brand)" />
+        <circle cx="26" cy="16" r="2.4" fill="var(--cyan-brand)" />
+        <circle cx="19" cy="28" r="2.4" fill="var(--cyan-brand)" />
       </svg>
       <div className="leading-none">
-        <div className="text-3xl font-extrabold tracking-tight">
-          <span className="text-navy">Qore</span>
-          <span aria-hidden="true">&nbsp;</span>
-          <span className="text-cyan-brand">Hire</span>
-        </div>
-
-        <div className="mt-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-ink/60">
-          IT Staffing &amp; Recruiting
-        </div>
+        <div className="text-[28px] sm:text-[32px] font-bold tracking-tight text-foreground">Qore<span className="text-cyan-brand">vance</span></div>
+        <div className="mt-2 text-[9px] font-medium uppercase tracking-[0.2em] text-muted-foreground">IT Staffing &amp; Recruiting</div>
       </div>
     </div>
   );

@@ -4,12 +4,14 @@ import { PageHero, SiteLayout } from "@/components/SiteLayout";
 export const Route = createFileRoute("/terms")({
   head: () => ({
     meta: [
-      { title: "Terms of Use | Qore Hire" },
+      { title: "Terms of Use | Qorevance" },
       {
         name: "description",
         content:
-          "The terms that govern your use of the Qore Hire website and the content and services provided through it.",
+          "The terms that govern your use of the Qorevance website and the content and services provided through it.",
       },
+      { property: "og:title", content: "Terms of Use | Qorevance" },
+      { property: "og:description", content: "Terms governing use of the Qorevance website." },
     ],
     links: [{ rel: "canonical", href: "https://qorehire.com/terms" }],
   }),
@@ -19,19 +21,19 @@ export const Route = createFileRoute("/terms")({
 function Terms() {
   return (
     <SiteLayout>
-      <PageHero eyebrow="Legal" title="Terms of Use" intro="These terms govern your access to and use of the Qore Hire website. By using this site, you agree to these terms." />
-      <section className="py-16 bg-white">
+      <PageHero eyebrow="Legal" title="Terms of Use" intro="These terms govern your access to and use of the Qorevance website. By using this site, you agree to these terms." />
+      <section className="py-16 bg-background">
         <div className="container-page max-w-3xl article-body">
           <p><strong>Effective date:</strong> January 1, 2026</p>
 
           <h2>Use of the Site</h2>
           <p>
-            You may use this website for lawful purposes related to evaluating, engaging, or exploring the services provided by Qore Hire. You agree not to interfere with the operation of the site, attempt to access areas of the site you are not authorized to use, or use the site to transmit unlawful, harmful, or misleading content.
+            You may use this website for lawful purposes related to evaluating, engaging, or exploring the services provided by Qorevance. You agree not to interfere with the operation of the site, attempt to access areas of the site you are not authorized to use, or use the site to transmit unlawful, harmful, or misleading content.
           </p>
 
           <h2>Content</h2>
           <p>
-            All content on this website, including text, graphics, logos, and page design, is the property of Qore Hire or its licensors and is protected by applicable intellectual property laws. You may view and share content for personal, non-commercial purposes with proper attribution. Any other use requires our written permission.
+            All content on this website, including text, graphics, logos, and page design, is the property of Qorevance or its licensors and is protected by applicable intellectual property laws. You may view and share content for personal, non-commercial purposes with proper attribution. Any other use requires our written permission.
           </p>
 
           <h2>Submissions</h2>
@@ -41,7 +43,7 @@ function Terms() {
 
           <h2>No Guarantee of Results</h2>
           <p>
-            Qore Hire provides recruiting and staffing services with professional care but cannot guarantee a specific placement, hire, or outcome. Nothing on this website constitutes an offer of employment or a binding commitment to provide services.
+            Qorevance provides recruiting and staffing services with professional care but cannot guarantee a specific placement, hire, or outcome. Nothing on this website constitutes an offer of employment or a binding commitment to provide services.
           </p>
 
           <h2>Third-Party Links</h2>
@@ -51,7 +53,7 @@ function Terms() {
 
           <h2>Disclaimer and Limitation of Liability</h2>
           <p>
-            The website and its content are provided on an "as is" basis without warranties of any kind, express or implied. To the fullest extent permitted by law, Qore Hire will not be liable for indirect, incidental, or consequential damages arising from your use of this website.
+            The website and its content are provided on an "as is" basis without warranties of any kind, express or implied. To the fullest extent permitted by law, Qorevance will not be liable for indirect, incidental, or consequential damages arising from your use of this website.
           </p>
 
           <h2>Changes to These Terms</h2>
@@ -61,7 +63,7 @@ function Terms() {
 
           <h2>Contact</h2>
           <p>
-            Questions about these terms can be sent to <a href="mailto:info@qorehire.com">info@qorehire.com</a> or by calling (800) 555-0100.
+            Questions about these terms can be sent to <a href="mailto:info@qorevance.com">info@qorevance.com</a>.
           </p>
         </div>
       </section>

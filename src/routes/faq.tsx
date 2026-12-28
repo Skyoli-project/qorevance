@@ -5,13 +5,13 @@ import { useState } from "react";
 export const Route = createFileRoute("/faq")({
   head: () => ({
     meta: [
-      { title: "IT Staffing FAQs | Qore Hire" },
+      { title: "IT Staffing FAQs | Qorevance" },
       {
         name: "description",
         content:
-          "Answers to common questions about Qore Hire's IT staffing process, contract versus direct hire, screening, pricing, and how to apply for tech roles.",
+          "Answers to common questions about Qorevance's IT staffing process, contract versus direct hire, screening, pricing, and how to apply for tech roles.",
       },
-      { property: "og:title", content: "IT Staffing FAQs | Qore Hire" },
+      { property: "og:title", content: "IT Staffing FAQs | Qorevance" },
       { property: "og:description", content: "Common questions about IT staffing, screening, pricing, and applying." },
       { property: "og:url", content: "https://qorehire.com/faq" },
     ],
@@ -36,7 +36,7 @@ export const Route = createFileRoute("/faq")({
 
 const faqs = [
   {
-    q: "What industries and roles does Qore Hire specialize in?",
+    q: "What industries and roles does Qorevance specialize in?",
     a: "We focus only on technology roles: software development, cloud and DevOps, data science and AI, cybersecurity, infrastructure, and project management. Our clients span healthcare, finance, retail, SaaS, manufacturing, and the public sector.",
   },
   {
@@ -77,9 +77,9 @@ function FAQ() {
         intro="Straight answers about how we work, what we charge, and what to expect from our process."
       />
 
-      <section className="py-12 bg-white">
+      <section className="py-12 bg-background">
         <div className="container-page max-w-3xl">
-          <div className="divide-y divide-border border border-border rounded-lg bg-white">
+          <div className="divide-y divide-border border border-border rounded-lg bg-background">
             {faqs.map((f, i) => {
               const isOpen = open === i;
               return (

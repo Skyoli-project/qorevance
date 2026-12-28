@@ -6,13 +6,13 @@ import heroTeam from "@/assets/hero-team.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "IT Staffing Agency and Tech Recruiting Firm | Qore Hire" },
+      { title: "IT Staffing Agency and Tech Recruiting Firm | Qorevance" },
       {
         name: "description",
         content:
-          "Qore Hire is a U.S. IT staffing and recruiting agency placing software, data, cloud, and AI talent through contract, contract to hire, and direct hire.",
+          "Qorevance is a U.S. IT staffing and recruiting agency placing software, data, cloud, and AI talent through contract, contract to hire, and direct hire.",
       },
-      { property: "og:title", content: "IT Staffing Agency and Tech Recruiting Firm | Qore Hire" },
+      { property: "og:title", content: "IT Staffing Agency and Tech Recruiting Firm | Qorevance" },
       {
         property: "og:description",
         content:
@@ -20,7 +20,7 @@ export const Route = createFileRoute("/")({
       },
       { property: "og:url", content: "https://qorehire.com/" },
       { property: "og:image", content: "https://qorehire.com/og-image.svg" },
-      { name: "twitter:title", content: "IT Staffing Agency and Tech Recruiting Firm | Qore Hire" },
+      { name: "twitter:title", content: "IT Staffing Agency and Tech Recruiting Firm | Qorevance" },
       { name: "twitter:image", content: "https://qorehire.com/og-image.svg" },
     ],
     links: [{ rel: "canonical", href: "https://qorehire.com/" }],
@@ -110,66 +110,65 @@ function Home() {
   return (
     <SiteLayout>
       {/* Hero */}
-      <section className="bg-fog border-b border-border">
-        <div className="container-page py-10 md:py-14 grid lg:grid-cols-12 gap-12 items-center">
-          <div className="lg:col-span-7">
-            
-            <h1>
-              Technology talent, delivered with the rigor an enterprise hiring team expects.
+      <section className="bg-background overflow-hidden">
+        <div className="container-page py-10 md:py-14 grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          <div className="lg:col-span-6">
+            <h1 className="text-[clamp(2.8rem,5.4vw,4.6rem)] leading-[1.05] tracking-[-0.035em]">
+              Technology talent.<br /><span className="text-cyan-brand">Delivered with rigor.</span>
             </h1>
-            <p className="mt-6 text-lg text-muted-foreground max-w-2xl">
-              Qore Hire places software engineers, cloud specialists, data professionals, and cybersecurity talent with companies across the United States. Every candidate is technically screened before you see a resume.
+            <p className="mt-6 text-base md:text-lg text-muted-foreground max-w-xl">
+              Qorevance places software engineers, cloud specialists, data professionals, and cybersecurity talent with companies across the United States. Every candidate is technically screened before you see a resume.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link to="/contact" className="btn-primary hover:bg-[#0a2340]">Request Talent</Link>
-              <Link to="/job-seekers" className="btn-outline hover:bg-white">Submit a Resume</Link>
+              <Link to="/contact" className="btn-primary">Request Talent <span aria-hidden="true">↗</span></Link>
+              <Link to="/job-seekers" className="btn-outline hover:bg-background">Submit a Resume</Link>
             </div>
           </div>
-          <div className="lg:col-span-5">
-            <div className="relative aspect-[4/5] rounded overflow-hidden shadow-md ring-1 ring-navy/10">
+          <div className="lg:col-span-6 relative pl-4 pb-4">
+            <div aria-hidden="true" className="absolute left-0 bottom-0 w-2/3 h-2/3 bg-accent" />
+            <div className="relative aspect-[5/4] lg:aspect-[6/5] overflow-hidden">
               <img
                 src={heroTeam}
                 alt="Technology team collaborating in a modern office"
                 width={1280}
                 height={1600}
-                className="w-full h-full object-cover"
+                fetchPriority="high"
+                className="hero-photo w-full h-full object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-tr from-navy/45 via-transparent to-cyan-brand/15 mix-blend-multiply" />
+              <div className="absolute inset-0 bg-linear-to-t from-deep/70 via-transparent to-transparent" />
             </div>
           </div>
         </div>
       </section>
 
       {/* Services */}
-      <section className="py-12 bg-white">
+      <section className="py-12 bg-fog">
         <div className="container-page">
-          <div className="max-w-3xl">
+          <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+            <div>
             <h2>Our Services</h2>
             <p className="mt-4 text-muted-foreground text-lg">
               Four ways to bring on technology talent, matched to the outcome you need.
             </p>
+            </div>
+            <Link to="/services" className="shrink-0 text-sm font-medium text-cyan-brand">View all services <span aria-hidden="true">↗</span></Link>
           </div>
           <div className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {services.map((s) => (
-              <div key={s.title}>
-                <h3 className="text-navy text-lg">{s.title}</h3>
+              <div key={s.title} className="min-w-0">
+                <Link to="/services" className="service-link text-foreground group"><h3 className="text-lg group-hover:text-cyan-brand">{s.title}</h3><span aria-hidden="true" className="text-cyan-brand">↗</span></Link>
                 <p className="mt-3 text-muted-foreground leading-relaxed">{s.body}</p>
               </div>
             ))}
           </div>
-          <div className="mt-10">
-            <Link to="/services" className="font-medium text-navy underline underline-offset-4">
-              View all services
-            </Link>
-          </div>
         </div>
       </section>
 
-      {/* Why Qore Hire */}
-      <section className="py-12 bg-fog border-t border-border">
+      {/* Why Qorevance */}
+      <section className="py-12 md:py-14 bg-background">
         <div className="container-page">
           <div className="max-w-3xl">
-            <h2>Why Companies Choose Qore Hire</h2>
+            <h2>Why Companies Choose Qorevance</h2>
             <p className="mt-4 text-muted-foreground text-lg">
               A specialist IT staffing partner built for the roles a generalist recruiter cannot fill.
             </p>
@@ -186,16 +185,16 @@ function Home() {
       </section>
 
       {/* Approach */}
-      <section className="py-12 bg-white border-t border-border">
+      <section className="py-12 bg-fog">
         <div className="container-page">
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
-            <figure className="relative aspect-[16/10] rounded overflow-hidden shadow-sm ring-1 ring-navy/10">
+            <figure className="relative aspect-[16/10] overflow-hidden">
               <img
                 src="https://images.unsplash.com/photo-1774600134168-b9ebd714e4e1?auto=format&fit=crop&w=1200&q=80"
                 alt="Team collaborating on laptops in a modern office"
                 loading="lazy"
                 decoding="async"
-                className="w-full h-full object-cover"
+                className="hero-photo w-full h-full object-cover"
               />
             </figure>
             <div className="max-w-xl">
@@ -209,12 +208,12 @@ function Home() {
       </section>
 
       {/* Practice Areas */}
-      <section className="py-12 bg-white border-t border-border">
+      <section className="py-12 md:py-14 bg-background">
         <div className="container-page">
           <div className="max-w-3xl">
             <h2>Practice Areas</h2>
             <p className="mt-4 text-muted-foreground text-lg">
-              Nine technology practices, each led by recruiters who work those roles full time.
+              Technology disciplines, each led by recruiters who work those roles full time.
             </p>
           </div>
           <IconGrid groups={roleGroups} />
@@ -222,7 +221,7 @@ function Home() {
       </section>
 
       {/* Process */}
-      <section className="py-12 bg-fog border-t border-border">
+      <section className="py-12 bg-fog">
         <div className="container-page">
           <div className="max-w-3xl">
             <h2>How We Work</h2>
@@ -243,19 +242,19 @@ function Home() {
       </section>
 
       {/* Closing CTA */}
-      <section className="bg-navy text-white py-14">
+      <section className="bg-deep text-foreground py-14">
         <div className="container-page grid gap-8 md:grid-cols-[1fr_auto] md:items-center">
           <div>
-            <h2 className="text-white">Ready to hire, or ready to get hired?</h2>
-            <p className="mt-3 text-white/80 max-w-2xl">
+            <h2 className="text-foreground">Ready to hire, or ready to get hired?</h2>
+            <p className="mt-3 text-foreground/80 max-w-2xl">
               Tell us about the role or the career move. A specialist will follow up within one business day.
             </p>
           </div>
           <div className="flex flex-wrap gap-3">
-            <Link to="/contact" className="btn-primary bg-cyan-brand border-cyan-brand hover:bg-white hover:text-navy">
+            <Link to="/contact" className="btn-primary">
               Talk to Us
             </Link>
-            <Link to="/job-seekers" className="btn-outline border-white text-white hover:bg-white hover:text-navy">
+            <Link to="/job-seekers" className="btn-outline border-foreground text-foreground hover:bg-background hover:text-navy">
               View Careers
             </Link>
           </div>
