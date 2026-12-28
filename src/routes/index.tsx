@@ -36,15 +36,13 @@ function Home() {
   return (
     <SiteLayout>
       <section className="bg-background">
-        <div className="container-page pt-10 pb-8 md:pt-14 md:pb-10 grid gap-8 lg:grid-cols-[1.2fr_1fr] lg:items-end">
-          <h1 className="max-w-3xl text-[clamp(2.8rem,5.2vw,4.6rem)] leading-[1.06]">The right people.<br /><span className="text-primary">The next chapter.</span></h1>
-          <div className="max-w-xl lg:pb-2">
-            <p className="text-lg text-muted-foreground">A new hire changes a team. A new role changes a career. Qorevance connects technology professionals and employers around the work, the expectations, and what comes next.</p>
+        <div className="container-page py-8 md:py-10 grid gap-8 md:grid-cols-2 md:items-center lg:gap-12">
+          <div className="min-w-0 max-w-xl">
+            <h1 className="text-[clamp(2rem,3.4vw,3rem)] leading-[1.12]">The right people.<br /><span className="text-primary">The next chapter.</span></h1>
+            <p className="mt-5 text-lg text-muted-foreground">A new hire changes a team. A new role changes a career. Qorevance connects technology professionals and employers around the work, the expectations, and what comes next.</p>
             <div className="mt-6 flex flex-wrap gap-3"><Link to="/employers" className="btn-primary">Build Your Team <span aria-hidden="true">↗</span></Link><Link to="/job-seekers" className="btn-outline">Plan Your Next Move</Link></div>
           </div>
-        </div>
-        <div className="container-page">
-          <div className="relative aspect-[16/9] md:aspect-[3/1] overflow-hidden">
+          <div className="relative min-w-0 aspect-[4/3] overflow-hidden rounded-sm">
             <img src={heroTeam} alt="Technology professionals working together around a laptop" width={1280} height={1600} fetchPriority="high" className="w-full h-full object-cover object-[center_42%]" />
           </div>
         </div>
