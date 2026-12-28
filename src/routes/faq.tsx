@@ -15,9 +15,9 @@ export const Route = createFileRoute("/faq")({
       { property: "og:description", content: "Practical answers about IT recruiting, staffing arrangements, candidate assessment, search timing, and introducing your resume to Corevance Global." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "https://qorehire.com/faq" },
+      { property: "og:url", content: "https://corevanceglobal.com/faq" },
     ],
-    links: [{ rel: "canonical", href: "https://qorehire.com/faq" }],
+    links: [{ rel: "canonical", href: "https://corevanceglobal.com/faq" }],
     scripts: [
       {
         type: "application/ld+json",

@@ -15,9 +15,9 @@ export const Route = createFileRoute("/contact")({
       { property: "og:description", content: "Start a conversation with Corevance Global about IT staffing, your team’s hiring priorities, or your next technology career move." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "https://qorehire.com/contact" },
+      { property: "og:url", content: "https://corevanceglobal.com/contact" },
     ],
-    links: [{ rel: "canonical", href: "https://qorehire.com/contact" }],
+    links: [{ rel: "canonical", href: "https://corevanceglobal.com/contact" }],
   }),
   component: Contact,
 });

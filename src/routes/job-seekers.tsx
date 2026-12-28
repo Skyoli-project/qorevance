@@ -16,9 +16,9 @@ export const Route = createFileRoute("/job-seekers")({
       { property: "og:description", content: "Introduce your experience to Corevance Global. Discuss technology roles, career priorities, working arrangements, and interview preparation." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "https://qorehire.com/job-seekers" },
+      { property: "og:url", content: "https://corevanceglobal.com/job-seekers" },
     ],
-    links: [{ rel: "canonical", href: "https://qorehire.com/job-seekers" }],
+    links: [{ rel: "canonical", href: "https://corevanceglobal.com/job-seekers" }],
   }),
   component: JobSeekers,
 });

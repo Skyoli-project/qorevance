@@ -13,7 +13,7 @@ export const Route = createFileRoute("/privacy")({
       { property: "og:title", content: "Privacy Policy | Corevance Global" },
       { property: "og:description", content: "Information about privacy and your use of the Corevance Global website." },
     ],
-    links: [{ rel: "canonical", href: "https://qorehire.com/privacy" }],
+    links: [{ rel: "canonical", href: "https://corevanceglobal.com/privacy" }],
   }),
   component: Privacy,
 });

@@ -77,7 +77,7 @@ const orgJsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   name: "Corevance Global",
-  url: "https://qorehire.com",
+  url: "https://corevanceglobal.com",
   description:
     "People-focused IT recruiting and staffing for teams and technology careers in the United States",
   areaServed: "United States",

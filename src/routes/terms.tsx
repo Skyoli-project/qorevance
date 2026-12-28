@@ -13,7 +13,7 @@ export const Route = createFileRoute("/terms")({
       { property: "og:title", content: "Terms of Use | Corevance Global" },
       { property: "og:description", content: "Terms governing use of the Corevance Global website." },
     ],
-    links: [{ rel: "canonical", href: "https://qorehire.com/terms" }],
+    links: [{ rel: "canonical", href: "https://corevanceglobal.com/terms" }],
   }),
   component: Terms,
 });

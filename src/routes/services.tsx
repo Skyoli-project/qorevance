@@ -20,9 +20,9 @@ export const Route = createFileRoute("/services")({
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "https://qorehire.com/services" },
+      { property: "og:url", content: "https://corevanceglobal.com/services" },
     ],
-    links: [{ rel: "canonical", href: "https://qorehire.com/services" }],
+    links: [{ rel: "canonical", href: "https://corevanceglobal.com/services" }],
   }),
   component: Services,
 });

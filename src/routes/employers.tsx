@@ -17,9 +17,9 @@ export const Route = createFileRoute("/employers")({
       { property: "og:description", content: "Define your hiring needs with Corevance Global. Technology-focused recruiting, candidate assessment, and staffing options for employers in the United States." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "https://qorehire.com/employers" },
+      { property: "og:url", content: "https://corevanceglobal.com/employers" },
     ],
-    links: [{ rel: "canonical", href: "https://qorehire.com/employers" }],
+    links: [{ rel: "canonical", href: "https://corevanceglobal.com/employers" }],
   }),
   component: Employers,
 });
