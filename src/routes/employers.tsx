@@ -7,14 +7,14 @@ import { type FormEvent, useState } from "react";
 export const Route = createFileRoute("/employers")({
   head: () => ({
     meta: [
-      { title: "IT Recruiting for Your Team | Qorevance" },
+      { title: "IT Recruiting for Your Team | Corevance Global" },
       {
         name: "description",
         content:
-          "Define your hiring needs with Qorevance. Technology-focused recruiting, candidate assessment, and staffing options for employers in the United States.",
+          "Define your hiring needs with Corevance Global. Technology-focused recruiting, candidate assessment, and staffing options for employers in the United States.",
       },
-      { property: "og:title", content: "IT Recruiting for Your Team | Qorevance" },
-      { property: "og:description", content: "Define your hiring needs with Qorevance. Technology-focused recruiting, candidate assessment, and staffing options for employers in the United States." },
+      { property: "og:title", content: "IT Recruiting for Your Team | Corevance Global" },
+      { property: "og:description", content: "Define your hiring needs with Corevance Global. Technology-focused recruiting, candidate assessment, and staffing options for employers in the United States." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:url", content: "https://qorehire.com/employers" },

@@ -5,14 +5,14 @@ import { useState } from "react";
 export const Route = createFileRoute("/faq")({
   head: () => ({
     meta: [
-      { title: "Recruiting & Staffing Questions | Qorevance" },
+      { title: "Recruiting & Staffing Questions | Corevance Global" },
       {
         name: "description",
         content:
-          "Practical answers about IT recruiting, staffing arrangements, candidate assessment, search timing, and introducing your resume to Qorevance.",
+          "Practical answers about IT recruiting, staffing arrangements, candidate assessment, search timing, and introducing your resume to Corevance Global.",
       },
-      { property: "og:title", content: "Recruiting & Staffing Questions | Qorevance" },
-      { property: "og:description", content: "Practical answers about IT recruiting, staffing arrangements, candidate assessment, search timing, and introducing your resume to Qorevance." },
+      { property: "og:title", content: "Recruiting & Staffing Questions | Corevance Global" },
+      { property: "og:description", content: "Practical answers about IT recruiting, staffing arrangements, candidate assessment, search timing, and introducing your resume to Corevance Global." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:url", content: "https://qorehire.com/faq" },
@@ -38,7 +38,7 @@ export const Route = createFileRoute("/faq")({
 
 const faqs = [
   {
-    q: "What kind of work does Qorevance recruit for?",
+    q: "What kind of work does Corevance Global recruit for?",
     a: "Our focus is technology: software engineering, cloud and DevOps, data and AI, cybersecurity, enterprise applications, infrastructure, testing, and delivery roles. Staffing needs can span healthcare, finance, commerce, software, manufacturing, and the public sector.",
   },
   {
@@ -76,7 +76,7 @@ function FAQ() {
       <PageHero
         eyebrow="FAQ"
         title="Questions before the next step."
-        intro="Practical information about staffing arrangements, candidate assessment, and exploring a role with Qorevance."
+        intro="Practical information about staffing arrangements, candidate assessment, and exploring a role with Corevance Global."
       />
 
       <section className="py-12 bg-background">

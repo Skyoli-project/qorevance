@@ -5,14 +5,14 @@ import { TwoColList } from "@/components/Blocks";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About Qorevance | People-Focused IT Recruiting" },
+      { title: "About Corevance Global | People-Focused IT Recruiting" },
       {
         name: "description",
         content:
-          "Meet Qorevance’s approach to IT recruiting: practical conversations about experience, responsibilities, and the needs of both people and teams.",
+          "Meet Corevance Global’s approach to IT recruiting: practical conversations about experience, responsibilities, and the needs of both people and teams.",
       },
-      { property: "og:title", content: "About Qorevance | People-Focused IT Recruiting" },
-      { property: "og:description", content: "Meet Qorevance’s approach to IT recruiting: practical conversations about experience, responsibilities, and the needs of both people and teams." },
+      { property: "og:title", content: "About Corevance Global | People-Focused IT Recruiting" },
+      { property: "og:description", content: "Meet Corevance Global’s approach to IT recruiting: practical conversations about experience, responsibilities, and the needs of both people and teams." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:url", content: "https://qorehire.com/about" },
@@ -33,16 +33,16 @@ function About() {
   return (
     <SiteLayout>
       <PageHero
-        eyebrow="About Qorevance"
+        eyebrow="About Corevance Global"
         title="People, technology, and the work between them."
-        intro="Qorevance is a U.S. IT recruiting and staffing firm. Our focus is the connection between a person’s experience and the work a team needs to accomplish."
+        intro="Corevance Global is a U.S. IT recruiting and staffing firm. Our focus is the connection between a person’s experience and the work a team needs to accomplish."
       />
 
       {/* Who we are */}
       <section className="py-12 bg-background">
         <div className="container-page max-w-3xl space-y-5 text-lg text-ink/90">
           <p>
-            Technology hiring is about more than matching a resume to a brief. A team needs someone who can take responsibility for the work, and a candidate needs a role that makes sense for their experience and goals. Qorevance brings those two perspectives into the same conversation.
+            Technology hiring is about more than matching a resume to a brief. A team needs someone who can take responsibility for the work, and a candidate needs a role that makes sense for their experience and goals. Corevance Global brings those two perspectives into the same conversation.
           </p>
           <p>
             Our focus covers software engineering, cloud infrastructure, data and AI, cybersecurity, and related technology disciplines. We support contract, contract-to-hire, direct hire, and managed staffing, with technical screening and practical discussion of responsibilities, working arrangements, and expectations.

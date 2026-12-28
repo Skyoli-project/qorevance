@@ -76,14 +76,14 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 const orgJsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  name: "Qorevance",
+  name: "Corevance Global",
   url: "https://qorehire.com",
   description:
     "People-focused IT recruiting and staffing for teams and technology careers in the United States",
   areaServed: "United States",
   contactPoint: {
     "@type": "ContactPoint",
-    email: "info@qorevance.com",
+    email: "info@corevanceglobal.com",
     contactType: "customer service",
   },
 };
@@ -93,11 +93,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { name: "author", content: "Qorevance" },
-      { title: "Qorevance | IT Recruiting for Teams and Careers" },
+      { name: "author", content: "Corevance Global" },
+      { title: "Corevance Global | IT Recruiting for Teams and Careers" },
       { name: "description", content: "People-focused IT recruiting: practical conversations about your team’s hiring needs and your next technology career move." },
       { property: "og:type", content: "website" },
-      { property: "og:site_name", content: "Qorevance" },
+      { property: "og:site_name", content: "Corevance Global" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [

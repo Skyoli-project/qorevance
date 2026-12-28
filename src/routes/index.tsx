@@ -6,9 +6,9 @@ import heroTeam from "@/assets/hero-team.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Qorevance | IT Recruiting for Teams and Careers" },
-      { name: "description", content: "Move your team or career forward with Qorevance. IT recruiting and contract, contract-to-hire, direct hire, and managed staffing in the United States." },
-      { property: "og:title", content: "Qorevance | IT Recruiting for Teams and Careers" },
+      { title: "Corevance Global | IT Recruiting for Teams and Careers" },
+      { name: "description", content: "Move your team or career forward with Corevance Global. IT recruiting and contract, contract-to-hire, direct hire, and managed staffing in the United States." },
+      { property: "og:title", content: "Corevance Global | IT Recruiting for Teams and Careers" },
       { property: "og:description", content: "People-focused IT recruiting. Find the experience your team needs or explore your next technology role." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://qorehire.com/" },
@@ -39,7 +39,7 @@ function Home() {
         <div className="container-page py-8 md:py-10 grid gap-8 md:grid-cols-2 md:items-center lg:gap-12">
           <div className="min-w-0 max-w-xl">
             <h1 className="text-[clamp(2rem,3.4vw,3rem)] leading-[1.12]">The right people.<br /><span className="text-primary">The next chapter.</span></h1>
-            <p className="mt-5 text-lg text-muted-foreground">A new hire changes a team. A new role changes a career. Qorevance connects technology professionals and employers around the work, the expectations, and what comes next.</p>
+            <p className="mt-5 text-lg text-muted-foreground">A new hire changes a team. A new role changes a career. Corevance Global connects technology professionals and employers around the work, the expectations, and what comes next.</p>
             <div className="mt-6 flex flex-wrap gap-3"><Link to="/employers" className="btn-primary">Build Your Team <span aria-hidden="true">↗</span></Link><Link to="/job-seekers" className="btn-outline">Plan Your Next Move</Link></div>
           </div>
           <div className="relative min-w-0 aspect-[4/3] overflow-hidden rounded-sm">
@@ -84,7 +84,7 @@ function Home() {
 
       <section className="py-12 bg-background">
         <div className="container-page grid gap-9 lg:grid-cols-2 lg:items-center">
-          <div><h2>A good match starts<br />with a better conversation.</h2><p className="mt-4 text-lg text-muted-foreground">A job title can only tell you so much. We look at the day-to-day responsibilities, the team around the role, and the experience someone will need to contribute.</p><p className="mt-4 text-muted-foreground">For employers, that means discussing priorities before searching. For candidates, it means making room for questions about pay, location, and the work itself. Both sides need enough context to make a considered decision.</p><Link to="/about" className="mt-5 inline-flex gap-3 font-semibold">Get to know Qorevance <span aria-hidden="true">→</span></Link></div>
+          <div><h2>A good match starts<br />with a better conversation.</h2><p className="mt-4 text-lg text-muted-foreground">A job title can only tell you so much. We look at the day-to-day responsibilities, the team around the role, and the experience someone will need to contribute.</p><p className="mt-4 text-muted-foreground">For employers, that means discussing priorities before searching. For candidates, it means making room for questions about pay, location, and the work itself. Both sides need enough context to make a considered decision.</p><Link to="/about" className="mt-5 inline-flex gap-3 font-semibold">Get to know Corevance Global <span aria-hidden="true">→</span></Link></div>
           <figure className="aspect-[16/10] overflow-hidden"><img src="https://images.unsplash.com/photo-1774600134168-b9ebd714e4e1?auto=format&fit=crop&w=1200&q=80" alt="Colleagues discussing work in a conference room" loading="lazy" decoding="async" className="w-full h-full object-cover" /></figure>
         </div>
       </section>

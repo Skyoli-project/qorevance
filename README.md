@@ -1,4 +1,4 @@
-# Qorevance
+# Corevance Global
 
 hey please follow that file
 

@@ -4,14 +4,14 @@ import { PageHero, SiteLayout } from "@/components/SiteLayout";
 export const Route = createFileRoute("/privacy")({
   head: () => ({
     meta: [
-      { title: "Privacy Policy | Qorevance" },
+      { title: "Privacy Policy | Corevance Global" },
       {
         name: "description",
         content:
-          "How Qorevance collects, uses, and protects information submitted through this website, including resumes and contact requests.",
+          "How Corevance Global collects, uses, and protects information submitted through this website, including resumes and contact requests.",
       },
-      { property: "og:title", content: "Privacy Policy | Qorevance" },
-      { property: "og:description", content: "Information about privacy and your use of the Qorevance website." },
+      { property: "og:title", content: "Privacy Policy | Corevance Global" },
+      { property: "og:description", content: "Information about privacy and your use of the Corevance Global website." },
     ],
     links: [{ rel: "canonical", href: "https://qorehire.com/privacy" }],
   }),
@@ -21,7 +21,7 @@ export const Route = createFileRoute("/privacy")({
 function Privacy() {
   return (
     <SiteLayout>
-      <PageHero eyebrow="Legal" title="Privacy Policy" intro="This policy explains what information Qorevance collects through this website, how it is used, and the choices available to you." />
+      <PageHero eyebrow="Legal" title="Privacy Policy" intro="This policy explains what information Corevance Global collects through this website, how it is used, and the choices available to you." />
       <section className="py-16 bg-background">
         <div className="container-page max-w-3xl article-body">
           <p><strong>Effective date:</strong> January 1, 2026</p>
@@ -62,7 +62,7 @@ function Privacy() {
 
           <h2>Contact</h2>
           <p>
-            Questions about this policy can be sent to <a href="mailto:info@qorevance.com">info@qorevance.com</a>.
+            Questions about this policy can be sent to <a href="mailto:info@corevanceglobal.com">info@corevanceglobal.com</a>.
           </p>
         </div>
       </section>

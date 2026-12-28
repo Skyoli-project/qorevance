@@ -9,7 +9,10 @@ export function Logo({ className = "" }: { className?: string }) {
         <circle cx="19" cy="28" r="2.4" fill="var(--cyan-brand)" />
       </svg>
       <div className="leading-none">
-        <div className="text-[28px] sm:text-[32px] font-bold tracking-tight text-foreground">Qore<span className="text-cyan-brand">vance</span></div>
+        <div className="text-[22px] sm:text-[26px] lg:text-[30px] font-bold tracking-tight text-foreground whitespace-nowrap">
+          Core<span className="text-cyan-brand">vance</span>
+          <span className="ml-1.5 font-semibold">Global</span>
+        </div>
         <div className="mt-2 text-[9px] font-medium uppercase tracking-[0.2em] text-muted-foreground">IT Staffing &amp; Recruiting</div>
       </div>
     </div>

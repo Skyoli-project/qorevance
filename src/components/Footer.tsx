@@ -13,7 +13,7 @@ export function Footer() {
             IT recruiting for the teams you’re building and the career you’re shaping. United States.
           </p>
           <div className="mt-5 text-sm text-foreground/80">
-            <a href="mailto:info@qorevance.com" className="hover:text-foreground">info@qorevance.com</a>
+            <a href="mailto:info@corevanceglobal.com" className="hover:text-foreground">info@corevanceglobal.com</a>
           </div>
 
         </div>
@@ -52,7 +52,7 @@ export function Footer() {
 
       <div className="border-t border-foreground/15">
         <div className="container-page py-4 flex flex-col md:flex-row md:items-center md:justify-between gap-2 text-xs text-foreground/70">
-          <p>Qorevance, 2026. All rights reserved. United States.</p>
+          <p>Corevance Global, 2026. All rights reserved. United States.</p>
 
           <div className="flex gap-4">
             <Link to="/privacy" className="hover:text-foreground">Privacy Policy</Link>

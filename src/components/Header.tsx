@@ -26,7 +26,7 @@ export function Header() {
       }}
     >
       <div className="container-page flex items-center justify-between gap-5 h-20 md:h-24">
-        <Link to="/" className="shrink-0" aria-label="Qorevance home" onClick={() => setOpen(false)}>
+        <Link to="/" className="shrink-0" aria-label="Corevance Global home" onClick={() => setOpen(false)}>
           <Logo />
         </Link>
 

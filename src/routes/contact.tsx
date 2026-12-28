@@ -5,14 +5,14 @@ import { type FormEvent, useState } from "react";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact Qorevance | Discuss Hiring or Your Next Role" },
+      { title: "Contact Corevance Global | Discuss Hiring or Your Next Role" },
       {
         name: "description",
         content:
-          "Start a conversation with Qorevance about IT staffing, your team’s hiring priorities, or your next technology career move.",
+          "Start a conversation with Corevance Global about IT staffing, your team’s hiring priorities, or your next technology career move.",
       },
-      { property: "og:title", content: "Contact Qorevance | Discuss Hiring or Your Next Role" },
-      { property: "og:description", content: "Start a conversation with Qorevance about IT staffing, your team’s hiring priorities, or your next technology career move." },
+      { property: "og:title", content: "Contact Corevance Global | Discuss Hiring or Your Next Role" },
+      { property: "og:description", content: "Start a conversation with Corevance Global about IT staffing, your team’s hiring priorities, or your next technology career move." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:url", content: "https://qorehire.com/contact" },
@@ -81,9 +81,9 @@ function Contact() {
 
           {/* Details */}
           <div className="lg:pt-2">
-            <h2>Reach Qorevance</h2>
+            <h2>Reach Corevance Global</h2>
             <div className="mt-6 bg-accent p-7 space-y-5">
-              <Detail label="Email" value={<a href="mailto:info@qorevance.com" className="text-ink hover:text-cyan-brand">info@qorevance.com</a>} />
+              <Detail label="Email" value={<a href="mailto:info@corevanceglobal.com" className="text-ink hover:text-cyan-brand">info@corevanceglobal.com</a>} />
 
               <Detail label="Location" value="United States" />
               <Detail label="Business Hours" value="Monday to Friday, 8am to 6pm CT" />

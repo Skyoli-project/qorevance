@@ -6,17 +6,17 @@ import { IconGrid, type IconGroup } from "@/components/HexIcon";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "IT Staffing Options & Technical Expertise | Qorevance" },
+      { title: "IT Staffing Options & Technical Expertise | Corevance Global" },
       {
         name: "description",
         content:
-          "Explore Qorevance’s contract, contract-to-hire, direct hire, and managed staffing options across engineering, data, security, and IT delivery.",
+          "Explore Corevance Global’s contract, contract-to-hire, direct hire, and managed staffing options across engineering, data, security, and IT delivery.",
       },
-      { property: "og:title", content: "IT Staffing Options & Technical Expertise | Qorevance" },
+      { property: "og:title", content: "IT Staffing Options & Technical Expertise | Corevance Global" },
       {
         property: "og:description",
         content:
-          "Explore Qorevance’s contract, contract-to-hire, direct hire, and managed staffing options across engineering, data, security, and IT delivery.",
+          "Explore Corevance Global’s contract, contract-to-hire, direct hire, and managed staffing options across engineering, data, security, and IT delivery.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -38,7 +38,7 @@ const engagements = [
   },
   {
     title: "Direct Hire",
-    body: "Recruit someone to join your team as a permanent employee. Qorevance supports sourcing, technical assessment, interviews, and offer discussions, with attention to the experience and responsibilities that will matter beyond the first few months.",
+    body: "Recruit someone to join your team as a permanent employee. Corevance Global supports sourcing, technical assessment, interviews, and offer discussions, with attention to the experience and responsibilities that will matter beyond the first few months.",
   },
   {
     title: "Managed Staffing",
