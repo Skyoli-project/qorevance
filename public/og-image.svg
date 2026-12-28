@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#fafbf8"/>
-  <rect x="546" y="102" width="108" height="108" rx="16" fill="#08232c"/>
-  <rect x="557" y="113" width="86" height="86" rx="9" fill="none" stroke="#126b63" stroke-width="2.4"/>
-  <text x="600" y="169" text-anchor="middle" font-family="Roboto, 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="45" letter-spacing="1.5" fill="#fafbf8">CG</text>
-  <text x="600" y="352" text-anchor="middle" font-family="'Roboto', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="86" fill="#173541">Core<tspan fill="#126b63">vance</tspan> Global</text>
-  <text x="600" y="412" text-anchor="middle" font-family="'Roboto', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="5" fill="#536770">IT STAFFING &amp; RECRUITING</text>
-</svg>
