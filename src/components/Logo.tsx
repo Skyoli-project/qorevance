@@ -1,12 +1,21 @@
 export function Logo({ className = "" }: { className?: string }) {
   return (
-    <div className={`flex items-center gap-2.5 ${className}`}>
-      <svg width="43" height="48" viewBox="0 0 38 42" fill="none" aria-hidden="true" className="shrink-0">
-        <path d="M19 2 L34 11 L34 31 L19 40 L4 31 L4 11 Z" stroke="var(--cyan-brand)" strokeWidth="1.7" />
-        <path d="M12 16H26L19 28L12 16Z" stroke="var(--cyan-brand)" strokeWidth="1.2" />
-        <circle cx="12" cy="16" r="2.4" fill="var(--cyan-brand)" />
-        <circle cx="26" cy="16" r="2.4" fill="var(--cyan-brand)" />
-        <circle cx="19" cy="28" r="2.4" fill="var(--cyan-brand)" />
+    <div className={`flex items-center gap-3 ${className}`}>
+      <svg width="46" height="46" viewBox="0 0 48 48" fill="none" aria-hidden="true" className="shrink-0">
+        <circle cx="24" cy="24" r="23" fill="var(--deep)" />
+        <circle cx="24" cy="24" r="18.4" stroke="var(--cyan-brand)" strokeWidth="1.1" />
+        <text
+          x="24"
+          y="30.8"
+          textAnchor="middle"
+          fontFamily="Roboto, 'Helvetica Neue', Arial, sans-serif"
+          fontWeight="700"
+          fontSize="19"
+          letterSpacing="0.6"
+          fill="var(--primary-foreground)"
+        >
+          CG
+        </text>
       </svg>
       <div className="leading-none">
         <div className="text-[22px] sm:text-[26px] lg:text-[30px] font-bold tracking-tight text-foreground whitespace-nowrap">

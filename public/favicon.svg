@@ -1,10 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
-  <rect width="48" height="48" rx="4" fill="#08232c"/>
-  <path d="M24 7 L39 16 L39 32 L24 41 L9 32 L9 16 Z" fill="none" stroke="#85d8be" stroke-width="2"/>
-  <line x1="17" y1="20" x2="31" y2="20" stroke="#85d8be" stroke-width="1.5"/>
-  <line x1="17" y1="20" x2="24" y2="31" stroke="#85d8be" stroke-width="1.5"/>
-  <line x1="31" y1="20" x2="24" y2="31" stroke="#85d8be" stroke-width="1.5"/>
-  <circle cx="17" cy="20" r="2.5" fill="#85d8be"/>
-  <circle cx="31" cy="20" r="2.5" fill="#85d8be"/>
-  <circle cx="24" cy="31" r="2.5" fill="#85d8be"/>
+  <circle cx="24" cy="24" r="24" fill="#08232c"/>
+  <circle cx="24" cy="24" r="19" fill="none" stroke="#85d8be" stroke-width="1.2"/>
+  <text x="24" y="31" text-anchor="middle" font-family="Roboto, 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="19" letter-spacing="0.6" fill="#fafbf8">CG</text>
 </svg>
