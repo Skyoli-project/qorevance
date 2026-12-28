@@ -52,22 +52,24 @@ function Contact() {
                 <Field label="Email" name="email" type="email" required />
                 <Field label="Phone" name="phone" type="tel" />
                 <div>
-                  <label className="block text-sm font-medium text-navy mb-1.5">I am a</label>
+                  <label htmlFor="contact-role" className="block text-sm font-medium text-navy mb-1.5">I am a</label>
                   <select
+                    id="contact-role"
                     name="role"
-                    className="w-full h-11 rounded-md border border-input px-3 bg-background focus:outline-none focus:ring-2 focus:ring-cyan-brand"
+                    className="w-full h-11 rounded-md border border-input px-3 bg-background focus:outline-hidden focus:ring-2 focus:ring-cyan-brand"
                   >
                     <option>Employer</option>
                     <option>Job Seeker</option>
                   </select>
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-navy mb-1.5">Message</label>
+                  <label htmlFor="contact-message" className="block text-sm font-medium text-navy mb-1.5">Message</label>
                   <textarea
+                    id="contact-message"
                     name="message"
                     rows={5}
                     required
-                    className="w-full rounded-md border border-input p-3 bg-background focus:outline-none focus:ring-2 focus:ring-cyan-brand"
+                    className="w-full rounded-md border border-input p-3 bg-background focus:outline-hidden focus:ring-2 focus:ring-cyan-brand"
                   />
                 </div>
                 <div>
@@ -127,7 +129,7 @@ function Field({ label, name, type = "text", required }: { label: string; name: 
         name={name}
         type={type}
         required={required}
-        className="w-full h-11 rounded-md border border-input px-3 bg-background focus:outline-none focus:ring-2 focus:ring-cyan-brand"
+        className="w-full h-11 rounded-md border border-input px-3 bg-background focus:outline-hidden focus:ring-2 focus:ring-cyan-brand"
       />
     </div>
   );

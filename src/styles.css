@@ -98,3 +98,8 @@
 .article-body li { margin: .35rem 0; }
 .article-body a { text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *,*::before,*::after { transition: none !important; } }
+@media (max-width: 767px) {
+  .site-footer a { display: inline-flex; align-items: center; min-height: 44px; }
+  .site-footer ul { margin-top: .5rem; }
+  .site-footer ul > li + li { margin-top: 0; }
+}

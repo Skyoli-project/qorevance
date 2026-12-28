@@ -115,19 +115,21 @@ function JobSeekers() {
                 <Field label="Desired Role" name="role" />
               </div>
               <div>
-                <label className="block text-sm font-medium text-navy mb-1.5">Resume</label>
+                <label htmlFor="candidate-resume" className="block text-sm font-medium text-navy mb-1.5">Resume</label>
                 <input
+                  id="candidate-resume"
                   type="file"
                   name="resume"
                   className="block w-full text-sm text-ink file:mr-4 file:py-2 file:px-4 file:rounded-md file:border-0 file:bg-primary file:text-primary-foreground file:font-semibold hover:file:bg-primary/85"
                 />
               </div>
               <div>
-                <label className="block text-sm font-medium text-navy mb-1.5">Message</label>
+                <label htmlFor="candidate-message" className="block text-sm font-medium text-navy mb-1.5">Message</label>
                 <textarea
+                  id="candidate-message"
                   name="message"
                   rows={4}
-                  className="w-full rounded-md border border-input p-3 bg-background focus:outline-none focus:ring-2 focus:ring-cyan-brand"
+                  className="w-full rounded-md border border-input p-3 bg-background focus:outline-hidden focus:ring-2 focus:ring-cyan-brand"
                 />
               </div>
               <div className="flex flex-wrap gap-3">
@@ -150,7 +152,7 @@ function Field({ label, name, type = "text", required }: { label: string; name: 
         name={name}
         type={type}
         required={required}
-        className="w-full h-11 rounded-md border border-input px-3 bg-background focus:outline-none focus:ring-2 focus:ring-cyan-brand"
+        className="w-full h-11 rounded-md border border-input px-3 bg-background focus:outline-hidden focus:ring-2 focus:ring-cyan-brand"
       />
     </div>
   );

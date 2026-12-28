@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { Logo } from "./Logo";
 
 const navLinks = [
@@ -14,10 +14,19 @@ const navLinks = [
 
 export function Header() {
   const [open, setOpen] = useState(false);
+  const menuButton = useRef<HTMLButtonElement>(null);
   return (
-    <header className="sticky top-0 z-50 bg-background/95 backdrop-blur border-b border-border">
+    <header
+      className="sticky top-0 z-50 bg-background/95 backdrop-blur border-b border-border"
+      onKeyDown={(event) => {
+        if (event.key === "Escape" && open) {
+          setOpen(false);
+          menuButton.current?.focus();
+        }
+      }}
+    >
       <div className="container-page flex items-center justify-between gap-5 h-20 md:h-24">
-        <Link to="/" className="shrink-0" aria-label="Qorevance home">
+        <Link to="/" className="shrink-0" aria-label="Qorevance home" onClick={() => setOpen(false)}>
           <Logo />
         </Link>
 
@@ -52,10 +61,13 @@ export function Header() {
 
 
         <button
+          ref={menuButton}
+          type="button"
           onClick={() => setOpen((v) => !v)}
-          className="xl:hidden shrink-0 p-2 text-navy"
+          className="xl:hidden shrink-0 min-h-11 min-w-11 flex items-center justify-center text-navy"
           aria-label="Toggle menu"
           aria-expanded={open}
+          aria-controls="mobile-navigation"
         >
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
             {open ? <path d="M6 6l12 12M6 18L18 6" /> : <path d="M3 6h18M3 12h18M3 18h18" />}
@@ -64,14 +76,14 @@ export function Header() {
       </div>
 
       {open && (
-        <div className="xl:hidden border-t border-border bg-background">
+        <div id="mobile-navigation" className="xl:hidden max-h-[calc(100dvh_-_6rem)] overflow-y-auto border-t border-border bg-background">
           <nav className="container-page py-4 flex flex-col gap-3" aria-label="Mobile">
             {navLinks.map((l) => (
               <Link
                 key={l.to}
                 to={l.to}
                 onClick={() => setOpen(false)}
-                className="text-base font-medium text-ink"
+                className="flex min-h-11 items-center text-base font-medium text-ink"
                 activeProps={{ className: "text-cyan-brand" }}
               >
                 {l.label}

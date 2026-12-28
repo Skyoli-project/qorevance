@@ -3,7 +3,7 @@ import { Logo } from "./Logo";
 
 export function Footer() {
   return (
-    <footer className="bg-fog text-foreground border-t border-border">
+    <footer className="site-footer bg-fog text-foreground border-t border-border">
       <div className="container-page py-12 grid gap-10 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
         <div>
           <div className="inline-block">
@@ -19,7 +19,7 @@ export function Footer() {
         </div>
 
         <div>
-          <h4 className="text-foreground font-semibold text-sm uppercase tracking-wider">Company</h4>
+          <h2 className="text-foreground font-semibold text-sm uppercase tracking-wider">Company</h2>
           <ul className="mt-4 space-y-2 text-sm">
             <li><Link to="/about" className="text-foreground/80 hover:text-foreground">About</Link></li>
             <li><Link to="/services" className="text-foreground/80 hover:text-foreground">Services</Link></li>
@@ -29,7 +29,7 @@ export function Footer() {
         </div>
 
         <div>
-          <h4 className="text-foreground font-semibold text-sm uppercase tracking-wider">For Employers</h4>
+          <h2 className="text-foreground font-semibold text-sm uppercase tracking-wider">For Employers</h2>
           <ul className="mt-4 space-y-2 text-sm">
             <li><Link to="/employers" className="text-foreground/80 hover:text-foreground">Submit a Job</Link></li>
             <li><Link to="/services" className="text-foreground/80 hover:text-foreground">Direct Hire</Link></li>
@@ -40,7 +40,7 @@ export function Footer() {
 
 
         <div>
-          <h4 className="text-foreground font-semibold text-sm uppercase tracking-wider">For Job Seekers</h4>
+          <h2 className="text-foreground font-semibold text-sm uppercase tracking-wider">For Job Seekers</h2>
           <ul className="mt-4 space-y-2 text-sm">
             <li><Link to="/job-seekers" className="text-foreground/80 hover:text-foreground">Submit Your Resume</Link></li>
             <li><Link to="/job-seekers" className="text-foreground/80 hover:text-foreground">Recruiting Support</Link></li>

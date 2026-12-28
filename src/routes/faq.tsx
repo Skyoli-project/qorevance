@@ -87,18 +87,19 @@ function FAQ() {
               return (
                 <div key={f.q}>
                   <button
+                    id={`faq-question-${i}`}
+                    type="button"
                     onClick={() => setOpen(isOpen ? null : i)}
                     className="w-full text-left flex items-center justify-between gap-4 p-5 bg-fog hover:bg-accent"
                     aria-expanded={isOpen}
+                    aria-controls={`faq-answer-${i}`}
                   >
                     <h3 className="text-base md:text-lg m-0">{f.q}</h3>
                     <span aria-hidden="true" className={`shrink-0 text-cyan-brand text-2xl leading-none transition-transform ${isOpen ? "rotate-45" : ""}`}>
                       +
                     </span>
                   </button>
-                  {isOpen && (
-                    <div className="px-5 py-5 text-muted-foreground">{f.a}</div>
-                  )}
+                  <div id={`faq-answer-${i}`} role="region" aria-labelledby={`faq-question-${i}`} hidden={!isOpen} className="px-5 py-5 text-muted-foreground">{f.a}</div>
                 </div>
               );
             })}
