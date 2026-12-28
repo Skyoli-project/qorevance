@@ -1,26 +1,19 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
-import { IconGrid, type IconGroup } from "@/components/HexIcon";
+import { HexIcon, Glyph, type GlyphKey } from "@/components/HexIcon";
 import heroTeam from "@/assets/hero-team.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "IT Staffing Agency and Tech Recruiting Firm | Qorevance" },
-      {
-        name: "description",
-        content:
-          "Qorevance is a U.S. IT staffing and recruiting agency placing software, data, cloud, and AI talent through contract, contract to hire, and direct hire.",
-      },
-      { property: "og:title", content: "IT Staffing Agency and Tech Recruiting Firm | Qorevance" },
-      {
-        property: "og:description",
-        content:
-          "U.S. IT staffing and recruiting. Software, data, cloud, and AI talent through contract, contract to hire, and direct hire.",
-      },
+      { title: "Qorevance | IT Recruiting for Teams and Careers" },
+      { name: "description", content: "Move your team or career forward with Qorevance. IT recruiting and contract, contract-to-hire, direct hire, and managed staffing in the United States." },
+      { property: "og:title", content: "Qorevance | IT Recruiting for Teams and Careers" },
+      { property: "og:description", content: "People-focused IT recruiting. Find the experience your team needs or explore your next technology role." },
+      { property: "og:type", content: "website" },
       { property: "og:url", content: "https://qorehire.com/" },
       { property: "og:image", content: "https://qorehire.com/og-image.svg" },
-      { name: "twitter:title", content: "IT Staffing Agency and Tech Recruiting Firm | Qorevance" },
+      { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:image", content: "https://qorehire.com/og-image.svg" },
     ],
     links: [{ rel: "canonical", href: "https://qorehire.com/" }],
@@ -29,239 +22,68 @@ export const Route = createFileRoute("/")({
 });
 
 const services = [
-  {
-    title: "Contract Staffing",
-    body: "Skilled technology professionals on a defined engagement, ready to contribute from week one.",
-  },
-  {
-    title: "Contract to Hire",
-    body: "Work with a candidate on contract first, then convert to a permanent employee when it clicks.",
-  },
-  {
-    title: "Direct Hire",
-    body: "A full-cycle search that delivers a candidate ready for a permanent offer.",
-  },
-  {
-    title: "Managed Staffing",
-    body: "Sourcing, onboarding, and oversight across multiple roles or a full new function.",
-  },
+  { title: "Contract Staffing", body: "Bring in the experience a project needs, for the time it needs it. A practical option for delivery deadlines, specialist work, and added capacity." },
+  { title: "Contract to Hire", body: "Get to know how someone works with your team before making a permanent commitment. Start with a contract and discuss the next step together." },
+  { title: "Direct Hire", body: "Recruit for a lasting role on your team. We support the search, candidate assessment, interviews, and offer so you can focus on the hiring decision." },
+  { title: "Managed Staffing", body: "Coordinate hiring across several roles with support for sourcing, onboarding, and ongoing staffing needs. Keep the work connected as your team takes shape." },
 ];
-
-const why = [
-  {
-    title: "Specialist Recruiters",
-    body: "Every search is led by a recruiter who works only in technology roles and understands your stack.",
-  },
-  {
-    title: "A Real Pipeline",
-    body: "We keep an active bench of vetted professionals so most searches begin with candidates already in hand.",
-  },
-  {
-    title: "Shortlists in a Week",
-    body: "Sourcing and screening happen in parallel. Most clients see a shortlist within their first week.",
-  },
-
-  {
-    title: "One Point of Contact",
-    body: "One account manager who learns your stack and your standards, not a rotating cast of recruiters.",
-  },
-  {
-    title: "Placements That Last",
-    body: "We optimize for twelve-month retention with a replacement guarantee built into every agreement.",
-  },
+const practices: Array<{ glyph: GlyphKey; title: string; body: string; detail: string }> = [
+  { glyph: "software", title: "Engineering & platforms", body: "The people who build, ship, and maintain your software. From customer-facing products to the infrastructure behind them.", detail: "Software development · Cloud & DevOps · Enterprise applications" },
+  { glyph: "data", title: "Data & security", body: "Experience that connects data to useful decisions and keeps systems protected. Technical depth matters as much as familiarity with the tools.", detail: "Data engineering · AI & machine learning · Cybersecurity" },
+  { glyph: "pm", title: "Delivery & operations", body: "The coordination, testing, and technical support that turn plans into working systems and keep those systems dependable.", detail: "Quality assurance · Infrastructure · Project management · Business analysis" },
 ];
-
-const roleGroups: IconGroup[] = [
-  {
-    category: "Engineering",
-    items: [
-      { glyph: "software", label: "Software Development", description: "Full stack, front end, back end, and mobile engineers working across React, Node, Python, .NET, Java, Go, iOS, and Android, from greenfield builds to legacy modernization." },
-      { glyph: "cloud", label: "Cloud and DevOps", description: "AWS, Azure, and GCP engineers and architects who own infrastructure end to end: Terraform, Kubernetes, CI/CD pipelines, observability, and the pages that come in at 2 a.m." },
-      { glyph: "emerging", label: "Emerging Technology", description: "Blockchain, IoT, and AR/VR practitioners with production experience, not weekend project resumes. A smaller but active bench for specialized initiatives." },
-    ],
-  },
-  {
-    category: "Data and Security",
-    items: [
-      { glyph: "data", label: "Data, AI and ML", description: "Data engineers, analytics engineers, and ML engineers who have taken models past prototype, into production, with monitoring, retraining, and cost controls behind them." },
-      { glyph: "security", label: "Cybersecurity", description: "SOC analysts, security engineers, cloud security specialists, and GRC leads who can harden systems and defend them without stalling the roadmap." },
-      { glyph: "erp", label: "ERP and Enterprise Apps", description: "Functional and technical consultants across SAP, Oracle, Workday, and Salesforce, for implementations, upgrades, and long-running support." },
-    ],
-  },
-  {
-    category: "Delivery and Operations",
-    items: [
-      { glyph: "infra", label: "Infrastructure and Networking", description: "Systems administrators, network engineers, and site reliability engineers who keep the platform running quietly, the way it is supposed to." },
-      { glyph: "qa", label: "Quality Assurance", description: "Manual, automation, and performance test engineers experienced with Selenium, Cypress, Playwright, and load testing at production scale." },
-      { glyph: "pm", label: "Project and Program Management", description: "Technical PMs, Scrum Masters, and delivery leads who bring structure to complex initiatives without drowning teams in ceremony." },
-      { glyph: "ba", label: "Business Analysis", description: "Business and systems analysts who translate stakeholder needs into requirements engineering teams can actually build against." },
-    ],
-  },
-];
-
-
-const steps = [
-  { n: "01", title: "Intake", body: "A working session on the role, the team, the stack, and what success looks like in the first ninety days." },
-  { n: "02", title: "Source and Screen", body: "Specialist recruiters run a targeted search and technically screen every candidate before you see a resume." },
-  { n: "03", title: "Shortlist and Support", body: "You get a small, curated shortlist. We coordinate interviews, references, offer, and onboarding." },
-];
-
 function Home() {
   return (
     <SiteLayout>
-      {/* Hero */}
-      <section className="bg-background overflow-hidden">
-        <div className="container-page py-10 md:py-14 grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-          <div className="lg:col-span-6">
-            <h1 className="text-[clamp(2.8rem,5.4vw,4.6rem)] leading-[1.05] tracking-[-0.035em]">
-              Technology talent.<br /><span className="text-cyan-brand">Delivered with rigor.</span>
-            </h1>
-            <p className="mt-6 text-base md:text-lg text-muted-foreground max-w-xl">
-              Qorevance places software engineers, cloud specialists, data professionals, and cybersecurity talent with companies across the United States. Every candidate is technically screened before you see a resume.
-            </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Link to="/contact" className="btn-primary">Request Talent <span aria-hidden="true">↗</span></Link>
-              <Link to="/job-seekers" className="btn-outline hover:bg-background">Submit a Resume</Link>
-            </div>
-          </div>
-          <div className="lg:col-span-6 relative pl-4 pb-4">
-            <div aria-hidden="true" className="absolute left-0 bottom-0 w-2/3 h-2/3 bg-accent" />
-            <div className="relative aspect-[5/4] lg:aspect-[6/5] overflow-hidden">
-              <img
-                src={heroTeam}
-                alt="Technology team collaborating in a modern office"
-                width={1280}
-                height={1600}
-                fetchPriority="high"
-                className="hero-photo w-full h-full object-cover"
-              />
-              <div className="absolute inset-0 bg-linear-to-t from-deep/70 via-transparent to-transparent" />
-            </div>
+      <section className="bg-background">
+        <div className="container-page pt-10 pb-8 md:pt-14 md:pb-10 grid gap-8 lg:grid-cols-[1.2fr_1fr] lg:items-end">
+          <h1 className="max-w-3xl text-[clamp(2.8rem,5.2vw,4.6rem)] leading-[1.06]">The right people.<br /><span className="text-primary">The next chapter.</span></h1>
+          <div className="max-w-xl lg:pb-2">
+            <p className="text-lg text-muted-foreground">A new hire changes a team. A new role changes a career. Qorevance connects technology professionals and employers around the work, the expectations, and what comes next.</p>
+            <div className="mt-6 flex flex-wrap gap-3"><Link to="/employers" className="btn-primary">Build Your Team <span aria-hidden="true">↗</span></Link><Link to="/job-seekers" className="btn-outline">Plan Your Next Move</Link></div>
           </div>
         </div>
-      </section>
-
-      {/* Services */}
-      <section className="py-12 bg-fog">
         <div className="container-page">
-          <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
-            <div>
-            <h2>Our Services</h2>
-            <p className="mt-4 text-muted-foreground text-lg">
-              Four ways to bring on technology talent, matched to the outcome you need.
-            </p>
-            </div>
-            <Link to="/services" className="shrink-0 text-sm font-medium text-cyan-brand">View all services <span aria-hidden="true">↗</span></Link>
-          </div>
-          <div className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-            {services.map((s) => (
-              <div key={s.title} className="min-w-0">
-                <Link to="/services" className="service-link text-foreground group"><h3 className="text-lg group-hover:text-cyan-brand">{s.title}</h3><span aria-hidden="true" className="text-cyan-brand">↗</span></Link>
-                <p className="mt-3 text-muted-foreground leading-relaxed">{s.body}</p>
-              </div>
-            ))}
+          <div className="relative aspect-[16/9] md:aspect-[3/1] overflow-hidden">
+            <img src={heroTeam} alt="Technology professionals working together around a laptop" width={1280} height={1600} fetchPriority="high" className="w-full h-full object-cover object-[center_42%]" />
           </div>
         </div>
       </section>
 
-      {/* Why Qorevance */}
+      <section className="py-10 md:py-12 bg-background">
+        <div className="container-page grid gap-8 md:grid-cols-2">
+          <div className="audience-panel"><h2 className="text-2xl">For the team you’re building.</h2><p className="mt-3 text-muted-foreground">Start with the work that needs doing. We help you define the experience, responsibilities, and working arrangement that will make the hire useful to your team.</p><Link to="/employers" className="mt-5 inline-flex gap-3 font-semibold">Explore employer support <span aria-hidden="true">→</span></Link></div>
+          <div className="audience-panel bg-accent"><h2 className="text-2xl">For the career you’re shaping.</h2><p className="mt-3 text-muted-foreground">Your next role should make sense for your experience and your life. Talk through the kind of work, team, and environment you want before deciding where to go next.</p><Link to="/job-seekers" className="mt-5 inline-flex gap-3 font-semibold">Explore career support <span aria-hidden="true">→</span></Link></div>
+        </div>
+      </section>
+
+      <section className="py-12 bg-fog">
+        <div className="container-page grid gap-9 lg:grid-cols-[.8fr_1.5fr]">
+          <div><h2>Hiring that fits<br />the work ahead.</h2><p className="mt-4 text-muted-foreground">A project, a permanent position, or several hires at once: the way you engage talent should reflect the need.</p><Link to="/services" className="mt-6 inline-flex gap-3 font-semibold">Compare staffing options <span aria-hidden="true">→</span></Link></div>
+          <div className="grid gap-x-10 gap-y-8 sm:grid-cols-2">{services.map(s => <div key={s.title}><h3>{s.title}</h3><p className="mt-3 text-muted-foreground">{s.body}</p></div>)}</div>
+        </div>
+      </section>
+
       <section className="py-12 md:py-14 bg-background">
-        <div className="container-page">
-          <div className="max-w-3xl">
-            <h2>Why Companies Choose Qorevance</h2>
-            <p className="mt-4 text-muted-foreground text-lg">
-              A specialist IT staffing partner built for the roles a generalist recruiter cannot fill.
-            </p>
-          </div>
-          <div className="mt-12 grid gap-10 md:grid-cols-2 lg:grid-cols-3">
-            {why.map((w) => (
-              <div key={w.title}>
-                <h3 className="text-navy text-lg">{w.title}</h3>
-                <p className="mt-3 text-muted-foreground leading-relaxed">{w.body}</p>
-              </div>
-            ))}
-          </div>
+        <div className="container-page"><div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4"><div className="max-w-2xl"><h2>Technology is the common ground.</h2><p className="mt-4 text-lg text-muted-foreground">We focus on IT recruiting, with conversations grounded in the systems you use and the problems you need someone to solve.</p></div><Link to="/services" className="shrink-0 font-semibold">See our technical focus <span aria-hidden="true">↗</span></Link></div>
+          <div className="mt-9 grid gap-9 md:grid-cols-3">{practices.map(p => <div key={p.title} className="text-center flex flex-col items-center"><HexIcon><Glyph name={p.glyph} /></HexIcon><h3 className="mt-4">{p.title}</h3><p className="mt-3 text-muted-foreground">{p.body}</p><p className="mt-4 text-sm text-primary font-medium">{p.detail}</p></div>)}</div>
         </div>
       </section>
 
-      {/* Approach */}
-      <section className="py-12 bg-fog">
-        <div className="container-page">
-          <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
-            <figure className="relative aspect-[16/10] overflow-hidden">
-              <img
-                src="https://images.unsplash.com/photo-1774600134168-b9ebd714e4e1?auto=format&fit=crop&w=1200&q=80"
-                alt="Team collaborating on laptops in a modern office"
-                loading="lazy"
-                decoding="async"
-                className="hero-photo w-full h-full object-cover"
-              />
-            </figure>
-            <div className="max-w-xl">
-              <h2>How We Approach the Work</h2>
-              <p className="mt-4 text-muted-foreground text-lg">
-                We recruit the way we would want to be recruited: directly, honestly, and with a clear understanding of the work.
-              </p>
-            </div>
-          </div>
+      <section className="py-12 bg-background">
+        <div className="container-page grid gap-9 lg:grid-cols-2 lg:items-center">
+          <div><h2>A good match starts<br />with a better conversation.</h2><p className="mt-4 text-lg text-muted-foreground">A job title can only tell you so much. We look at the day-to-day responsibilities, the team around the role, and the experience someone will need to contribute.</p><p className="mt-4 text-muted-foreground">For employers, that means discussing priorities before searching. For candidates, it means making room for questions about pay, location, and the work itself. Both sides need enough context to make a considered decision.</p><Link to="/about" className="mt-5 inline-flex gap-3 font-semibold">Get to know Qorevance <span aria-hidden="true">→</span></Link></div>
+          <figure className="aspect-[16/10] overflow-hidden"><img src="https://images.unsplash.com/photo-1774600134168-b9ebd714e4e1?auto=format&fit=crop&w=1200&q=80" alt="Colleagues discussing work in a conference room" loading="lazy" decoding="async" className="w-full h-full object-cover" /></figure>
         </div>
       </section>
 
-      {/* Practice Areas */}
-      <section className="py-12 md:py-14 bg-background">
-        <div className="container-page">
-          <div className="max-w-3xl">
-            <h2>Practice Areas</h2>
-            <p className="mt-4 text-muted-foreground text-lg">
-              Technology disciplines, each led by recruiters who work those roles full time.
-            </p>
-          </div>
-          <IconGrid groups={roleGroups} />
-        </div>
-      </section>
+      <section className="py-12 bg-fog"><div className="container-page"><h2>From conversation to a considered decision.</h2><div className="mt-8 grid gap-8 md:grid-cols-3">{[
+        { title: "Understand the need", body: "Talk through the responsibilities, relevant experience, and practical details. Agree on what matters before moving into a search." },
+        { title: "Explore the fit", body: "Review technical experience and discuss how it connects to the role. Give employers and candidates the context they need for useful interviews." },
+        { title: "Make the next step clear", body: "Bring together interview feedback, expectations, and offer details. Keep the conversation focused on an informed decision." },
+      ].map(s => <div key={s.title}><h3>{s.title}</h3><p className="mt-3 text-muted-foreground">{s.body}</p></div>)}</div></div></section>
 
-      {/* Process */}
-      <section className="py-12 bg-fog">
-        <div className="container-page">
-          <div className="max-w-3xl">
-            <h2>How We Work</h2>
-            <p className="mt-4 text-muted-foreground text-lg">
-              A defined, three-stage delivery process. You always know where the search stands.
-            </p>
-          </div>
-          <div className="mt-12 grid gap-10 md:grid-cols-3">
-            {steps.map((s) => (
-              <div key={s.n}>
-                <h3 className="text-navy text-lg">{s.title}</h3>
-                <p className="mt-3 text-muted-foreground leading-relaxed">{s.body}</p>
-              </div>
-            ))}
-          </div>
-
-        </div>
-      </section>
-
-      {/* Closing CTA */}
-      <section className="bg-fog text-foreground py-14">
-        <div className="container-page grid gap-8 md:grid-cols-[1fr_auto] md:items-center">
-          <div>
-            <h2 className="text-foreground">Ready to hire, or ready to get hired?</h2>
-            <p className="mt-3 text-foreground/80 max-w-2xl">
-              Tell us about the role or the career move. A specialist will follow up within one business day.
-            </p>
-          </div>
-          <div className="flex flex-wrap gap-3">
-            <Link to="/contact" className="btn-primary">
-              Talk to Us
-            </Link>
-            <Link to="/job-seekers" className="btn-outline border-foreground text-foreground hover:bg-background hover:text-navy">
-              View Careers
-            </Link>
-          </div>
-        </div>
-      </section>
+      <section className="py-12 bg-background"><div className="container-page text-center"><h2>What are you working toward?</h2><p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">Tell us about the person your team needs or the work you want to do next. That is where we begin.</p><div className="mt-6 flex flex-wrap gap-3 justify-center"><Link to="/contact" className="btn-primary">Start a Conversation</Link><Link to="/job-seekers" className="btn-outline">Introduce Yourself</Link></div></div></section>
     </SiteLayout>
   );
 }
-
-

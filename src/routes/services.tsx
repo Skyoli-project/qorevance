@@ -6,18 +6,20 @@ import { IconGrid, type IconGroup } from "@/components/HexIcon";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "IT Staffing Services: Contract, Contract to Hire, and Direct Hire | Qorevance" },
+      { title: "IT Staffing Options & Technical Expertise | Qorevance" },
       {
         name: "description",
         content:
-          "Qorevance's IT staffing services cover contract, contract to hire, direct hire, and managed staffing across software, data science and AI, cloud, and cybersecurity.",
+          "Explore Qorevance’s contract, contract-to-hire, direct hire, and managed staffing options across engineering, data, security, and IT delivery.",
       },
-      { property: "og:title", content: "IT Staffing Services | Qorevance" },
+      { property: "og:title", content: "IT Staffing Options & Technical Expertise | Qorevance" },
       {
         property: "og:description",
         content:
-          "Contract, contract to hire, direct hire, and managed staffing across software, data, cloud, and cybersecurity.",
+          "Explore Qorevance’s contract, contract-to-hire, direct hire, and managed staffing options across engineering, data, security, and IT delivery.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { property: "og:url", content: "https://qorehire.com/services" },
     ],
     links: [{ rel: "canonical", href: "https://qorehire.com/services" }],
@@ -28,19 +30,19 @@ export const Route = createFileRoute("/services")({
 const engagements = [
   {
     title: "Contract Staffing",
-    body: "A skilled technology professional for a defined period. We handle the employment side, you manage the work. Well suited to short term projects, seasonal workload spikes, and specialized work that does not need a permanent hire.",
+    body: "Add relevant experience for a defined assignment. Contract staffing gives your team support for a delivery milestone, a period of increased workload, or specialist work. We handle the employment arrangement while your team directs the work.",
   },
   {
     title: "Contract to Hire",
-    body: "A candidate works with you on a contract basis first. If it is working after a set period, you convert them to a full time employee. A good fit for teams that want proof before committing long term.",
+    body: "Begin with a contract period and consider a permanent role once both sides have worked together. It creates space to assess the responsibilities, working relationship, and longer-term fit before discussing conversion.",
   },
   {
     title: "Direct Hire",
-    body: "We run the search, screening, and negotiation, and deliver a candidate ready for a permanent offer. Best for roles where you need someone in for the long haul from day one.",
+    body: "Recruit someone to join your team as a permanent employee. Qorevance supports sourcing, technical assessment, interviews, and offer discussions, with attention to the experience and responsibilities that will matter beyond the first few months.",
   },
   {
     title: "Managed Staffing",
-    body: "For larger, multi role initiatives, we take on sourcing, onboarding, check ins, and reporting, as if we were part of your internal recruiting team. Made for teams scaling several roles or standing up a new function quickly.",
+    body: "Bring several staffing needs into one coordinated engagement. Support can cover sourcing, onboarding, check-ins, and reporting, helping your team keep track of hiring as a project or function takes shape.",
   },
 ];
 
@@ -49,26 +51,26 @@ const specialtyGroups: IconGroup[] = [
   {
     category: "Build and Ship",
     items: [
-      { glyph: "software", label: "Software Development and Engineering", description: "We place full stack, front end, back end, and mobile engineers, from early stage startups building their first product to enterprise teams maintaining large platforms." },
-      { glyph: "cloud", label: "Cloud and DevOps", description: "Our network includes AWS, Azure, and GCP certified engineers who design and run infrastructure at scale." },
-      { glyph: "emerging", label: "Emerging Technology", description: "For blockchain, IoT, AR/VR, and other specialized work, we tap a smaller but active network of people working in these areas." },
+      { glyph: "software", label: "Software Development and Engineering", description: "Engineering roles across front end, back end, full stack, and mobile development. Relevant experience includes building products, integrating services, and maintaining established codebases across technologies such as React, Python, Java, and .NET." },
+      { glyph: "cloud", label: "Cloud and DevOps", description: "Cloud engineering and DevOps experience across AWS, Azure, and Google Cloud. We discuss infrastructure as code, deployment pipelines, reliability, and operational ownership when defining what the role requires." },
+      { glyph: "emerging", label: "Emerging Technology", description: "Specialized roles in IoT, blockchain, and immersive technologies require a close look at relevant project experience. The conversation starts with the application, the technical constraints, and what needs to move into production." },
     ],
   },
   {
     category: "Data and Security",
     items: [
-      { glyph: "data", label: "Data Science and AI/ML", description: "We source data engineers and machine learning engineers who have taken a model past the prototype stage, into production, with monitoring and a retraining plan behind it." },
-      { glyph: "security", label: "Cybersecurity", description: "We place SOC analysts, security engineers, and GRC specialists who can protect systems without slowing the business down." },
-      { glyph: "erp", label: "ERP and Enterprise Applications", description: "We place implementation and support specialists across SAP, Oracle, Workday, and Salesforce." },
+      { glyph: "data", label: "Data Science and AI/ML", description: "Data engineering, analytics, and machine learning roles connect technical work to business use. We consider pipelines, data quality, model deployment, monitoring, and ongoing maintenance when discussing experience." },
+      { glyph: "security", label: "Cybersecurity", description: "Security operations, engineering, and governance roles support different parts of a security program. Define the environment, risk priorities, and responsibilities so the search reflects the work the person will own." },
+      { glyph: "erp", label: "ERP and Enterprise Applications", description: "Implementation, integration, and support experience across SAP, Oracle, Workday, and Salesforce. Functional knowledge and technical requirements are considered together, particularly where systems affect everyday business operations." },
     ],
   },
   {
     category: "Delivery and Operations",
     items: [
-      { glyph: "infra", label: "IT Infrastructure and Networking", description: "We staff systems administrators and network engineers who keep the basics of your technology stack running." },
-      { glyph: "qa", label: "Quality Assurance and Testing", description: "From manual QA to automated and performance testing, we help you catch problems before your customers do." },
-      { glyph: "pm", label: "Project and Program Management", description: "Our technical PMs and Scrum Masters bring structure to complicated initiatives without adding unnecessary process." },
-      { glyph: "ba", label: "Business Analysis", description: "Our business analysts translate what the business needs into requirements engineers can actually build." },
+      { glyph: "infra", label: "IT Infrastructure and Networking", description: "Systems administration, networking, and reliability roles keep services available. Relevant experience includes troubleshooting, access management, infrastructure changes, and support across the environments your team operates." },
+      { glyph: "qa", label: "Quality Assurance and Testing", description: "Manual, automated, and performance testing serve different needs. We discuss release processes, test coverage, and tools such as Selenium, Cypress, or Playwright to clarify the experience your quality team needs." },
+      { glyph: "pm", label: "Project and Program Management", description: "Project managers, program leads, and Scrum Masters help teams coordinate delivery. The role may require managing dependencies, communicating with stakeholders, or balancing scope and capacity across several workstreams." },
+      { glyph: "ba", label: "Business Analysis", description: "Business and systems analysts connect stakeholder needs with implementation. Experience in requirements, process mapping, and clear documentation helps teams make useful decisions before development begins." },
     ],
   },
 ];
@@ -78,13 +80,13 @@ function Services() {
     <SiteLayout>
       <PageHero
         eyebrow="Services"
-        title="Staffing Services for Technical Teams"
-        intro="We work with companies that need technical talent and cannot afford to get the hire wrong. Below are the ways we engage and the roles we fill most often."
+        title="A staffing approach for every stage."
+        intro="Some teams need specialist support for a project. Others are making a permanent hire or coordinating several roles. We help you choose an approach that reflects the work, the timeline, and how your team operates."
       />
 
       <section className="py-12 bg-background">
         <div className="container-page">
-          <h2>Engagement Models</h2>
+          <h2>Choose how to bring people on board.</h2>
           <EngagementTable
             rows={engagements.map((e) => ({ model: e.title, what: e.body }))}
           />
@@ -93,7 +95,7 @@ function Services() {
 
       <section className="py-12 bg-background border-t border-border">
         <div className="container-page">
-          <h2>Technical Specialties</h2>
+          <h2>The experience behind the work.</h2>
           <IconGrid groups={specialtyGroups} />
         </div>
       </section>
@@ -101,9 +103,9 @@ function Services() {
       <section className="bg-fog text-foreground py-14">
         <div className="container-page grid gap-8 md:grid-cols-[1fr_auto] md:items-center">
           <div>
-            <h2 className="text-foreground">Not sure which engagement fits?</h2>
+            <h2 className="text-foreground">Let’s work through your hiring options.</h2>
             <p className="mt-3 text-foreground/80 max-w-2xl">
-              Tell us about the role, the timeline, and what has not worked before. A recruiter will recommend the model that gets you a good hire fastest, and follow up within one business day.
+              Share the responsibilities, expected duration, and practical constraints. We can discuss which staffing arrangement makes sense before you commit to a search.
             </p>
           </div>
           <div className="flex flex-wrap gap-3">

@@ -5,7 +5,7 @@ import type { ReactNode } from "react";
  */
 export function TwoColList({ items }: { items: Array<[string, string]> }) {
   return (
-    <div className="mt-8 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+    <div className="mt-8 grid gap-x-12 gap-y-8 md:grid-cols-2">
       {items.map(([title, body]) => (
         <div key={title}>
           <h3 className="text-navy text-lg">{title}</h3>
@@ -27,9 +27,9 @@ export function Timeline({
   numbered?: boolean;
 }) {
   return (
-    <div className="mt-8 grid gap-8 md:grid-cols-2">
+    <div className="mt-8 grid gap-6 md:grid-cols-2">
       {items.map((it, i) => (
-        <div key={i} className="bg-fog p-6">
+        <div key={i} className="process-panel p-6 md:p-7">
           {numbered && (
             <div className="text-sm font-bold tracking-widest text-cyan-brand">
               {String(i + 1).padStart(2, "0")}
@@ -58,7 +58,7 @@ export function EngagementTable({
   return (
     <div className="mt-8 grid gap-8 sm:grid-cols-2">
       {rows.map((r) => (
-        <div key={r.model}>
+        <div key={r.model} className="engagement-panel p-6 md:p-8">
           <h3 className="text-navy text-lg">{r.model}</h3>
           <p className="mt-3 text-muted-foreground leading-relaxed">{r.what}</p>
         </div>

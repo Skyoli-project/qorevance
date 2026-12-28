@@ -5,14 +5,16 @@ import { TwoColList } from "@/components/Blocks";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About Qorevance | IT Staffing and Recruiting Company" },
+      { title: "About Qorevance | People-Focused IT Recruiting" },
       {
         name: "description",
         content:
-          "Qorevance is a U.S. IT staffing and recruiting firm placing software, data, cloud, and cybersecurity professionals with companies across the country.",
+          "Meet Qorevance’s approach to IT recruiting: practical conversations about experience, responsibilities, and the needs of both people and teams.",
       },
-      { property: "og:title", content: "About Qorevance" },
-      { property: "og:description", content: "A U.S. IT staffing and recruiting firm run by people who understand technology." },
+      { property: "og:title", content: "About Qorevance | People-Focused IT Recruiting" },
+      { property: "og:description", content: "Meet Qorevance’s approach to IT recruiting: practical conversations about experience, responsibilities, and the needs of both people and teams." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { property: "og:url", content: "https://qorehire.com/about" },
     ],
     links: [{ rel: "canonical", href: "https://qorehire.com/about" }],
@@ -21,10 +23,10 @@ export const Route = createFileRoute("/about")({
 });
 
 const values: Array<[string, string]> = [
-  ["Technical Rigor", "Every technical claim on a resume gets checked before a candidate reaches you. No exceptions on this one."],
-  ["Speed With Honesty", "We publish target timelines at the start of an engagement and update the client weekly. If a role needs adjusting, we say so."],
-  ["Placements That Last", "We optimize for twelve-month retention, not initial fill. Our commercial model has an extended replacement window because we mean it."],
-  ["Straight Dealing", "Candidates and clients get the same story. If we can't do a search well, we tell you before we start."],
+  ["Understand the work", "Discuss the responsibilities behind the title. Technical experience is considered in relation to what the person will need to do."],
+  ["Keep expectations clear", "Pay, timing, location, and the working arrangement deserve direct conversation. Clear expectations help everyone decide how to proceed."],
+  ["Consider both perspectives", "A team’s requirements and a candidate’s goals both matter. A useful match accounts for the work and the person taking it on."],
+  ["Make room for questions", "Questions and trade-offs belong in the process. Discussing them early is more useful than leaving uncertainty until the offer stage."],
 ];
 
 function About() {
@@ -32,18 +34,18 @@ function About() {
     <SiteLayout>
       <PageHero
         eyebrow="About Qorevance"
-        title="A Staffing Firm Run by People Who Understand Tech"
-        intro="We are a U.S. IT staffing and recruiting firm focused only on technology roles."
+        title="People, technology, and the work between them."
+        intro="Qorevance is a U.S. IT recruiting and staffing firm. Our focus is the connection between a person’s experience and the work a team needs to accomplish."
       />
 
       {/* Who we are */}
       <section className="py-12 bg-background">
         <div className="container-page max-w-3xl space-y-5 text-lg text-ink/90">
           <p>
-            Qorevance is a U.S. based IT staffing and recruiting firm. We only work in technology: software development, data science and AI, cloud infrastructure, cybersecurity, and related roles, so the people running your search actually understand what they are hiring for.
+            Technology hiring is about more than matching a resume to a brief. A team needs someone who can take responsibility for the work, and a candidate needs a role that makes sense for their experience and goals. Qorevance brings those two perspectives into the same conversation.
           </p>
           <p>
-            We check technical skill before we send a candidate your way, and we are upfront with both sides about fit, timeline, and pay. Most of our business comes from clients and candidates who come back.
+            Our focus covers software engineering, cloud infrastructure, data and AI, cybersecurity, and related technology disciplines. We support contract, contract-to-hire, direct hire, and managed staffing, with technical screening and practical discussion of responsibilities, working arrangements, and expectations.
           </p>
         </div>
       </section>
@@ -51,10 +53,10 @@ function About() {
       {/* Mission */}
       <section className="py-12 bg-background">
         <div className="container-page">
-          <div className="border-l-4 border-cyan-brand bg-fog p-8 md:p-12 rounded-r-lg max-w-4xl">
-            <div className="eyebrow">Our Mission</div>
+          <div className="bg-accent p-8 md:p-10 max-w-4xl mx-auto text-center">
+            <div className="eyebrow">Our point of view</div>
             <p className="mt-3 text-2xl text-ink leading-snug" style={{ fontFamily: "var(--font-display)", fontWeight: 500, letterSpacing: "-0.01em" }}>
-              A staffing firm's job is to make hiring easier, not only quicker. Sometimes that means telling a client no on a candidate who is not right, even when saying yes would be the easier call.
+              A hiring decision should make sense for the person and the team. The work, the expectations, and the opportunity need to fit together.
             </p>
           </div>
         </div>
@@ -63,8 +65,8 @@ function About() {
       {/* Values */}
       <section className="py-12 bg-background">
         <div className="container-page">
-          <div className="eyebrow">What We Stand For</div>
-          <h2 className="mt-3">Four principles that show up in every engagement.</h2>
+          <div className="eyebrow">How we approach a relationship</div>
+          <h2 className="mt-3">Useful conversations. Considered decisions.</h2>
           <TwoColList items={values as Array<[string, string]>} />
         </div>
       </section>
@@ -72,7 +74,7 @@ function About() {
       {/* CTA */}
       <section className="py-12 bg-background">
         <div className="container-page text-center">
-          <h2>Let's talk about what you are hiring for.</h2>
+          <h2>Tell us where you want to go next.</h2>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
             <Link to="/contact" className="btn-primary hover:bg-primary/85">Talk to a Recruiter</Link>
             <Link to="/services" className="btn-outline hover:bg-fog">See Our Services</Link>

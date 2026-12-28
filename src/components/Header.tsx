@@ -45,7 +45,7 @@ export function Header() {
             to="/contact"
             className="btn-primary text-sm hover:bg-primary/85"
           >
-            Find Talent
+            Let’s Talk
           </Link>
         </div>
 
@@ -82,7 +82,7 @@ export function Header() {
                 Submit a Job
               </Link>
               <Link to="/contact" onClick={() => setOpen(false)} className="btn-primary text-sm flex-1 hover:bg-primary/85">
-                Find Talent
+                Let’s Talk
               </Link>
             </div>
           </nav>

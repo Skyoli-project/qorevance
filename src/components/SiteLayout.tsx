@@ -23,11 +23,13 @@ export function PageHero({
   children?: ReactNode;
 }) {
   return (
-    <section className="bg-fog">
-      <div className="container-page py-10 md:py-14">
-        <h1 className="max-w-4xl">{title}</h1>
-        {intro && <p className="mt-4 text-lg text-muted-foreground max-w-3xl">{intro}</p>}
-        {children && <div className="mt-6">{children}</div>}
+    <section className="page-intro bg-background">
+      <div className="container-page py-10 md:py-14 grid lg:grid-cols-[1.05fr_1fr] gap-6 lg:gap-12 items-center">
+        <h1 className="max-w-3xl">{title}</h1>
+        <div>
+          {intro && <p className="text-lg text-muted-foreground max-w-2xl">{intro}</p>}
+          {children && <div className="mt-6">{children}</div>}
+        </div>
       </div>
     </section>
   );

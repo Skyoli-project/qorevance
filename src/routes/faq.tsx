@@ -5,14 +5,16 @@ import { useState } from "react";
 export const Route = createFileRoute("/faq")({
   head: () => ({
     meta: [
-      { title: "IT Staffing FAQs | Qorevance" },
+      { title: "Recruiting & Staffing Questions | Qorevance" },
       {
         name: "description",
         content:
-          "Answers to common questions about Qorevance's IT staffing process, contract versus direct hire, screening, pricing, and how to apply for tech roles.",
+          "Practical answers about IT recruiting, staffing arrangements, candidate assessment, search timing, and introducing your resume to Qorevance.",
       },
-      { property: "og:title", content: "IT Staffing FAQs | Qorevance" },
-      { property: "og:description", content: "Common questions about IT staffing, screening, pricing, and applying." },
+      { property: "og:title", content: "Recruiting & Staffing Questions | Qorevance" },
+      { property: "og:description", content: "Practical answers about IT recruiting, staffing arrangements, candidate assessment, search timing, and introducing your resume to Qorevance." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { property: "og:url", content: "https://qorehire.com/faq" },
     ],
     links: [{ rel: "canonical", href: "https://qorehire.com/faq" }],
@@ -36,34 +38,34 @@ export const Route = createFileRoute("/faq")({
 
 const faqs = [
   {
-    q: "What industries and roles does Qorevance specialize in?",
-    a: "We focus only on technology roles: software development, cloud and DevOps, data science and AI, cybersecurity, infrastructure, and project management. Our clients span healthcare, finance, retail, SaaS, manufacturing, and the public sector.",
+    q: "What kind of work does Qorevance recruit for?",
+    a: "Our focus is technology: software engineering, cloud and DevOps, data and AI, cybersecurity, enterprise applications, infrastructure, testing, and delivery roles. Staffing needs can span healthcare, finance, commerce, software, manufacturing, and the public sector.",
   },
   {
-    q: "What is the difference between contract, contract to hire, and direct hire?",
-    a: "Contract staffing brings someone on for a set period without adding headcount. Contract to hire lets you try someone out before offering full time employment. Direct hire means we run the whole search and hand you someone ready for a permanent role.",
+    q: "Which staffing arrangement should I consider?",
+    a: "Contract staffing supports a defined assignment. Contract to hire begins with a contract period and allows both sides to consider permanent employment. Direct hire recruits someone for a permanent position. Duration, responsibilities, and your team’s plans help determine the right approach.",
   },
   {
-    q: "How fast can you deliver a shortlist?",
-    a: "Most clients see a shortlist within three to five business days after our first call, depending on how specific the role is and what the market looks like at the time.",
+    q: "What affects the timing of a search?",
+    a: "Timing depends on the required experience, compensation, location, working arrangement, and candidate availability. Discuss these details with your recruiter at the start and revisit them if the requirements change.",
   },
   {
-    q: "Do you offer a replacement guarantee?",
-    a: "Yes, the terms are in your agreement. If a placement does not work out in that window, we find a replacement at no extra cost.",
+    q: "Where are replacement terms explained?",
+    a: "The written engagement agreement sets out any replacement terms and applicable conditions. Review it with your recruiter before beginning the search so you understand what is included.",
   },
   {
-    q: "What does your screening process actually check?",
-    a: "We verify technical skill, confirm work history, and talk through fit before presenting anyone. For specialized roles we sometimes bring in an outside technical reviewer.",
+    q: "How is candidate experience assessed?",
+    a: "Screening considers technical experience, work history, and the responsibilities of the role. Specialized requirements may involve additional technical review. Interviews give both the employer and the candidate a chance to explore the fit in more detail.",
   },
   {
-    q: "Do you place remote, hybrid, and onsite roles?",
-    a: "All three. We can help you figure out which makes sense given the role, your budget, and your location.",
+    q: "Can I discuss remote, hybrid, or onsite work?",
+    a: "Yes. Working arrangements are part of the conversation. Requirements vary by role and employer, so confirm expectations about location and attendance before moving ahead.",
   },
 
 
   {
-    q: "How do I apply or submit my resume?",
-    a: "Go to the For Job Seekers page and submit your resume, or apply to a specific listing. A recruiter will reach out if your background matches something open or coming up.",
+    q: "What does introducing my resume mean?",
+    a: "The For Job Seekers page lets you introduce your experience and preferences. A recruiter can contact you when there is a relevant opportunity. An introduction does not guarantee a current vacancy, interview, or offer of employment.",
   },
 ];
 
@@ -73,29 +75,29 @@ function FAQ() {
     <SiteLayout>
       <PageHero
         eyebrow="FAQ"
-        title="Frequently Asked Questions"
-        intro="Straight answers about how we work, what we charge, and what to expect from our process."
+        title="Questions before the next step."
+        intro="Practical information about staffing arrangements, candidate assessment, and exploring a role with Qorevance."
       />
 
       <section className="py-12 bg-background">
         <div className="container-page max-w-3xl">
-          <div className="divide-y divide-border border border-border rounded-lg bg-background">
+          <div className="space-y-3 bg-background">
             {faqs.map((f, i) => {
               const isOpen = open === i;
               return (
                 <div key={f.q}>
                   <button
                     onClick={() => setOpen(isOpen ? null : i)}
-                    className="w-full text-left flex items-center justify-between gap-4 p-5 hover:bg-fog"
+                    className="w-full text-left flex items-center justify-between gap-4 p-5 bg-fog hover:bg-accent"
                     aria-expanded={isOpen}
                   >
                     <h3 className="text-base md:text-lg m-0">{f.q}</h3>
-                    <span className={`text-cyan-brand text-2xl leading-none transition-transform ${isOpen ? "rotate-45" : ""}`}>
+                    <span aria-hidden="true" className={`shrink-0 text-cyan-brand text-2xl leading-none transition-transform ${isOpen ? "rotate-45" : ""}`}>
                       +
                     </span>
                   </button>
                   {isOpen && (
-                    <div className="px-5 pb-5 -mt-1 text-muted-foreground">{f.a}</div>
+                    <div className="px-5 py-5 text-muted-foreground">{f.a}</div>
                   )}
                 </div>
               );

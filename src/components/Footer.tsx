@@ -10,7 +10,7 @@ export function Footer() {
             <Logo />
           </div>
           <p className="mt-4 text-sm text-foreground/80 max-w-xs">
-            Connecting U.S. businesses with technology talent that actually fits.
+            IT recruiting for the teams you’re building and the career you’re shaping. United States.
           </p>
           <div className="mt-5 text-sm text-foreground/80">
             <a href="mailto:info@qorevance.com" className="hover:text-foreground">info@qorevance.com</a>
@@ -43,7 +43,7 @@ export function Footer() {
           <h4 className="text-foreground font-semibold text-sm uppercase tracking-wider">For Job Seekers</h4>
           <ul className="mt-4 space-y-2 text-sm">
             <li><Link to="/job-seekers" className="text-foreground/80 hover:text-foreground">Submit Your Resume</Link></li>
-            <li><Link to="/job-seekers" className="text-foreground/80 hover:text-foreground">Career Resources</Link></li>
+            <li><Link to="/job-seekers" className="text-foreground/80 hover:text-foreground">Recruiting Support</Link></li>
             <li><Link to="/faq" className="text-foreground/80 hover:text-foreground">Candidate FAQ</Link></li>
             <li><Link to="/contact" className="text-foreground/80 hover:text-foreground">Talk to a Recruiter</Link></li>
           </ul>

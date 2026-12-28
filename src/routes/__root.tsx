@@ -79,7 +79,7 @@ const orgJsonLd = {
   name: "Qorevance",
   url: "https://qorehire.com",
   description:
-    "IT staffing and recruiting agency serving employers and job seekers across the United States",
+    "People-focused IT recruiting and staffing for teams and technology careers in the United States",
   areaServed: "United States",
   contactPoint: {
     "@type": "ContactPoint",
@@ -94,8 +94,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "author", content: "Qorevance" },
-      { title: "Qorevance | IT Staffing & Recruiting" },
-      { name: "description", content: "Technology-focused staffing and recruiting for employers and job seekers in the United States." },
+      { title: "Qorevance | IT Recruiting for Teams and Careers" },
+      { name: "description", content: "People-focused IT recruiting: practical conversations about your team’s hiring needs and your next technology career move." },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Qorevance" },
       { name: "twitter:card", content: "summary_large_image" },

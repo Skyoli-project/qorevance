@@ -1,6 +1,5 @@
-# Qorevance refresh
-- [x] Refresh the branding and Dark Waters design across all pages.
-- [x] Renovate the Home layout while retaining the staffing content.
-- [x] Check desktop and mobile navigation, pages, and visual contrast.
-- [x] Update the confirmed email to info@qorevance.com.
+# Qorevance identity refresh
+- [x] Rewrite the main pages in Qorevance’s practical, people-focused voice.
+- [x] Create a distinct Home composition and refresh shared page layouts.
+- [x] Update page metadata and verify desktop/mobile navigation and content.
 - [ ] Website domain awaits user confirmation; existing website addresses are retained.

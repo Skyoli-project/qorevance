@@ -6,14 +6,16 @@ import { type FormEvent, useState } from "react";
 export const Route = createFileRoute("/job-seekers")({
   head: () => ({
     meta: [
-      { title: "IT Jobs and Tech Careers | Find Your Next Role | Qorevance" },
+      { title: "Technology Careers & Recruiting Support | Qorevance" },
       {
         name: "description",
         content:
-          "Submit your resume to Qorevance and get matched to unlisted IT and tech roles across the U.S. Software, data, cloud, and cybersecurity placements.",
+          "Introduce your experience to Qorevance. Discuss technology roles, career priorities, working arrangements, and interview preparation.",
       },
-      { property: "og:title", content: "IT Jobs and Tech Careers | Qorevance" },
-      { property: "og:description", content: "Submit your resume and get matched to unlisted IT and tech roles across the U.S." },
+      { property: "og:title", content: "Technology Careers & Recruiting Support | Qorevance" },
+      { property: "og:description", content: "Introduce your experience to Qorevance. Discuss technology roles, career priorities, working arrangements, and interview preparation." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { property: "og:url", content: "https://qorehire.com/job-seekers" },
     ],
     links: [{ rel: "canonical", href: "https://qorehire.com/job-seekers" }],
@@ -22,10 +24,10 @@ export const Route = createFileRoute("/job-seekers")({
 });
 
 const whyUs: Array<[string, string]> = [
-  ["Unlisted Roles", "Some of our openings never get posted publicly. They come to us directly from hiring managers we work with regularly."],
-  ["Resume and Interview Help", "We help you explain your experience clearly and prepare for the specific interview process at each company."],
-  ["Straight Answers", "You will hear from us either way, even when it is a no."],
-  ["Contract or Full Time", "We place people in both project based and permanent roles, depending on what you are looking for."],
+  ["A conversation about fit", "Your experience, interests, and practical needs shape the conversation. A role should make sense for the work you want to do and the environment where you can contribute."],
+  ["Make your experience clear", "We help you explain your project contributions and prepare for a company’s interview process. Specific examples are more useful than a long list of tools."],
+  ["Room for your questions", "Ask about the responsibilities, working arrangement, and interview expectations. Understanding the details gives you a better basis for deciding whether to continue."],
+  ["Different ways to work", "Explore contract work or a permanent position in the context of your goals. The duration, location, and day-to-day responsibilities all matter."],
 ];
 
 
@@ -33,24 +35,24 @@ const whyUs: Array<[string, string]> = [
 
 const applySteps: Array<{ title: string; body: string }> = [
   {
-    title: "A recruiter reads your resume",
-    body: "Not a keyword filter. A specialist who works your discipline reviews your background end to end, so a data engineer never gets pitched a data analyst role and a backend engineer never lands in a QA pipeline.",
+    title: "Understand your experience",
+    body: "A recruiter reviews your background, looking at the work behind the job titles. Project responsibilities, technical depth, and the environments you have worked in help explain where your experience fits.",
   },
   {
-    title: "We call to understand what you are looking for",
-    body: "Location, comp range, stack, remote or onsite, contract or permanent, industries you want to avoid. We would rather ask up front than waste your time on the wrong role.",
+    title: "Discuss what comes next",
+    body: "When there is a relevant opportunity, we discuss your interests and practical requirements. That includes compensation, location, working arrangements, and the kind of responsibilities you want.",
   },
   {
-    title: "We match you to open and upcoming roles",
-    body: "If something fits today, you hear from us within a few business days. If nothing fits yet, you stay in our active bench for future openings, not a black hole database.",
+    title: "Consider an opportunity",
+    body: "A recruiter contacts you when your background connects with an available or upcoming role. There may not be a suitable opening immediately; submitting a resume is an introduction, rather than an offer of employment.",
   },
   {
-    title: "We prepare you for every interview",
-    body: "A briefing on the hiring manager, the team, the tech stack, and the questions they tend to focus on. You walk in prepared, not guessing.",
+    title: "Prepare for the conversation",
+    body: "Discuss the team, the role, and the interview format before meeting an employer. Bring examples of your work and questions that help you assess the opportunity as well.",
   },
   {
-    title: "You get an answer either way",
-    body: "Feedback after every interview, and a straight yes or no on the outcome. No ghosting, no vague follow ups, no wondering where things stand.",
+    title: "Talk through the outcome",
+    body: "Review available interview feedback and next steps with your recruiter. If the process reaches an offer, discuss the details and any outstanding questions before making your decision.",
   },
 ];
 
@@ -66,8 +68,8 @@ function JobSeekers() {
     <SiteLayout>
       <PageHero
         eyebrow="For Job Seekers"
-        title="Find Your Next IT Job Faster"
-        intro="Sending your resume into a job board and waiting is not a strategy. We work directly with hiring managers across the U.S. and match you to roles based on what you actually know how to do."
+        title="Make your next move a considered one."
+        intro="You bring more than a list of technologies. Tell us about the work you have done, what you want to learn, and the kind of team you want to join. We use that context when exploring technology opportunities."
       >
         <div className="flex flex-wrap gap-3">
           <a href="#apply" className="btn-primary hover:bg-primary/85">Submit Your Resume</a>
@@ -77,7 +79,7 @@ function JobSeekers() {
 
       <section className="py-12 bg-background">
         <div className="container-page">
-          <h2>Why Work With Us</h2>
+          <h2>Career support with your priorities in view.</h2>
           <TwoColList items={whyUs} />
         </div>
       </section>
@@ -86,10 +88,10 @@ function JobSeekers() {
 
 
 
-      {/* What Happens After You Apply */}
+      {/* Your introduction is the starting point. */}
       <section className="py-12 bg-background border-t border-border">
         <div className="container-page max-w-4xl">
-          <h2>What Happens After You Apply</h2>
+          <h2>Your introduction is the starting point.</h2>
           <Timeline items={applySteps} />
         </div>
       </section>
@@ -98,7 +100,7 @@ function JobSeekers() {
         <div className="container-page max-w-3xl">
           <h2>Submit Your Resume</h2>
           <p className="mt-3 text-muted-foreground">
-            A recruiter will reach out if your background matches something open or coming up.
+            Introduce your experience and the kind of role you are interested in. A recruiter can contact you when there is a relevant opportunity.
           </p>
           {sent ? (
             <div className="mt-8 card-surface">

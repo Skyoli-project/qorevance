@@ -7,14 +7,16 @@ import { type FormEvent, useState } from "react";
 export const Route = createFileRoute("/employers")({
   head: () => ({
     meta: [
-      { title: "Hire IT Talent | IT Staffing for Employers | Qorevance" },
+      { title: "IT Recruiting for Your Team | Qorevance" },
       {
         name: "description",
         content:
-          "Hire vetted software, data, and cloud professionals fast. Qorevance handles sourcing and technical screening for U.S. employers, from contract to direct hire.",
+          "Define your hiring needs with Qorevance. Technology-focused recruiting, candidate assessment, and staffing options for employers in the United States.",
       },
-      { property: "og:title", content: "Hire IT Talent | Qorevance" },
-      { property: "og:description", content: "Vetted software, data, and cloud professionals for U.S. employers." },
+      { property: "og:title", content: "IT Recruiting for Your Team | Qorevance" },
+      { property: "og:description", content: "Define your hiring needs with Qorevance. Technology-focused recruiting, candidate assessment, and staffing options for employers in the United States." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { property: "og:url", content: "https://qorehire.com/employers" },
     ],
     links: [{ rel: "canonical", href: "https://qorehire.com/employers" }],
@@ -23,36 +25,36 @@ export const Route = createFileRoute("/employers")({
 });
 
 const vetting: Array<[string, string]> = [
-  ["Requirements Call", "We ask about the role, the must have skills, the team, and the timeline. The job description alone rarely tells us enough."],
-  ["Technical Screening", "Candidates are evaluated by our recruiters, and for specialized roles, by outside technical reviewers."],
-  ["Shortlist", "You get a small number of candidates with notes on why each one fits. No resume dumps."],
-  ["Interview and Offer Support", "We help schedule interviews, collect feedback, and manage the offer process."],
+  ["Define the responsibilities", "We discuss what the person will own, which skills are essential, and how the team works. Location, compensation, and timing belong in that conversation too."],
+  ["Review relevant experience", "Technical screening considers the candidate’s experience in relation to your requirements. For specialized roles, additional technical review can help clarify fit."],
+  ["Present a considered selection", "Review candidates with context on their experience and how it connects to the role. The aim is a useful hiring conversation, with room to explore questions and trade-offs."],
+  ["Support the decision", "We coordinate interviews, gather feedback, and support offer discussions. Clear expectations help both sides decide whether the opportunity is right."],
 ];
 
 const industryGroups: IconGroup[] = [
   {
     category: "Regulated Industries",
     items: [
-      { glyph: "healthcare", label: "Healthcare", description: "We staff engineering, data, and infrastructure roles for providers and health tech companies who need to work within HIPAA." },
-      { glyph: "finance", label: "Finance and FinTech", description: "We place professionals who understand compliance, security, and the pace financial technology moves at." },
-      { glyph: "government", label: "Government and Public Sector", description: "We place IT professionals who can work within public sector compliance requirements." },
+      { glyph: "healthcare", label: "Healthcare", description: "Healthcare technology teams work with sensitive information and operational demands. Hiring conversations consider engineering, data, and infrastructure experience alongside HIPAA-related requirements." },
+      { glyph: "finance", label: "Finance and FinTech", description: "Financial systems bring security, compliance, and delivery requirements into the same role. Relevant experience depends on the platform, the data involved, and the responsibilities of the team." },
+      { glyph: "government", label: "Government and Public Sector", description: "Public sector technology work has specific operating and compliance requirements. Those constraints help define the experience and working arrangements a search needs to consider." },
     ],
   },
   {
     category: "Commerce and Software",
     items: [
-      { glyph: "retail", label: "Retail and Ecommerce", description: "We staff platform, data, and DevOps teams that keep high traffic commerce systems online." },
-      { glyph: "saas", label: "SaaS and Technology", description: "We help software companies scale engineering and product teams quickly." },
-      { glyph: "manufacturing", label: "Manufacturing", description: "We support ERP, automation, and infrastructure hiring for modern manufacturing operations." },
+      { glyph: "retail", label: "Retail and Ecommerce", description: "Commerce teams need platforms that hold up under changing demand. Hiring may focus on application performance, data flows, deployment processes, and the reliability of customer-facing systems." },
+      { glyph: "saas", label: "SaaS and Technology", description: "Software businesses hire around product delivery, platform development, and changing customer needs. The brief should reflect the stage of the product and the work a new team member will own." },
+      { glyph: "manufacturing", label: "Manufacturing", description: "Manufacturing technology connects business applications with day-to-day operations. ERP, automation, and infrastructure roles require experience relevant to the systems and processes in use." },
     ],
   },
 ];
 
 const whyChoose: Array<[string, string]> = [
-  ["Single Point of Contact", "You work with one account manager who knows your history and preferences, not a different recruiter every time you call."],
-  ["Replacement Guarantee", "If a placement does not work out within the guarantee period in your agreement, we find a replacement at no extra cost."],
-  ["Clear Pricing", "You know the fee structure before you sign anything. No hidden markups."],
-  ["Compliant Contracts", "Our staffing agreements are built to meet U.S. employment and contractor requirements."],
+  ["A connected conversation", "An account manager keeps the search connected to your team’s priorities. Changes in requirements and interview feedback feed back into the recruiting conversation."],
+  ["Terms discussed up front", "Review the fee structure, employment arrangement, and any replacement terms in the agreement before moving ahead. The written terms define the engagement."],
+  ["Practical expectations", "A useful search starts with a realistic brief. Discuss essential experience, available compensation, and working arrangements so the requirements fit together."],
+  ["Attention to the arrangement", "Contract and permanent hiring involve different responsibilities. Clarify how the engagement will work, who manages the day-to-day role, and what support is needed."],
 ];
 
 function Employers() {
@@ -65,8 +67,8 @@ function Employers() {
     <SiteLayout>
       <PageHero
         eyebrow="For Employers"
-        title="Hire Technical Talent Without the Guesswork"
-        intro="A bad technical hire is expensive, in salary, in ramp up time, and in whatever that person was supposed to be building. We handle the sourcing and screening so you only meet candidates worth your time."
+        title="Build a team around the work."
+        intro="Describe the work you need someone to take on. We turn that conversation into a focused IT search, considering technical experience, team expectations, and the realities of the role."
       >
         <div className="flex flex-wrap gap-3">
           <a href="#submit-a-job" className="btn-primary hover:bg-primary/85">Submit a Job</a>
@@ -78,8 +80,8 @@ function Employers() {
       <section className="py-12 bg-background">
         <div className="container-page max-w-4xl">
           <div className="max-w-2xl">
-            <div className="eyebrow mb-3">Our Vetting Process</div>
-            <h2>Four steps between your job description and a shortlist worth reading.</h2>
+            <div className="eyebrow mb-3">A focused search</div>
+            <h2>Make the hiring decision with useful context.</h2>
           </div>
           <Timeline items={vetting.map(([title, body]) => ({ title, body }))} />
         </div>
@@ -88,14 +90,14 @@ function Employers() {
 
       <section className="py-12 bg-background border-t border-border">
         <div className="container-page">
-          <h2>Industries We Serve</h2>
+          <h2>Different industries. Specific requirements.</h2>
           <IconGrid groups={industryGroups} />
         </div>
       </section>
 
       <section className="py-12 bg-background border-t border-border">
         <div className="container-page">
-          <h2>Why Employers Choose Us</h2>
+          <h2>What a working partnership looks like.</h2>
           <TwoColList items={whyChoose as Array<[string, string]>} />
         </div>
       </section>
@@ -105,7 +107,7 @@ function Employers() {
         <div className="container-page max-w-3xl">
           <h2>Submit a Job</h2>
           <p className="mt-3 text-muted-foreground">
-            Tell us about the role. A staffing specialist will reach out within one business day.
+            Share the role, the working arrangement, and any details that will help a recruiter understand the need.
           </p>
           {sent ? (
             <div className="mt-8 card-surface border-cyan-brand/40 bg-background">

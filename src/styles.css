@@ -83,6 +83,14 @@
 .eyebrow { color: var(--primary); font-size: .7rem; font-weight: 600; text-transform: uppercase; letter-spacing: .2em; }
 .hero-photo { filter: saturate(.55); }
 .service-link { display: flex; align-items: center; justify-content: space-between; }
+.audience-panel { background: var(--muted); padding: clamp(1.5rem,3vw,2.25rem); }
+.audience-panel.bg-accent { background: var(--accent); }
+.page-intro { position: relative; }
+.page-intro::after { content: ""; display: block; height: 8px; background: linear-gradient(90deg,var(--accent) 0 65%,var(--muted) 65% 100%); }
+.process-panel { background: var(--muted); }
+.process-panel:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.engagement-panel { background: var(--muted); }
+.engagement-panel:nth-child(2),.engagement-panel:nth-child(3) { background: var(--accent); }
 .article-body { color: var(--muted-foreground); font-size: 1.0625rem; line-height: 1.8; }
 .article-body > p { margin-bottom: 1.25rem; }
 .article-body h2 { font-size: 1.5rem; margin: 2rem 0 .75rem; }

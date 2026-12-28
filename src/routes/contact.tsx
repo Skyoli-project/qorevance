@@ -5,14 +5,16 @@ import { type FormEvent, useState } from "react";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact Qorevance | IT Staffing Agency" },
+      { title: "Contact Qorevance | Discuss Hiring or Your Next Role" },
       {
         name: "description",
         content:
-          "Get in touch with Qorevance to hire IT talent or apply for tech roles. Nationwide U.S. staffing support for employers and job seekers.",
+          "Start a conversation with Qorevance about IT staffing, your team’s hiring priorities, or your next technology career move.",
       },
-      { property: "og:title", content: "Contact Qorevance" },
-      { property: "og:description", content: "Nationwide U.S. staffing support for employers and job seekers." },
+      { property: "og:title", content: "Contact Qorevance | Discuss Hiring or Your Next Role" },
+      { property: "og:description", content: "Start a conversation with Qorevance about IT staffing, your team’s hiring priorities, or your next technology career move." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { property: "og:url", content: "https://qorehire.com/contact" },
     ],
     links: [{ rel: "canonical", href: "https://qorehire.com/contact" }],
@@ -31,15 +33,15 @@ function Contact() {
     <SiteLayout>
       <PageHero
         eyebrow="Contact"
-        title="Get in Touch"
-        intro="Whether you are hiring or looking for your next role, reach out and we will get back to you within a business day."
+        title="Let’s start with what you need."
+        intro="Hiring for your team or considering a career move? Share a little context so we can have a useful first conversation."
       />
 
       <section className="py-12 bg-background">
-        <div className="container-page grid lg:grid-cols-2 gap-10">
+        <div className="container-page grid lg:grid-cols-[1.3fr_.8fr] gap-10 lg:gap-16">
           {/* Form */}
           <div>
-            <h2>Send Us a Message</h2>
+            <h2>Tell us about the work.</h2>
             {sent ? (
               <div className="mt-6 card-surface">
                 <p className="text-navy font-semibold">Thanks. Your message is in. We will follow up within one business day.</p>
@@ -76,9 +78,9 @@ function Contact() {
           </div>
 
           {/* Details */}
-          <div>
-            <h2>Contact Details</h2>
-            <div className="mt-6 card-surface space-y-4">
+          <div className="lg:pt-2">
+            <h2>Reach Qorevance</h2>
+            <div className="mt-6 bg-accent p-7 space-y-5">
               <Detail label="Email" value={<a href="mailto:info@qorevance.com" className="text-ink hover:text-cyan-brand">info@qorevance.com</a>} />
 
               <Detail label="Location" value="United States" />
@@ -92,16 +94,16 @@ function Contact() {
       <section className="py-12 bg-fog border-t border-border">
         <div className="container-page">
           <div className="max-w-3xl">
-            <h2>What Happens Next</h2>
+            <h2>A useful first conversation.</h2>
             <p className="mt-3 text-muted-foreground text-lg">
-              A short, predictable path from your first message to a working shortlist or role match.
+              You do not need a finished job description or a fully formed career plan to begin. A few practical details help focus the discussion.
             </p>
           </div>
           <div className="mt-10 grid gap-10 md:grid-cols-3">
             {[
-              { t: "We reply within one business day", b: "A specialist reads your message and gets back to you personally, not an auto responder. No form goes into a queue no one watches." },
-              { t: "A short intake call", b: "Fifteen to thirty minutes on the role or the career move. We ask about must haves, timeline, comp, and what has not worked before, so we do not waste the next call." },
-              { t: "Matched to real people or roles", b: "Employers get a curated shortlist, usually within the first week. Job seekers get matched to open roles or added to our active bench for what is coming up." },
+              { t: "Start with the context", b: "Employers can share the responsibilities and the team’s priorities. Candidates can describe their experience and what they want from their next role." },
+              { t: "Discuss the practical details", b: "Location, working arrangements, compensation, and timing help frame the conversation. Bring any questions about the role or the recruiting process." },
+              { t: "Agree on the next step", b: "The next step may be clarifying a hiring brief, reviewing staffing options, or discussing a relevant opportunity. It depends on the need and the roles available." },
             ].map((s) => (
               <div key={s.t}>
                 <h3 className="text-navy text-lg">{s.t}</h3>
