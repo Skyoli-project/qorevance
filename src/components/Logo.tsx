@@ -1,12 +1,17 @@
 export function Logo({ className = "" }: { className?: string }) {
   return (
     <div className={`flex items-center gap-3 ${className}`}>
-      <svg width="46" height="46" viewBox="0 0 48 48" fill="none" aria-hidden="true" className="shrink-0">
-        <circle cx="24" cy="24" r="23" fill="var(--deep)" />
-        <circle cx="24" cy="24" r="18.4" stroke="var(--cyan-brand)" strokeWidth="1.1" />
+      <svg
+        viewBox="0 0 48 48"
+        fill="none"
+        aria-hidden="true"
+        className="h-10 w-10 shrink-0 sm:h-11 sm:w-11 lg:h-[47px] lg:w-[47px]"
+      >
+        <rect width="48" height="48" rx="7" fill="var(--deep)" />
+        <rect x="4.5" y="4.5" width="39" height="39" rx="4" stroke="var(--cyan-brand)" strokeWidth="1.1" />
         <text
           x="24"
-          y="30.8"
+          y="31"
           textAnchor="middle"
           fontFamily="Roboto, 'Helvetica Neue', Arial, sans-serif"
           fontWeight="700"
