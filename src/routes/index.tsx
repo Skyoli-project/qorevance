@@ -242,7 +242,7 @@ function Home() {
       </section>
 
       {/* Closing CTA */}
-      <section className="bg-deep text-foreground py-14">
+      <section className="bg-fog text-foreground py-14">
         <div className="container-page grid gap-8 md:grid-cols-[1fr_auto] md:items-center">
           <div>
             <h2 className="text-foreground">Ready to hire, or ready to get hired?</h2>

@@ -117,7 +117,7 @@ function JobSeekers() {
                 <input
                   type="file"
                   name="resume"
-                  className="block w-full text-sm text-ink file:mr-4 file:py-2 file:px-4 file:rounded-md file:border-0 file:bg-deep file:text-foreground file:font-semibold hover:file:bg-primary/85"
+                  className="block w-full text-sm text-ink file:mr-4 file:py-2 file:px-4 file:rounded-md file:border-0 file:bg-primary file:text-primary-foreground file:font-semibold hover:file:bg-primary/85"
                 />
               </div>
               <div>
