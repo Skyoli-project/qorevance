@@ -5,7 +5,7 @@ export function Logo({ className = "" }: { className?: string }) {
         viewBox="0 0 48 48"
         fill="none"
         aria-hidden="true"
-        className="h-10 w-10 shrink-0 sm:h-11 sm:w-11 lg:h-[47px] lg:w-[47px]"
+        className="h-10 w-10 shrink-0 sm:h-11 sm:w-11 lg:h-12 lg:w-12"
       >
         <rect width="48" height="48" rx="7" fill="var(--deep)" />
         <rect x="4.5" y="4.5" width="39" height="39" rx="4" stroke="var(--cyan-brand)" strokeWidth="1.1" />
@@ -27,7 +27,7 @@ export function Logo({ className = "" }: { className?: string }) {
           Core<span className="text-cyan-brand">vance</span>
           <span className="ml-1.5 font-semibold">Global</span>
         </div>
-        <div className="mt-2 text-[9px] font-medium uppercase tracking-[0.2em] text-muted-foreground">IT Staffing &amp; Recruiting</div>
+        <div className="mt-2 text-[9px] font-medium uppercase tracking-[0.25em] text-muted-foreground sm:text-[10px] sm:tracking-[0.3em] lg:tracking-[0.43em]">IT Staffing &amp; Recruiting</div>
       </div>
     </div>
   );
