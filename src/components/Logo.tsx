@@ -5,9 +5,9 @@ export function Logo({ className = "" }: { className?: string }) {
     <img
       src={corevanceLogo}
       alt="Corevance Global"
-      width={1170}
-      height={250}
-      className={`h-9 w-auto sm:h-10 lg:h-12 ${className}`}
+      width={1260}
+      height={264}
+      className={`h-10 w-auto sm:h-11 lg:h-[52px] ${className}`}
     />
   );
 }
