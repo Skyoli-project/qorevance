@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHero, SiteLayout } from "@/components/SiteLayout";
 
 export const Route = createFileRoute("/terms")({
@@ -38,7 +38,7 @@ function Terms() {
 
           <h2>Submissions</h2>
           <p>
-            When you submit a resume, job description, or other information through this site, you represent that the information is accurate and that you have the right to share it. Handling of information you submit is described in our <a href="/privacy">Privacy Policy</a>.
+            When you submit a resume, job description, or other information through this site, you represent that the information is accurate and that you have the right to share it. Handling of information you submit is described in our <Link to="/privacy">Privacy Policy</Link>.
           </p>
 
           <h2>No Guarantee of Results</h2>

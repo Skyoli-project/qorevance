@@ -63,7 +63,7 @@ function Home() {
       </section>
 
       <section className="py-12 md:py-14 bg-background">
-        <div className="container-page"><div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4"><div className="max-w-2xl"><h2>Technology is the common ground.</h2><p className="mt-4 text-lg text-muted-foreground">We focus on IT recruiting, with conversations grounded in the systems you use and the problems you need someone to solve.</p></div><Link to="/services" className="shrink-0 font-semibold">See our technical focus <span aria-hidden="true">↗</span></Link></div>
+        <div className="container-page"><div className="max-w-2xl"><h2>Technology is the common ground.</h2><p className="mt-4 text-lg text-muted-foreground">We focus on IT recruiting, with conversations grounded in the systems you use and the problems you need someone to solve.</p><Link to="/services" className="mt-4 inline-flex items-center gap-2 font-semibold">See our technical focus <span aria-hidden="true">↗</span></Link></div>
           <div className="mt-9 grid gap-9 md:grid-cols-3">{practices.map(p => <div key={p.title} className="text-center flex flex-col items-center"><HexIcon><Glyph name={p.glyph} /></HexIcon><h3 className="mt-4">{p.title}</h3><p className="mt-3 text-muted-foreground">{p.body}</p><p className="mt-4 text-sm text-primary font-medium">{p.detail}</p></div>)}</div>
         </div>
       </section>
