@@ -1,6 +1,6 @@
 # Qorevance UI review
 - [x] Move the homepage technical-focus link next to its supporting content.
-- [ ] Exercise navigation links and check for runtime bugs after the change.
+- [x] Exercise navigation links and check for runtime bugs after the change (428 desktop/mobile clicks passed).
 - [x] Check all nine pages on desktop, tablet, and narrow phones.
 - [x] Fix confirmed navigation, form labeling, and keyboard usability issues.
 - [x] Recheck corrected controls and visual layouts.
